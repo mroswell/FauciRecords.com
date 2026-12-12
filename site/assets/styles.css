@@ -410,6 +410,21 @@ body.show-notes .notes-toggle .dot { background: var(--oxblood); box-shadow: 0 0
 .excard__foot { margin-top: 14px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 .claimtag { font-family: var(--font-mono); font-size: .64rem; letter-spacing: .08em; text-transform: uppercase; color: var(--oxblood); }
 
+/* ---- releases index ---- */
+.relgrid { max-width: var(--maxw); margin: 0 auto; padding: 8px 28px 40px; display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 18px; }
+.relcard {
+  display: block; text-decoration: none; color: inherit;
+  border: 1px solid var(--paper-edge); background: #fbf7ee;
+  padding: 20px 22px 22px; border-radius: 3px; box-shadow: var(--shadow-1);
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+}
+.relcard:hover { transform: translateY(-3px); box-shadow: var(--shadow-2); border-color: var(--ink-faint); }
+.relcard__top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 10px; flex-wrap: wrap; }
+.relcard__date { font-size: .74rem; letter-spacing: .04em; color: var(--ink-soft); }
+.relcard__title { font-family: var(--font-display); font-weight: 600; font-size: 1.3rem; line-height: 1.14; margin: 0 0 10px; }
+.relcard__sum { font-size: .92rem; color: var(--ink-soft); margin: 0; }
+.relcard__foot { margin-top: 14px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+
 /* ---------- search ---------- */
 .searchwrap { max-width: 900px; margin: 0 auto; padding: 40px 28px 10px; }
 .searchbox { display: flex; align-items: center; gap: 12px; border: 2px solid var(--ink); background: #fbf7ee; padding: 4px 6px 4px 16px; box-shadow: var(--shadow-1); }
