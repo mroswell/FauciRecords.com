@@ -8,7 +8,7 @@ pages are OCR'd; the original package is split into one PDF per document.
 ## What's here
 
 ```
-2026.08.29_Final-Hearing-Document-Release-Package.pdf   # source (unchanged)
+sources/   # release PDFs (git-ignored; hosted on paul.senate.gov)
 build/     # pipeline: PDF -> page images + OCR text + split PDFs + JSON
 site/      # the static website (deploy this folder)
 ```

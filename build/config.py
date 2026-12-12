@@ -4,7 +4,7 @@ import os
 BUILD_DIR = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(BUILD_DIR)
 
-SOURCE_PDF = os.path.join(ROOT, "2026.08.29_Final-Hearing-Document-Release-Package.pdf")
+SOURCE_PDF = os.path.join(ROOT, "sources", "2026.08.29_Final-Hearing-Document-Release-Package.pdf")
 
 SITE_DIR = os.path.join(ROOT, "site")
 PAGES_DIR = os.path.join(SITE_DIR, "assets", "pages")   # rendered page PNGs

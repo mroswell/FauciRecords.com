@@ -10,6 +10,9 @@ from config import DATA_DIR, TEXT_DIR, TOTAL_PAGES
 from manifest import META, EXHIBITS, CLAIMS
 from corrections import CORRECTIONS, PAGE_OVERRIDES
 from reflow import reflow_text, repair_paragraphs
+from releases import SITE, RELEASES
+
+AUG29_SLUG = "2026-08-29_final-hearing-package"
 
 
 def _apply_corrections(page, text, used):
@@ -78,6 +81,38 @@ def _exhibit_pages(ex, pages):
     return out
 
 
+def _assemble_releases(aug29_exhibits):
+    """Compose the release-oriented array. Aug 29 reuses the fully-built exhibits
+    (page scans + corrected text) and its five claims; other releases carry their
+    own (currently metadata/links only). Sorted newest first by ISO date."""
+    out = []
+    for r in sorted(RELEASES, key=lambda x: x["date"], reverse=True):
+        if r["slug"] == AUG29_SLUG:
+            exhibits, claims = aug29_exhibits, CLAIMS
+        else:
+            exhibits, claims = r.get("exhibits", []), r.get("claims", [])
+        out.append({
+            "slug": r["slug"],
+            "date": r["date"],
+            "dateDisplay": r["date_display"],
+            "title": r["title"],
+            "event": r["event"],
+            "summary": r["summary"],
+            "sourceUrl": r["source_url"],
+            "sourcePdfUrl": r.get("source_pdf_url"),
+            "kind": r["kind"],
+            "section": r["section"],
+            "linkOnly": r.get("link_only", False),
+            "hasPageImages": r.get("has_page_images", False),
+            "intro": r.get("intro"),
+            "parts": r.get("parts", []),
+            "exhibits": exhibits,
+            "claims": claims,
+            "highlights": r.get("highlights", []),
+        })
+    return out
+
+
 def build():
     os.makedirs(DATA_DIR, exist_ok=True)
     pages = _load_pages()
@@ -136,20 +171,31 @@ def build():
     with open(os.path.join(DATA_DIR, "search-index.json"), "w") as fh:
         json.dump({"records": records}, fh, indent=2, ensure_ascii=False)
 
+    # --- releases: the multi-release bundle the new frontend consumes -----------
+    releases_out = _assemble_releases(exhibits_out)
+
     # --- data.js: same data as a JS global so the site works from file:// too ----
+    # Legacy keys (meta/claims/exhibits/search) keep the current Aug-29 frontend
+    # working unchanged while the release-oriented frontend is built on `releases`.
     bundle = {
+        "site": SITE,
         "meta": META,
         "claims": CLAIMS,
         "exhibits": exhibits_out,
         "search": records,
+        "releases": releases_out,
     }
     with open(os.path.join(DATA_DIR, "data.js"), "w") as fh:
         fh.write("window.__DATA__ = ")
         json.dump(bundle, fh, ensure_ascii=False)
         fh.write(";\n")
 
+    with open(os.path.join(DATA_DIR, "releases.json"), "w") as fh:
+        json.dump({"site": SITE, "releases": releases_out}, fh, indent=2, ensure_ascii=False)
+
     print(f"wrote exhibits.json ({len(exhibits_out)} exhibits), claims.json "
-          f"({len(CLAIMS)} claims), search-index.json ({len(records)} records), data.js")
+          f"({len(CLAIMS)} claims), search-index.json ({len(records)} records), "
+          f"releases.json ({len(releases_out)} releases), data.js")
 
     # sanity: every page 1..TOTAL_PAGES covered by exactly one exhibit
     covered = {}
