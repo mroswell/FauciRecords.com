@@ -192,6 +192,38 @@
       root.appendChild(pl);
     }
 
+    // Transcript (deposition): page-by-page with original page + line numbers.
+    if (r.kind === "transcript" && r.transcript && r.transcript.length) {
+      var tHead = el("section", "section");
+      tHead.innerHTML = '<div class="section__head"><h2>Deposition transcript</h2>' +
+        '<span class="count">' + r.transcript.length + " pages</span></div>" +
+        '<p class="section__sub">Reproduced from the released PDF with its original page and line numbers. ' +
+        'Pages shown as scanned exhibits were transcribed by OCR and may contain minor errors; ' +
+        'the original PDF on paul.senate.gov is authoritative.</p>';
+      root.appendChild(tHead);
+      var tWrap = el("div", "transcript-doc");
+      r.transcript.forEach(function (pg) {
+        var block = el("div", "tpage");
+        var label = pg.label || ("PDF page " + pg.page);
+        var inner;
+        if (pg.lines) {
+          inner = '<ol class="tlines">' + pg.lines.map(function (l) {
+            return '<li value="' + l.n + '">' + esc(l.text) + "</li>";
+          }).join("") + "</ol>";
+        } else {
+          inner = '<div class="texhibit">' +
+            (pg.ocr ? '<span class="ocr-flag">OCR — scanned exhibit</span>' : "") +
+            (pg.body && pg.body.length
+              ? pg.body.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("")
+              : '<p class="empty">[No machine-readable text on this page.]</p>') +
+            "</div>";
+        }
+        block.innerHTML = '<div class="tpage__label mono">' + esc(label) + "</div>" + inner;
+        tWrap.appendChild(block);
+      });
+      root.appendChild(tWrap);
+    }
+
     // Claims (attributed to the release).
     if (r.claims && r.claims.length) {
       var cHead = el("section", "section");

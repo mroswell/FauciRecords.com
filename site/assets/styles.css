@@ -425,6 +425,16 @@ body.show-notes .notes-toggle .dot { background: var(--oxblood); box-shadow: 0 0
 .relcard__sum { font-size: .92rem; color: var(--ink-soft); margin: 0; }
 .relcard__foot { margin-top: 14px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 
+/* ---- deposition transcript ---- */
+.transcript-doc { max-width: var(--maxw); margin: 0 auto; padding: 0 28px 40px; }
+.tpage { border: 1px solid var(--paper-edge); background: #fbf7ee; border-radius: 3px; padding: 18px 22px; margin-bottom: 16px; box-shadow: var(--shadow-1); }
+.tpage__label { font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-faint); border-bottom: 1px solid var(--paper-edge); padding-bottom: 8px; margin-bottom: 12px; }
+.tlines { list-style: none; margin: 0; padding: 0; font-family: var(--font-mono); font-size: .86rem; line-height: 1.6; }
+.tlines li { counter-reset: none; display: grid; grid-template-columns: 2.2em 1fr; gap: 10px; }
+.tlines li::before { content: attr(value); color: var(--ink-faint); text-align: right; font-size: .72rem; padding-top: .2em; }
+.texhibit p { margin: 0 0 10px; }
+.texhibit .ocr-flag { display: inline-block; margin-bottom: 10px; }
+
 /* ---------- search ---------- */
 .searchwrap { max-width: 900px; margin: 0 auto; padding: 40px 28px 10px; }
 .searchbox { display: flex; align-items: center; gap: 12px; border: 2px solid var(--ink); background: #fbf7ee; padding: 4px 6px 4px 16px; box-shadow: var(--shadow-1); }

@@ -81,6 +81,37 @@ def _exhibit_pages(ex, pages):
     return out
 
 
+_TLINE = re.compile(r"^\s{0,3}(\d{1,2})\s{2,}(.*)$")
+
+
+def _load_transcript(slug):
+    """Load an ingested transcript (ingest_transcript.py) into display-ready
+    pages. Numbered court-reporter pages become {label, lines:[{n,text}]};
+    scanned-exhibit pages (no line numbers) become {label, body:[paragraphs]}."""
+    path = os.path.join(TEXT_DIR, slug, "_pages.json")
+    if not os.path.exists(path):
+        print(f"  WARNING: transcript text not found for {slug} (run ingest_transcript.py)")
+        return []
+    raw = json.load(open(path))
+    out = []
+    for p in sorted(raw, key=int):
+        info = raw[p]
+        lines, plain = [], []
+        for ln in info["text"].split("\n"):
+            m = _TLINE.match(ln)
+            if m:
+                lines.append({"n": int(m.group(1)), "text": re.sub(r"\s{2,}", " ", m.group(2)).strip()})
+            elif ln.strip():
+                plain.append(ln.strip())
+        page = {"page": int(p), "label": info.get("label"), "ocr": info["ocr"]}
+        if len(lines) >= 8:
+            page["lines"] = lines
+        else:
+            page["body"] = plain
+        out.append(page)
+    return out
+
+
 def _assemble_releases(aug29_exhibits):
     """Compose the release-oriented array. Aug 29 reuses the fully-built exhibits
     (page scans + corrected text) and its five claims; other releases carry their
@@ -91,7 +122,7 @@ def _assemble_releases(aug29_exhibits):
             exhibits, claims = aug29_exhibits, CLAIMS
         else:
             exhibits, claims = r.get("exhibits", []), r.get("claims", [])
-        out.append({
+        item = {
             "slug": r["slug"],
             "date": r["date"],
             "dateDisplay": r["date_display"],
@@ -109,7 +140,10 @@ def _assemble_releases(aug29_exhibits):
             "exhibits": exhibits,
             "claims": claims,
             "highlights": r.get("highlights", []),
-        })
+        }
+        if r["kind"] == "transcript":
+            item["transcript"] = _load_transcript(r["slug"])
+        out.append(item)
     return out
 
 

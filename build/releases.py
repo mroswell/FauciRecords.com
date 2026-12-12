@@ -51,6 +51,51 @@ SITE = {
 # ~18 Fauci releases are backfilled in Phase 2.
 # ---------------------------------------------------------------------------
 RELEASES = [
+    # --- Dec 9, 2026 — Patricia Conrad deposition (transcript + 5 more parts) --
+    # Six PDFs. The deposition transcript is ingested and rendered with page+line
+    # numbers; the texts and four email volumes (two are 172/187 MB, over the
+    # Pages limit) are linked to their originals on paul.senate.gov.
+    {
+        "slug": "2026-12-09_conrad-deposition",
+        "date": "2026-12-09",
+        "date_display": "December 9, 2026",
+        "title": "Deposition of Patricia Conrad, Dr. Fauci's Special Assistant",
+        "event": "HSGAC deposition, September 2026",
+        "summary": (
+            "The transcribed HSGAC deposition of Patricia Conrad, a longtime special assistant to "
+            "Dr. Anthony Fauci, together with her texts and emails. The deposition transcript is "
+            "reproduced below with its original page and line numbers; the texts and four compiled "
+            "email volumes are linked to their originals on paul.senate.gov."
+        ),
+        "source_url": "https://www.paul.senate.gov/2026-12-09_conrad-deposition-transcript/",
+        "source_pdf": "2026.12.09_Conrad-Deposition-Transcript.pdf",
+        "source_pdf_url": (
+            "https://www.paul.senate.gov/wp-content/uploads/2026/12/"
+            "2026.12.09_Conrad-Deposition-Transcript.pdf"
+        ),
+        "kind": "transcript",
+        "section": "fauci",
+        "has_page_images": False,
+        "link_only": False,
+        "parts": [
+            {"title": "Deposition transcript", "pages": 60,
+             "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/2026.12.09_Conrad-Deposition-Transcript.pdf"},
+            {"title": "Texts", "pages": 438, "link_only": True,
+             "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/2026.12.09_Conrad-Texts_FINAL_FINAL_Redacted_UPDATED.pdf"},
+            {"title": "Compiled Email — Part 1", "pages": 445, "link_only": True,
+             "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/2026.12.09_Conrad-Compiled-Email-FINAL_Release_Part1_Redacted.pdf"},
+            {"title": "Compiled Email — Part 2", "pages": 445, "link_only": True,
+             "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/2026.12.09_Conrad-Compiled-Email-FINAL_Release_Part2_Redacted.pdf"},
+            {"title": "Compiled Email — Part 3-1", "pages": 223, "link_only": True,
+             "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/2026.12.09_Conrad-Compiled-Email-FINAL_Release_Part3_Part1.pdf"},
+            {"title": "Compiled Email — Part 3-2", "pages": 222, "link_only": True,
+             "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/2026.12.09_Conrad-Compiled-Email-FINAL_Release_Part3_Part2_Redacted.pdf"},
+        ],
+        "exhibits": [],
+        "claims": [],
+        "highlights": [],
+    },
+
     # --- Aug 29, 2026 — Final Hearing Package (ported from manifest.py) --------
     {
         "slug": "2026-08-29_final-hearing-package",
