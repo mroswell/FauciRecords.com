@@ -1,0 +1,8 @@
+{
+  "name": "faucirecords-pagefind-indexer",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Build-time Pagefind index for faucirecords.com (Node indexing API).",
+  "dependencies": { "pagefind": "^1.6.0" }
+}

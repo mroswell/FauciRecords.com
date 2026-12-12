@@ -1,0 +1,68 @@
+/* Build the Pagefind search index for faucirecords.com using the Node indexing
+ * API (https://pagefind.app/docs/node-api/). The site renders content from
+ * data.js at runtime, so there is no static HTML for Pagefind's crawler to read;
+ * instead we feed it one custom record per searchable unit (document, claim,
+ * transcript, link-only release) straight from the build data.
+ *
+ * Output: site/pagefind/  (committed, served statically, loaded by search.html)
+ * Run:    node build/pagefind/index.mjs   (invoked by build.sh)
+ */
+import * as pagefind from "pagefind";
+import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { dirname, join } from "node:path";
+
+const HERE = dirname(fileURLToPath(import.meta.url));
+const SITE = join(HERE, "..", "..", "site");
+const data = JSON.parse(readFileSync(join(SITE, "data", "releases.json"), "utf8"));
+
+function clean(s) { return String(s || "").replace(/\s+/g, " ").trim(); }
+
+const { index } = await pagefind.createIndex();
+let n = 0;
+async function add(url, content, meta) {
+  content = clean(content);
+  if (!content) return;
+  await index.addCustomRecord({ url, content, language: "en", meta });
+  n++;
+}
+
+for (const r of data.releases) {
+  const relLabel = `${r.title} · ${r.dateDisplay}`;
+
+  // The release itself (so link-only releases are findable too).
+  await add(`release.html?id=${encodeURIComponent(r.slug)}`,
+    `${r.title}. ${r.event}. ${r.summary}`,
+    { title: r.title, type: "Release", release: r.title, date: r.dateDisplay });
+
+  // Claims (as stated in the release).
+  for (const c of r.claims || []) {
+    const facts = (c.facts || []).map((f) => f.text).join(" ");
+    await add(`release.html?id=${encodeURIComponent(r.slug)}#${c.id}`,
+      `${c.headline} ${c.body} ${facts}`,
+      { title: `Claim ${c.number}: ${c.headline}`, type: "Claim", release: relLabel });
+  }
+
+  // Documents / exhibits (scan + transcript text).
+  for (const ex of r.exhibits || []) {
+    await add(`exhibit.html?id=${encodeURIComponent(ex.id)}`,
+      `${ex.title} ${ex.summary} ${ex.fullText || ""}`,
+      { title: ex.title, type: "Document", release: relLabel });
+  }
+
+  // Deposition transcript (one record for the whole transcript).
+  if (r.kind === "transcript" && Array.isArray(r.transcript)) {
+    const body = r.transcript.map((pg) => {
+      if (pg.lines) return pg.lines.map((l) => l.text).join(" ");
+      return (pg.body || []).join(" ");
+    }).join(" ");
+    await add(`release.html?id=${encodeURIComponent(r.slug)}`,
+      `${r.title} ${body}`,
+      { title: `${r.title} — transcript`, type: "Transcript", release: relLabel });
+  }
+}
+
+const { errors } = await index.writeFiles({ outputPath: join(SITE, "pagefind") });
+await pagefind.close();
+if (errors && errors.length) { console.error(errors); process.exit(1); }
+console.log(`Pagefind: indexed ${n} records → site/pagefind/`);

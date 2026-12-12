@@ -4,11 +4,27 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Search — The Fauci Records</title>
-  <meta name="description" content="Full-text search across every claim and released document.">
+  <meta name="description" content="Full-text search across every release, claim, document, and deposition transcript.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="pagefind/pagefind-ui.css">
+  <style>
+    .searchwrap { max-width: 760px; margin: 0 auto; padding: 36px 28px 10px; }
+    #search {
+      --pagefind-ui-scale: 0.92;
+      --pagefind-ui-primary: var(--oxblood);
+      --pagefind-ui-text: var(--ink);
+      --pagefind-ui-background: #fbf7ee;
+      --pagefind-ui-border: var(--paper-edge);
+      --pagefind-ui-tag: #efe7d6;
+      --pagefind-ui-border-width: 1px;
+      --pagefind-ui-border-radius: 4px;
+      --pagefind-ui-font: var(--font-body);
+      max-width: 760px; margin: 0 auto; padding: 0 28px 60px;
+    }
+  </style>
 </head>
 <body data-page="search">
   <header class="masthead">
@@ -18,8 +34,7 @@
         <span class="brand__title">The Fauci Records</span>
       </a>
       <nav>
-        <a href="index.html">Claims</a>
-        <a href="index.html#documents">Documents</a>
+        <a href="index.html">Releases</a>
         <a href="search.html" aria-current="page">Search</a>
       </nav>
     </div>
@@ -28,24 +43,30 @@
   <main>
     <section class="searchwrap">
       <div class="eyebrow" style="margin-bottom:14px">Search the full text</div>
-      <div class="searchbox">
-        <span class="icn">⌕</span>
-        <input id="q" type="search" autocomplete="off" spellcheck="false"
-               placeholder="Search claims and documents — names, dates, phrases…">
-      </div>
-      <div class="searchmeta" id="searchmeta"></div>
+      <p class="section__sub" style="margin:0 0 18px">Covers every release, claim, document, and deposition transcript — including OCR'd scanned pages.</p>
     </section>
-    <div class="results" id="results"></div>
+    <div id="search"></div>
   </main>
 
   <footer class="site">
     <div class="inner">
-      <p>Search covers the text of all five claims and the transcript of every released document, including OCR'd scanned pages.</p>
-      <p class="fine">Source: 2026.08.29 Final Hearing Document Release Package · Static archive</p>
+      <p>Search runs entirely in your browser (Pagefind): the index is split into small chunks and only the pieces needed for your query are downloaded.</p>
+      <p class="fine">Static archive · Sources hosted on paul.senate.gov</p>
     </div>
   </footer>
 
-  <script src="data/data.js"></script>
-  <script src="assets/search.js"></script>
+  <script src="pagefind/pagefind-ui.js"></script>
+  <script>
+    window.addEventListener("DOMContentLoaded", function () {
+      new PagefindUI({
+        element: "#search",
+        showSubResults: true,
+        showImages: false,
+        pageSize: 8,
+        resetStyles: false,
+        translations: { placeholder: "Search names, dates, phrases…" }
+      });
+    });
+  </script>
 </body>
 </html>

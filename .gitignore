@@ -14,3 +14,4 @@ check-domain.sh
 # Python bytecode
 __pycache__/
 *.pyc
+build/pagefind/node_modules/
