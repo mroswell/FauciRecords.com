@@ -1,0 +1,34 @@
+{
+  "part": "conrad-texts",
+  "title": "Patricia Conrad ↔ Dr. Anthony Fauci — Text Messages",
+  "note": "Proof-of-concept: a small sample of the 438-page Texts volume, transcribed by vision OCR into structured messages. Each message links to its page scan; the raw Tesseract OCR is shown for comparison.",
+  "sourcePdfUrl": "https://www.paul.senate.gov/wp-content/uploads/2026/12/2026.12.09_Conrad-Texts_FINAL_FINAL_Redacted_UPDATED.pdf",
+  "participants": {
+    "Conrad": {"side": "left"},
+    "Fauci": {"side": "right"}
+  },
+  "ocrSource": "vision",
+  "messages": [
+    {"page": 3, "from": "Conrad", "dir": "received", "ts": "2015-05-28T13:40:00", "text": "Just called u. Is your phone on?"},
+    {"page": 3, "from": "Conrad", "dir": "received", "ts": "2015-05-28T13:48:09", "text": "Text me if u make the 2 pm. Murray is very insistent on you going to their studio no matter what flight u get. Am still checking in nih studio as backup"},
+    {"page": 3, "from": "Fauci", "dir": "sent", "ts": "2015-05-30T12:53:22", "text": "Can You call me in my office or on my cell? No emergency."},
+    {"page": 3, "from": "Conrad", "dir": "received", "ts": "2015-06-04T18:54:10", "text": "Sorry. Got your message. U gave me a heart attck."},
+    {"page": 3, "from": "Conrad", "dir": "received", "ts": "2015-06-17T11:16:15", "text": "Ciao", "photo": true},
+    {"page": 4, "from": "Fauci", "dir": "sent", "ts": "2015-06-17T11:20:26", "text": "Ciao to you", "photo": true},
+    {"page": 5, "from": "Conrad", "dir": "received", "ts": "2015-06-20T20:15:11", "text": "Did u find the theater?"},
+    {"page": 5, "from": "Conrad", "dir": "received", "ts": "2015-06-20T20:17:14", "text": "Light r flickering and wjla TV just said very scary near [redacted]. That's across the street from us. Dogs r fine. I am shaking"},
+    {"page": 5, "from": "Fauci", "dir": "sent", "ts": "2015-06-27T08:36:22", "text": "Call me in Aspen"},
+    {"page": 5, "from": "Fauci", "dir": "sent", "ts": "2015-06-27T20:53:49", "text": "The eagle has landed"},
+    {"page": 5, "from": "Conrad", "dir": "received", "ts": "2015-06-27T21:06:29", "text": "Ok. glad u got in ok"},
+    {"page": 5, "from": "Conrad", "dir": "received", "ts": "2015-06-29T11:59:32", "text": "Wtf!!"},
+    {"page": 10, "from": "Conrad", "dir": "received", "ts": "2015-11-04T19:41:23", "text": "Whew. Have fun"},
+    {"page": 10, "from": "Conrad", "dir": "received", "ts": "2015-11-04T21:12:33", "text": "Am falling asleep. Have fun. Hope u get back ok."},
+    {"page": 10, "from": "Fauci", "dir": "sent", "ts": "2015-11-04T21:28:02", "text": "This has been a hoot. Will tell you about it later"},
+    {"page": 10, "from": "Fauci", "dir": "sent", "ts": "2015-11-04T22:18:35", "text": "In the limousine on the way back to the hotel. Just passed by the Monkey Bar."},
+    {"page": 10, "from": "Conrad", "dir": "received", "ts": "2015-11-05T05:57:43", "text": "All good? Flight on time?"},
+    {"page": 10, "from": "Fauci", "dir": "sent", "ts": "2015-11-05T05:58:54", "text": "On plane. Getting ready to take off. Ciao."},
+    {"page": 10, "from": "Fauci", "dir": "sent", "ts": "2015-11-05T07:05:54", "text": "Landed"},
+    {"page": 10, "from": "Conrad", "dir": "received", "ts": "2015-11-15T17:27:13", "text": "Am running late. Is 7 good?"},
+    {"page": 10, "from": "Fauci", "dir": "sent", "ts": "2015-11-15T17:43:12", "text": "I will call you"}
+  ]
+}

@@ -185,8 +185,10 @@
       var items = r.parts.map(function (p) {
         var href = p.pdf_url || r.sourceUrl;
         var pages = p.pages ? ' <span class="mono" style="color:var(--ink-faint);font-size:.72rem">(' + p.pages.toLocaleString() + " pp.)</span>" : "";
+        var reader = p.slug === "conrad-texts"
+          ? ' · <a href="messages.html?part=conrad-texts">Read as a conversation →</a>' : "";
         return '<li class="fact"><span class="fact__text">' +
-          '<a href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(p.title) + "</a>" + pages +
+          '<a href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(p.title) + "</a>" + pages + reader +
           "</span></li>";
       }).join("");
       pl.innerHTML = '<div class="section__head"><h2>Parts</h2></div>' +

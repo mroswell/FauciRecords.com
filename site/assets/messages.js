@@ -1,0 +1,132 @@
+/* Threaded "messages" reader (prototype) with an OCR chooser.
+   Loads data/messages/<part>.json (vision-OCR'd structured messages) and renders
+   a conversation; a "Compare OCR" view shows, per page, the scan + the raw
+   Tesseract text + the vision-reconstructed messages side by side. */
+(function () {
+  "use strict";
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+  function el(tag, cls, html) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (html != null) n.innerHTML = html;
+    return n;
+  }
+  function getParam(name) {
+    var m = new RegExp("[?&]" + name + "=([^&]+)").exec(window.location.search);
+    return m ? decodeURIComponent(m[1]) : null;
+  }
+  var MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  function fmtDate(ts) { var d = ts.slice(0, 10).split("-"); return MONTHS[+d[1] - 1] + " " + (+d[2]) + ", " + d[0]; }
+  function fmtTime(ts) {
+    var t = ts.slice(11, 16).split(":"); var h = +t[0], m = t[1];
+    var ap = h < 12 ? "AM" : "PM"; h = h % 12 || 12;
+    return h + ":" + m + " " + ap;
+  }
+  function pad4(p) { return ("000" + p).slice(-4); }
+  function scan(part, p) { return "assets/pages/" + part + "/p" + pad4(p) + ".png"; }
+
+  var part, data, root;
+
+  function renderHeader() {
+    var h = el("div", "exhibit-head");
+    h.innerHTML =
+      '<a class="backlink" href="release.html?id=2026-12-09_conrad-deposition">← Conrad deposition release</a>' +
+      '<h1 class="exhibit-title">' + esc(data.title) + "</h1>" +
+      (data.note ? '<p class="exhibit-summary">' + esc(data.note) + "</p>" : "") +
+      '<div class="exhibit-actions">' +
+        '<a class="btn btn--ghost" href="' + esc(data.sourcePdfUrl) + '" target="_blank" rel="noopener">Original PDF ↗</a>' +
+      "</div>" +
+      '<div class="msg-toggle" role="tablist">' +
+        '<button class="btn btn--sm" data-view="reader" aria-pressed="true">Conversation</button>' +
+        '<button class="btn btn--sm btn--ghost" data-view="compare" aria-pressed="false">Compare OCR</button>' +
+      "</div>";
+    root.appendChild(h);
+    h.querySelectorAll(".msg-toggle button").forEach(function (b) {
+      b.addEventListener("click", function () { setView(b.getAttribute("data-view")); });
+    });
+  }
+
+  function bubble(m) {
+    var side = (data.participants[m.from] || {}).side === "right" ? "right" : "left";
+    var photo = m.photo
+      ? '<a class="msg__photo" href="' + esc(scan(part, m.page)) + '" target="_blank" rel="noopener" title="Open page scan">' +
+          '<img loading="lazy" src="' + esc("assets/pages/" + part + "/p" + pad4(m.page) + "-thumb.png") + '" alt="Attached image (page ' + m.page + ')"></a>'
+      : "";
+    return '<div class="msg msg--' + side + '">' +
+      '<div class="msg__who mono">' + esc(m.from) + "</div>" +
+      '<div class="msg__bubble">' + (m.text ? esc(m.text) : "") + photo + "</div>" +
+      '<div class="msg__meta mono">' + fmtTime(m.ts) + ' · <a href="' + esc(scan(part, m.page)) + '" target="_blank" rel="noopener">p.' + m.page + "</a></div>" +
+      "</div>";
+  }
+
+  function renderReader() {
+    var wrap = el("div", "thread");
+    var lastDate = null;
+    data.messages.forEach(function (m) {
+      var d = m.ts.slice(0, 10);
+      if (d !== lastDate) { wrap.appendChild(el("div", "thread__date", fmtDate(m.ts))); lastDate = d; }
+      wrap.insertAdjacentHTML ? null : 0;
+      var b = el("div"); b.innerHTML = bubble(m); wrap.appendChild(b.firstChild);
+    });
+    return wrap;
+  }
+
+  function renderCompare() {
+    var wrap = el("div", "compare");
+    var pages = [];
+    data.messages.forEach(function (m) { if (pages.indexOf(m.page) < 0) pages.push(m.page); });
+    pages.forEach(function (p) {
+      var row = el("div", "compare__row");
+      var mine = data.messages.filter(function (m) { return m.page === p; })
+        .map(function (m) { return '<div class="cmp-msg"><b>' + esc(m.from) + ":</b> " + esc(m.text || "[photo]") + "</div>"; }).join("");
+      row.innerHTML =
+        '<div class="compare__col"><div class="compare__h mono">Page ' + p + " · scan</div>" +
+          '<a href="' + esc(scan(part, p)) + '" target="_blank" rel="noopener"><img class="compare__scan" loading="lazy" src="' + esc(scan(part, p)) + '" alt="Scan of page ' + p + '"></a></div>' +
+        '<div class="compare__col"><div class="compare__h mono">Raw Tesseract OCR</div><pre class="compare__raw" data-page="' + p + '">loading…</pre></div>' +
+        '<div class="compare__col"><div class="compare__h mono">Vision OCR → messages</div><div class="compare__msgs">' + mine + "</div></div>";
+      wrap.appendChild(row);
+    });
+    // fetch raw tesseract text per page
+    wrap.querySelectorAll(".compare__raw").forEach(function (pre) {
+      var p = pre.getAttribute("data-page");
+      fetch("data/text/" + part + "/p" + pad4(p) + ".txt")
+        .then(function (r) { return r.ok ? r.text() : "[not available]"; })
+        .then(function (t) { pre.textContent = t.trim() || "[blank]"; })
+        .catch(function () { pre.textContent = "[unavailable]"; });
+    });
+    return wrap;
+  }
+
+  var views = {};
+  function setView(name) {
+    Object.keys(views).forEach(function (k) { views[k].style.display = k === name ? "" : "none"; });
+    root.querySelectorAll(".msg-toggle button").forEach(function (b) {
+      var on = b.getAttribute("data-view") === name;
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      b.classList.toggle("btn--ghost", !on);
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    part = getParam("part") || "conrad-texts";
+    root = document.getElementById("messages-root");
+    fetch("data/messages/" + part + ".json")
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        data = d;
+        document.title = data.title + " — The Fauci Records";
+        renderHeader();
+        views.reader = renderReader(); root.appendChild(views.reader);
+        views.compare = renderCompare(); root.appendChild(views.compare);
+        setView("reader");
+      })
+      .catch(function () {
+        root.innerHTML = '<div class="exhibit-head"><a class="backlink" href="index.html">← All releases</a>' +
+          '<h1 class="exhibit-title">Conversation not found</h1></div>';
+      });
+  });
+})();
