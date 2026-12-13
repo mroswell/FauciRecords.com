@@ -51,7 +51,11 @@
   }
 
   function bubble(m, isTail, isNewGroup) {
-    var side = (data.participants[m.from] || {}).side === "right" ? "right" : "left";
+    // Side is driven by sent/received (reliable) — sent = Fauci's device = right —
+    // falling back to the participant map only when direction is unknown.
+    var side = m.dir === "sent" ? "right"
+      : m.dir === "received" ? "left"
+      : ((data.participants[m.from] || {}).side === "right" ? "right" : "left");
     var cls = "msg msg--" + side + (isTail ? " is-tail" : "") + (isNewGroup ? " is-newgroup" : "");
     var photo = m.photo
       ? '<a class="msg__photo" href="' + esc(scan(part, m.page)) + '" target="_blank" rel="noopener" title="Open the page scan">' +
