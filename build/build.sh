@@ -9,8 +9,17 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-echo "==> [1/6] Rendering Aug-29 page images"
+echo "==> [1/6] Rendering page images (Aug-29 + Conrad scans)"
 python3 render_pages.py
+python3 - <<'PY'
+import os, render_pages as rp
+from config import ROOT
+src = os.path.join(ROOT, "sources", "2026.12.09_Conrad-Deposition-Transcript.pdf")
+if os.path.exists(src):
+    rp.render_release(src, "2026-12-09_conrad-deposition", 60)
+else:
+    print("  (skip Conrad scans: source PDF not in sources/)")
+PY
 
 echo "==> [2/6] Extracting Aug-29 text (OCR where needed)"
 python3 extract_text.py

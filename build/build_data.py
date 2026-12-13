@@ -6,7 +6,7 @@ the manifest. Also computes reverse links (which claims each exhibit supports).
 import os
 import re
 import json
-from config import DATA_DIR, TEXT_DIR, TOTAL_PAGES, STAMP_PATTERNS
+from config import DATA_DIR, TEXT_DIR, TOTAL_PAGES, STAMP_PATTERNS, PAGES_DIR
 from manifest import META, EXHIBITS, CLAIMS
 from corrections import CORRECTIONS, PAGE_OVERRIDES
 from reflow import reflow_text, repair_paragraphs
@@ -93,6 +93,8 @@ def _load_transcript(slug):
         print(f"  WARNING: transcript text not found for {slug} (run ingest_transcript.py)")
         return []
     raw = json.load(open(path))
+    imgdir = os.path.join(PAGES_DIR, slug)
+    has_img = os.path.isdir(imgdir)
     out = []
     for p in sorted(raw, key=int):
         info = raw[p]
@@ -108,6 +110,9 @@ def _load_transcript(slug):
             page["lines"] = lines
         else:
             page["body"] = plain
+        if has_img and os.path.exists(os.path.join(imgdir, f"p{int(p):04d}.png")):
+            page["img"] = f"assets/pages/{slug}/p{int(p):04d}.png"
+            page["thumb"] = f"assets/pages/{slug}/p{int(p):04d}-thumb.png"
         out.append(page)
     return out
 

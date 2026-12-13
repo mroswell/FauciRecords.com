@@ -18,7 +18,7 @@
       "kind": "transcript",
       "section": "fauci",
       "linkOnly": false,
-      "hasPageImages": false,
+      "hasPageImages": true,
       "intro": null,
       "parts": [
         {
@@ -104,7 +104,9 @@
             "Baric as a vaccine-testing collaborator. It also said an earlier SARS experiment would have been subject to",
             "the federal funding pause. Three days later, an NIH staffer told Conrad and colleagues she thought Baric’s",
             "new vaccine study used a virus from his 2015 paper with Wuhan Institute of Virology scientist Zhengli Shi."
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0001.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0001-thumb.png"
         },
         {
           "page": 2,
@@ -120,7 +122,9 @@
             "Washington, DC 20005",
             "Job No. 1771890-001",
             "______—(itstC(C(‘“‘éRR@dWI@C Sed by Chairman Rand Paul"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0002.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0002-thumb.png"
         },
         {
           "page": 3,
@@ -153,7 +157,9 @@
             "24",
             "25",
             "cit —«aateasareamctemmmme Ba! TS"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0003.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0003-thumb.png"
         },
         {
           "page": 4,
@@ -186,7 +192,9 @@
             "24",
             "25",
             "cit —«aateasareamctemmmme Ba! TS"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0004.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0004-thumb.png"
         },
         {
           "page": 5,
@@ -212,7 +220,9 @@
             "23",
             "24",
             "25"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0005.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0005-thumb.png"
         },
         {
           "page": 6,
@@ -245,7 +255,9 @@
             "24",
             "25",
             "cit —«aateasareamctemmmme Ba! TS"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0006.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0006-thumb.png"
         },
         {
           "page": 7,
@@ -352,7 +364,9 @@
               "n": 25,
               "text": "to advise you of your legal rights. Do you have counsel"
             }
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0007.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0007-thumb.png"
         },
         {
           "page": 8,
@@ -459,7 +473,9 @@
               "n": 25,
               "text": "the investigation. We believe the Majority has not clearly"
             }
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0008.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0008-thumb.png"
         },
         {
           "page": 9,
@@ -566,7 +582,9 @@
               "n": 25,
               "text": "failure to adhere to the Constitution's protections of"
             }
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0009.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0009-thumb.png"
         },
         {
           "page": 10,
@@ -673,7 +691,9 @@
               "n": 25,
               "text": "MR. KAZENOFF: In addition, Federal law applies to"
             }
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0010.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0010-thumb.png"
         },
         {
           "page": 11,
@@ -780,7 +800,9 @@
               "n": 25,
               "text": "understand a question, please tell us and we will clarify"
             }
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0011.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0011-thumb.png"
         },
         {
           "page": 12,
@@ -887,7 +909,9 @@
               "n": 25,
               "text": "MS. CONRAD: Yes."
             }
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0012.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0012-thumb.png"
         },
         {
           "page": 13,
@@ -994,7 +1018,9 @@
               "n": 25,
               "text": "receive it and we will certainly put it in the record."
             }
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0013.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0013-thumb.png"
         },
         {
           "page": 14,
@@ -1101,7 +1127,9 @@
               "n": 25,
               "text": "you finish. Ms. Conrad may invoke her Fifth Amendment"
             }
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0014.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0014-thumb.png"
         },
         {
           "page": 15,
@@ -1208,7 +1236,9 @@
               "n": 25,
               "text": "MR. LEVY: -- and NIAID, where she works."
             }
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0015.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0015-thumb.png"
         },
         {
           "page": 16,
@@ -1315,7 +1345,9 @@
               "n": 25,
               "text": "MS. CONRAD: On advice of counsel I'm invoking my"
             }
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0016.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0016-thumb.png"
         },
         {
           "page": 17,
@@ -1422,7 +1454,9 @@
               "n": 25,
               "text": "We will proceed pending any ruling on the objection by the"
             }
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0017.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0017-thumb.png"
         },
         {
           "page": 18,
@@ -1529,7 +1563,9 @@
               "n": 25,
               "text": "Fauci's review of any intelligence community or government"
             }
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0018.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0018-thumb.png"
         },
         {
           "page": 19,
@@ -1636,7 +1672,9 @@
               "n": 25,
               "text": "has provided the Minority with all the documents you have."
             }
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0019.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0019-thumb.png"
         },
         {
           "page": 20,
@@ -1669,7 +1707,9 @@
             "24",
             "25",
             "titan aenaRameacmemmsomenmes BATT AS"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0020.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0020-thumb.png"
         },
         {
           "page": 21,
@@ -1737,7 +1777,9 @@
             "8:6                       7:16 11:7                  6:12              approximat",
             "accused                   against                    answer              ely",
             "13:18                     13:2,16,                   8:17                5:3"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0021.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0021-thumb.png"
         },
         {
           "page": 22,
@@ -1817,7 +1859,9 @@
             "9:19                 bipartisan",
             "cannot                       12:15             concerned",
             "10:4,18                7:9"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0022.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0022-thumb.png"
         },
         {
           "page": 23,
@@ -1890,7 +1934,9 @@
             "5:13                                          12:5                       7:13                5:24",
             "correction",
             "s                      currently                  Director"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0023.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0023-thumb.png"
         },
         {
           "page": 24,
@@ -1975,7 +2021,9 @@
             "10:12,23                9:10                       5:5 9:11          inaccurate",
             "Fauci's                                                                                         10:5",
             "13:5,12,"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0024.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0024-thumb.png"
         },
         {
           "page": 25,
@@ -2054,7 +2102,9 @@
             "Kahn                                             15",
             "13:22                  18 11:22,               6:20 7:4,                legitimate          Majority's",
             "introduce                25 14:9                 6,8                        8:2                 7:12"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0025.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0025-thumb.png"
         },
         {
           "page": 26,
@@ -2136,7 +2186,9 @@
             "14,16,21,",
             "move                                           NIH                                              off",
             "23,25"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0026.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0026-thumb.png"
         },
         {
           "page": 27,
@@ -2216,7 +2268,9 @@
             "16,20",
             "14:4                   5:20 6:4,               7:25                                         records",
             "11:8"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0027.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0027-thumb.png"
         },
         {
           "page": 28,
@@ -2295,7 +2349,9 @@
             "9:16                 Rule                    SARS-COV-2                                     starting",
             "setting",
             "15:8,19"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0028.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0028-thumb.png"
         },
         {
           "page": 29,
@@ -2369,7 +2425,9 @@
             "5:9 6:24",
             "15,16,17,",
             "7:4,8,14,"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0029.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0029-thumb.png"
         },
         {
           "page": 30,
@@ -2439,7 +2497,9 @@
             "25 17:20,              12:3,24",
             "13:19",
             "13:5"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0030.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0030-thumb.png"
         },
         {
           "page": 31,
@@ -2490,7 +2550,9 @@
             "and to each and every question asked at the deposition, without counsel for the witness",
             "having to repeat each of these three standing objections after each question is asked.",
             ". 1of 2"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0031.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0031-thumb.png"
         },
         {
           "page": 32,
@@ -2515,7 +2577,9 @@
             "by any taxpayer for the purpose of (1) avoiding tax-related penalties under the U.S. Internal Revenue Code or (2)",
             "promoting, marketing or recommending to another party any tax-related matters addressed herein.",
             "2 of 2"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0032.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0032-thumb.png"
         },
         {
           "page": 33,
@@ -2561,7 +2625,9 @@
             "To ensure compliance with requirements imposed by the U.S. Internal Revenue Service, we inform you that any tax advice contained in",
             "this communication (including any attachments) was not intended or written to be used, and cannot be used, by any taxpayer for the",
             "1 of 3"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0033.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0033-thumb.png"
         },
         {
           "page": 34,
@@ -2603,7 +2669,9 @@
             "Partner",
             "Levy | Firestone | Muse",
             "; 2 of 3"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0034.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0034-thumb.png"
         },
         {
           "page": 35,
@@ -2624,7 +2692,9 @@
             "purpose of (1) avoiding tax-related penalties under the U.S. Internal Revenue Code or (2) promoting, marketing or recommending to",
             "another party any tax-related matters addressed herein.",
             "3 of 3"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0035.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0035-thumb.png"
         },
         {
           "page": 36,
@@ -2673,7 +2743,9 @@
             "provided to the Ranking Member pursuant to Rules 5(C) and 5(K) of the Committee’s Rules of Procedure. As a",
             "courtesy, my staff also notified you that same day that the Committee had initiated the process under its rules to",
             "subpoena Ms. Conrad for a deposition on September 18, 2026. On September 8, 2026, the subpoena and"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0036.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0036-thumb.png"
         },
         {
           "page": 37,
@@ -2694,7 +2766,9 @@
             "Chairman",
             "U.S. Senate Committee on Homeland",
             "Security and Governmental Affairs"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0037.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0037-thumb.png"
         },
         {
           "page": 38,
@@ -2740,7 +2814,9 @@
             "had Ms. Conrad’s emails for months, if not years.) We cannot prepare Ms. Conrad",
             "for a deposition covering 20 years of events without first reviewing records of",
             "those events. We asked to postpone the deposition, so that we could have a"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0038.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0038-thumb.png"
         },
         {
           "page": 39,
@@ -2793,7 +2869,9 @@
             "5 Benjamin Mueller & Glenn Thrush, Inside the DOJ’s Investigation of Fauci and Other Virus",
             "Scientists, N.Y. TIMES (Sept. 5, 2026), https://www.nytimes.com/2026/09/05/health/fauci-",
             "morens-covid-prosecutions.htm1]?searchResultPosition=1."
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0039.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0039-thumb.png"
         },
         {
           "page": 40,
@@ -2846,7 +2924,9 @@
             "whose lawyer submitted in writing a clear intention to invoke the witness’ Fifth Amendment",
             "testimonial rights. SAM DASH, CHIEF COUNSEL: INSIDE THE ERVIN COMMITTEE — THE UNTOLD STORY OF",
             "WATERGATE 191 (1976)."
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0040.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0040-thumb.png"
         },
         {
           "page": 41,
@@ -2894,7 +2974,9 @@
             "| Caution: This is an external email and may be malicious. Please take care when Clicking links or opening",
             "attachments.",
             "10f 5"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0041.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0041-thumb.png"
         },
         {
           "page": 42,
@@ -2939,7 +3021,9 @@
             "From: Salazar, Christina (HSGAC) <Christina Salazar@hsgac.senate.gov>",
             "Date: Wednesday, September 9, 2026 at 11:24AM",
             "2o0f 5"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0042.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0042-thumb.png"
         },
         {
           "page": 43,
@@ -2981,7 +3065,9 @@
             "the deposition notice under 5(K)(1);",
             "3. If not, whether the Ranking Minority Member waived the 72-",
             ". 3 of 5"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0043.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0043-thumb.png"
         },
         {
           "page": 44,
@@ -3028,7 +3114,9 @@
             "Cc: Salazar, Christina (HSGAC)",
             "<Christina Salazar@hsgac.senate.gov>; Krynen, Megan (HSGAC)",
             "4o0f 5"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0044.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0044-thumb.png"
         },
         {
           "page": 45,
@@ -3056,7 +3144,9 @@
             "Senate Homeland Security and Governmental Affairs",
             "Committee",
             ". Siof 5"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0045.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0045-thumb.png"
         },
         {
           "page": 46,
@@ -3083,7 +3173,9 @@
             "September, 2026.",
             "Chairman, Senate Committee on Homeland",
             "Security & Governmental Affairs."
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0046.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0046-thumb.png"
         },
         {
           "page": 47,
@@ -3109,7 +3201,9 @@
             "September, 2026.",
             "Chairman, Senate Committee on Homeland",
             "Security & Governmental Affairs."
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0047.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0047-thumb.png"
         },
         {
           "page": 48,
@@ -3148,7 +3242,9 @@
             "<Christina Salazar@hsgac.senate.gov> wrote:",
             "Good morning —",
             ". 1of 2"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0048.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0048-thumb.png"
         },
         {
           "page": 49,
@@ -3167,7 +3263,9 @@
             "Best,",
             "Christina",
             ". 2 of 2"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0049.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0049-thumb.png"
         },
         {
           "page": 50,
@@ -3225,7 +3323,9 @@
             "deadline.",
             "Thank you,",
             "10f5"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0050.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0050-thumb.png"
         },
         {
           "page": 51,
@@ -3284,7 +3384,9 @@
             "| wanted to touch base with you at the end of the week. We are waiting to hear back from HHS on a couple of questions and will",
             "get back to you on your request.",
             "2o0f 5"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0051.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0051-thumb.png"
         },
         {
           "page": 52,
@@ -3326,7 +3428,9 @@
             "Best regards,",
             "Jackie",
             "3o0f 5"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0052.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0052-thumb.png"
         },
         {
           "page": 53,
@@ -3376,7 +3480,9 @@
             "Please feel free to reach out to each other in order to continue with scheduling the TI.",
             "Pleas let ASL know if we can be of any more assistance.",
             "4of5"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0053.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0053-thumb.png"
         },
         {
           "page": 54,
@@ -3387,7 +3493,9 @@
             "Chad Slater",
             "HHS/ASL",
             ". 5 of 5"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0054.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0054-thumb.png"
         },
         {
           "page": 55,
@@ -3431,7 +3539,9 @@
             "George W. Bush and working on his first inauguration. During his presidency,",
             "Ms. Conrad served as Director of Scheduling and Advance for Secretary of Health",
             "and Human Services Tommy Thompson and later on as a member of the public"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0055.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0055-thumb.png"
         },
         {
           "page": 56,
@@ -3479,7 +3589,9 @@
             "We ask for a reasonable opportunity to obtain and review her records so",
             "that we can advise her and respond to the Committee in an informed way. As we",
             "work with HHS to gain access to her records, we ask for more time to evaluate"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0056.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0056-thumb.png"
         },
         {
           "page": 57,
@@ -3498,7 +3610,9 @@
             "Scott Brooks",
             "Rachel Clattenburg",
             "Counsel for Patricia Conrad"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0057.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0057-thumb.png"
         },
         {
           "page": 58,
@@ -3535,7 +3649,9 @@
             "Chairman",
             "U.S. Senate Committee on Homeland",
             "Security and Governmental Affairs"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0058.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0058-thumb.png"
         },
         {
           "page": 59,
@@ -3559,7 +3675,9 @@
             "is [1 [nsertcommaater“counseFsoireadsOnace ofcounsel Fminokingmy= |",
             "[is [20 [Insert comma aer‘couset soltteads Onan ofeounes, Fminoknemy™ |",
             "[7 [2 ___[Inserecomma aner‘oouse soiteadsOnanvewofcousel.Tminvoxnamy |"
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0059.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0059-thumb.png"
         },
         {
           "page": 60,
@@ -3572,7 +3690,9 @@
             "Insert “and” after “29,” so it reads “Rule 29, and Committee Rule 11”.",
             "Change “To protect and warrant” to “protect against unwarranted”.",
             "lis |e Change “indicated her indication” to “indicated her intention”."
-          ]
+          ],
+          "img": "assets/pages/2026-12-09_conrad-deposition/p0060.png",
+          "thumb": "assets/pages/2026-12-09_conrad-deposition/p0060-thumb.png"
         }
       ]
     },

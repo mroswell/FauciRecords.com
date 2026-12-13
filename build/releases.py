@@ -75,7 +75,7 @@ RELEASES = [
         ),
         "kind": "transcript",
         "section": "fauci",
-        "has_page_images": False,
+        "has_page_images": True,
         "link_only": False,
         "parts": [
             {"title": "Deposition transcript", "pages": 60,

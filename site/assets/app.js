@@ -207,20 +207,30 @@
       r.transcript.forEach(function (pg) {
         var block = el("div", "tpage");
         var label = pg.label || ("PDF page " + pg.page);
-        var inner;
+        var textHtml;
         if (pg.lines) {
-          inner = '<ol class="tlines">' + pg.lines.map(function (l) {
+          textHtml = '<ol class="tlines">' + pg.lines.map(function (l) {
             return '<li value="' + l.n + '">' + esc(l.text) + "</li>";
           }).join("") + "</ol>";
         } else {
-          inner = '<div class="texhibit">' +
-            (pg.ocr ? '<span class="ocr-flag">OCR — scanned exhibit</span>' : "") +
+          textHtml = '<div class="texhibit">' +
+            (pg.ocr ? '<span class="ocr-flag">OCR — scanned page</span>' : "") +
             (pg.body && pg.body.length
               ? pg.body.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("")
               : '<p class="empty">[No machine-readable text on this page.]</p>') +
             "</div>";
         }
-        block.innerHTML = '<div class="tpage__label mono">' + esc(label) + "</div>" + inner;
+        var header = '<div class="tpage__label mono">' + esc(label) + "</div>";
+        if (pg.img) {
+          block.innerHTML = header +
+            '<div class="pageblock">' +
+              '<div class="pageblock__img"><img class="pageblock__scan" loading="lazy" src="' +
+                esc(pg.img) + '" alt="Scan of ' + esc(label) + '"></div>' +
+              '<div class="transcript">' + textHtml + "</div>" +
+            "</div>";
+        } else {
+          block.innerHTML = header + textHtml;
+        }
         tWrap.appendChild(block);
       });
       root.appendChild(tWrap);
