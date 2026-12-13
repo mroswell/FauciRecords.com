@@ -1,0 +1,127 @@
+/* Gmail-style reader (prototype) for released emails. Loads data/emails/<id>.json
+   (threaded messages parsed from the committed OCR text) and renders an inbox:
+   a thread list that opens into a reading view. */
+(function () {
+  "use strict";
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+  function el(tag, cls, html) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (html != null) n.innerHTML = html;
+    return n;
+  }
+  function getParam(name) {
+    var m = new RegExp("[?&]" + name + "=([^&]+)").exec(window.location.search);
+    return m ? decodeURIComponent(m[1]) : null;
+  }
+  // "Conrad, Patricia" -> "Patricia Conrad"
+  function nm(s) {
+    var m = /^([^,]+),\s*(.+)$/.exec(s || "");
+    return m ? (m[2] + " " + m[1]).trim() : (s || "(unknown)");
+  }
+  function firstName(s) { var p = nm(s).split(" "); return p[0]; }
+  var MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  function fmtIso(iso) {
+    if (!iso) return "";
+    var d = iso.slice(0, 10).split("-");
+    return MONTHS[+d[1] - 1] + " " + (+d[2]) + ", " + d[0];
+  }
+  function snippet(body, n) { return (body || "").replace(/\s+/g, " ").trim().slice(0, n || 100); }
+
+  var data, root, id;
+
+  function header(extra) {
+    return '<div class="exhibit-head">' +
+      '<a class="backlink" href="release.html?id=2026-12-09_conrad-deposition">← Conrad deposition release</a>' +
+      '<h1 class="exhibit-title">' + esc(data.title) + "</h1>" +
+      '<p class="exhibit-summary">' + data.count + " messages in " + data.threads.length + " threads, reconstructed from the released email PDFs. Redactions appear as in the original.</p>" +
+      (extra || "");
+  }
+
+  function renderList(q) {
+    root.innerHTML = "";
+    root.appendChild(el("div", null, header(
+      '<div class="searchbox mail-search"><span class="icn">⌕</span>' +
+      '<input id="mail-q" type="search" autocomplete="off" placeholder="Search these emails…" value="' + esc(q || "") + '"></div>')));
+
+    var list = el("div", "maillist");
+    var ql = (q || "").toLowerCase();
+    var shown = 0;
+    data.threads.forEach(function (t, ti) {
+      if (ql) {
+        var hay = (t.subject + " " + t.participants.join(" ") + " " +
+          t.messages.map(function (m) { return m.body; }).join(" ")).toLowerCase();
+        if (hay.indexOf(ql) < 0) return;
+      }
+      shown++;
+      var people = t.participants.map(firstName).join(", ");
+      var last = t.messages[t.messages.length - 1];
+      var row = el("a", "mailrow");
+      row.href = "#t" + ti;
+      row.addEventListener("click", function (e) { e.preventDefault(); openThread(ti, q); });
+      row.innerHTML =
+        '<span class="mailrow__people">' + esc(people) + (t.messages.length > 1 ? ' <span class="mailrow__n">' + t.messages.length + "</span>" : "") + "</span>" +
+        '<span class="mailrow__main"><span class="mailrow__subj">' + esc(t.subject) + "</span>" +
+        '<span class="mailrow__snip"> — ' + esc(snippet(last.body, 120)) + "</span></span>" +
+        '<span class="mailrow__date">' + esc(fmtIso(t.lastDate)) + "</span>";
+      list.appendChild(row);
+    });
+    if (!shown) list.appendChild(el("p", "section__sub", "No messages match “" + esc(q) + "”."));
+    root.appendChild(list);
+
+    var input = document.getElementById("mail-q");
+    input.addEventListener("input", function () {
+      var v = input.value;
+      clearTimeout(input._t);
+      input._t = setTimeout(function () { renderList(v); document.getElementById("mail-q").focus(); }, 150);
+    });
+  }
+
+  function openThread(ti, q) {
+    var t = data.threads[ti];
+    root.innerHTML = "";
+    var back = el("div", "exhibit-head");
+    back.innerHTML = '<a class="backlink" href="#" id="mail-back">← Inbox</a>' +
+      '<h1 class="exhibit-title" style="font-size:1.6rem">' + esc(t.subject) + "</h1>" +
+      '<p class="exhibit-summary">' + t.messages.length + " message" + (t.messages.length > 1 ? "s" : "") + "</p>";
+    root.appendChild(back);
+    document.getElementById("mail-back").addEventListener("click", function (e) { e.preventDefault(); renderList(q); });
+
+    var wrap = el("div", "mailthread");
+    t.messages.forEach(function (m) {
+      var msg = el("article", "mailmsg");
+      var to = (m.to || []).map(nm).join(", ");
+      var cc = (m.cc && m.cc.length) ? '<div class="mailmsg__line"><b>Cc:</b> ' + esc(m.cc.map(nm).join(", ")) + "</div>" : "";
+      msg.innerHTML =
+        '<div class="mailmsg__head">' +
+          '<div class="mailmsg__from">' + esc(nm(m.from)) + "</div>" +
+          '<div class="mailmsg__date">' + esc(fmtIso(m.date_iso) || m.date || "") + "</div>" +
+        "</div>" +
+        '<div class="mailmsg__line"><b>To:</b> ' + esc(to) + "</div>" + cc +
+        '<div class="mailmsg__body">' + esc(m.body || "").replace(/\n/g, "<br>") + "</div>";
+      wrap.appendChild(msg);
+    });
+    root.appendChild(wrap);
+    window.scrollTo(0, 0);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    id = getParam("id") || "conrad-emails";
+    root = document.getElementById("email-root");
+    fetch("data/emails/" + id + ".json")
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        data = d;
+        document.title = data.title + " — The Fauci Records";
+        renderList("");
+      })
+      .catch(function () {
+        root.innerHTML = '<div class="exhibit-head"><a class="backlink" href="index.html">← All releases</a>' +
+          '<h1 class="exhibit-title">Inbox not found</h1></div>';
+      });
+  });
+})();

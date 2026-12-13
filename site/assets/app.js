@@ -186,7 +186,9 @@
         var href = p.pdf_url || r.sourceUrl;
         var pages = p.pages ? ' <span class="mono" style="color:var(--ink-faint);font-size:.72rem">(' + p.pages.toLocaleString() + " pp.)</span>" : "";
         var reader = p.slug === "conrad-texts"
-          ? ' · <a href="messages.html?part=conrad-texts">Read as a conversation →</a>' : "";
+          ? ' · <a href="messages.html?part=conrad-texts">Read as a conversation →</a>'
+          : p.slug === "conrad-email-1"
+          ? ' · <a href="email.html?id=conrad-emails">Read as an inbox →</a>' : "";
         return '<li class="fact"><span class="fact__text">' +
           '<a href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(p.title) + "</a>" + pages + reader +
           "</span></li>";
