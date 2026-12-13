@@ -112,6 +112,23 @@ def _load_transcript(slug):
     return out
 
 
+def _load_continuous(slug):
+    """Load a continuous document's committed per-page OCR text (pNNNN.txt),
+    reflowed into readable paragraphs for display and search."""
+    d = os.path.join(TEXT_DIR, slug)
+    if not os.path.isdir(d):
+        print(f"  WARNING: continuous text not found for {slug}")
+        return []
+    files = sorted(f for f in os.listdir(d) if re.match(r"p\d+\.txt$", f))
+    pages = []
+    for f in files:
+        p = int(re.findall(r"\d+", f)[0])
+        with open(os.path.join(d, f)) as fh:
+            raw = fh.read()
+        pages.append({"page": p, "text": repair_paragraphs(reflow_text(raw))})
+    return pages
+
+
 def _assemble_releases(aug29_exhibits):
     """Compose the release-oriented array. Aug 29 reuses the fully-built exhibits
     (page scans + corrected text) and its five claims; other releases carry their
@@ -143,6 +160,8 @@ def _assemble_releases(aug29_exhibits):
         }
         if r["kind"] == "transcript":
             item["transcript"] = _load_transcript(r["slug"])
+        elif r["kind"] == "continuous" and not r.get("link_only"):
+            item["document"] = _load_continuous(r["slug"])
         out.append(item)
     return out
 

@@ -4271,6 +4271,239 @@
         }
       ],
       "highlights": []
+    },
+    {
+      "slug": "2026-06-05_nih-monkeypox-warnings",
+      "date": "2026-06-05",
+      "dateDisplay": "June 5, 2026",
+      "title": "NIH Monkeypox Shipments and the 2026 Smuggling Charges",
+      "event": "HSGAC investigation into pathogen-shipment practices",
+      "summary": "Records on how NIH's Rocky Mountain Laboratories and affiliated researchers shipped and transported monkeypox and other pathogen samples, released alongside the June 2026 federal charges against two NIH virologists. The document is reproduced below from the released PDF; the claims are stated as framed in the Committee's release.",
+      "sourceUrl": "https://www.paul.senate.gov/2026-06-05_final-release/",
+      "sourcePdfUrl": null,
+      "kind": "continuous",
+      "section": "fauci",
+      "linkOnly": false,
+      "hasPageImages": false,
+      "intro": null,
+      "parts": [],
+      "exhibits": [],
+      "claims": [
+        {
+          "id": "mpox-c1",
+          "number": 1,
+          "headline": "Two NIH scientists were charged with smuggling monkeypox through Detroit airport.",
+          "body": "On January 25, 2026, NIH Rocky Mountain Laboratories virologists Vincent Munster and Claude Kwe landed at Detroit Metropolitan Airport carrying a large black plastic case that, according to the charging documents, they told Customs officers contained only diagnostics and testing equipment. Investigators reported finding 113 microcentrifuge tubes inside; of the 20 the FBI tested, 17 contained deactivated monkeypox virus. On June 2, 2026, both were charged with conspiracy to smuggle monkeypox into the United States and making false statements to federal law enforcement.",
+          "facts": [
+            {
+              "text": "Munster and Kwe were charged on June 2, 2026 with conspiracy to smuggle monkeypox into the U.S. and making false statements to federal law enforcement.",
+              "cites": []
+            }
+          ]
+        },
+        {
+          "id": "mpox-c2",
+          "number": 2,
+          "headline": "The Committee described the incident as part of a broader pattern, not an isolated lapse.",
+          "body": "In its release, the Committee characterized the January 2026 incident as \"not an isolated lapse, but part of a broader pattern of treating rules for moving dangerous pathogens as negotiable, stretching back at least a decade.\"",
+          "facts": [
+            {
+              "text": "The Committee's release characterized the charge as part of a broader pattern stretching back at least a decade.",
+              "cites": []
+            }
+          ]
+        },
+        {
+          "id": "mpox-c3",
+          "number": 3,
+          "headline": "A 2011 EcoHealth Alliance email discussed having Munster hand-carry samples on a commercial flight.",
+          "body": "In a 2011 email about shipping samples from Congo to NIH's Rocky Mountain Laboratories, an EcoHealth Alliance researcher proposed that Munster could \"hand carry\" samples in viral transport media on dry ice during a later trip, adding: \"I think you can take up to 2kg with you on commercial flights.\"",
+          "facts": [
+            {
+              "text": "A 2011 EcoHealth Alliance email floated having Munster hand-carry Congo samples on a commercial flight, stating \"I think you can take up to 2kg with you on commercial flights.\"",
+              "cites": [
+                "mpox-h1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mpox-c4",
+          "number": 4,
+          "headline": "A 2013 NIH MERS-coronavirus shipment to the Baric lab was labeled \"diagnostic, not infectious.\"",
+          "body": "In 2013, NIH moved to distribute a Jordan strain of MERS coronavirus to a group of investigators that included Munster at Rocky Mountain Laboratories and Ralph Baric at the University of North Carolina. The shipment sent to the Baric Lab was labeled \"diagnostic, not infectious,\" which a colleague flagged as \"a big problem\"; the shipment also lacked an itemized list of contents and the dangerous-goods declaration.",
+          "facts": [
+            {
+              "text": "The 2013 MERS shipment to the Baric Lab was labeled \"diagnostic, not infectious\" and flagged by a colleague as \"a big problem.\"",
+              "cites": [
+                "mpox-h2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mpox-c5",
+          "number": 5,
+          "headline": "An NIH official warned Munster that an unauthorized Omicron shipment could draw press or congressional scrutiny.",
+          "body": "In December 2021, Munster told colleagues he would arrange an international shipment of the Omicron variant \"without the involvement of NIH shipping.\" An NIH official warned him in writing that doing so risked becoming \"a Washington Post moment or congressional inquiry,\" and noted that his facility, Rocky Mountain Laboratories, had no approved shipping procedures on file.",
+          "facts": [
+            {
+              "text": "An NIH official warned Munster in writing that a planned unauthorized Omicron shipment risked becoming \"a Washington Post moment or congressional inquiry.\"",
+              "cites": [
+                "mpox-h3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mpox-c6",
+          "number": 6,
+          "headline": "Emails indicate samples in this network had gone missing in transit before.",
+          "body": "In a 2022 email exchange with the subject line \"inactivation diagnostic lysis buffers MPX,\" a colleague asked Munster whether he had ever recovered his luggage; Munster replied, \"[n]ope, so no Congo basin clade for now,\" indicating the lost luggage had carried Congo Basin monkeypox material. In a separate 2022 exchange, a collaborator urged Munster to contact DARPA about coronavirus samples; Munster replied he would, adding that a shipment had earlier been lost.",
+          "facts": [
+            {
+              "text": "Munster indicated that lost luggage had contained Congo Basin monkeypox material, writing \"[n]ope, so no Congo basin clade for now.\"",
+              "cites": [
+                "mpox-h4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mpox-c7",
+          "number": 7,
+          "headline": "Researchers had returned from the Congo with monkeypox samples before the 2026 incident.",
+          "body": "In April 2024, Kwe wrote that he and his colleagues had \"just returned from the Congo with DNA from MPOX positive samples.\" A related NIH sequencing request logged 35 monkeypox virus DNA samples derived from human patients and answered \"Yes\" when asked whether the samples contained or were derived from a regulated \"select agent.\"",
+          "facts": [
+            {
+              "text": "A 2024 NIH sequencing request logged 35 monkeypox DNA samples from the Congo, logged as derived from a regulated select agent.",
+              "cites": [
+                "mpox-h5"
+              ]
+            }
+          ]
+        }
+      ],
+      "highlights": [
+        {
+          "id": "mpox-h1",
+          "label": "2011 EcoHealth Alliance email discussing hand-carrying samples on a commercial flight",
+          "pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "id": "mpox-h2",
+          "label": "2013 MERS shipment labeled \"diagnostic, not infectious\"",
+          "pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "id": "mpox-h3",
+          "label": "2021 NIH warning about an unauthorized Omicron shipment",
+          "pages": [
+            12,
+            13
+          ]
+        },
+        {
+          "id": "mpox-h4",
+          "label": "2022 emails about lost luggage containing Congo Basin monkeypox material",
+          "pages": [
+            14,
+            15
+          ]
+        },
+        {
+          "id": "mpox-h5",
+          "label": "2024 NIH sequencing request for 35 monkeypox DNA samples from the Congo",
+          "pages": [
+            16,
+            18
+          ]
+        }
+      ],
+      "document": [
+        {
+          "page": 1,
+          "text": "Chairman Rand Paul, M.D.\nU.S. SENATE COMMITTEE ON HOMELAND SECURIT Y AND GOVERNMENTAL AFFAIRS\nNEW DOCUMENTS SHOW YEARS OF WARNINGS AND WORKAROUNDS\nBEFORE NIH SCIENTISTS WERE CHARGED WITH ATTEMPTING TO\nSMUGGLE MONKEYPOX INTO U.S.\n\nOn January 25, 2026, two National Institutes of Health (NIH) Rocky Mountain Laboratories virologists Vincent Munster and Claude Kwe landed at Detroit Metropolitan Airport after a nine-day trip to the Republic of the Congo, where a monkeypox outbreak was underway. They were carrying a large black plastic case that they falsely told Customs officers contained only diagnostics and testing equipment. Inside, investigators found 113 microcentrifuge tubes packed in Styrofoam coolers. Of the 20 the FBI has since tested, 17 contained deactivated monkeypox virus, one contained chickenpox virus, and two contained only human DNA. On June 2, 2026, Munster and Kwe were charged with conspiracy to smuggle monkeypox into the United States and making false statements to federal law enforcement.\n\nToday, Chairman Paul is releasing new documents from the Committee’s ongoing investigation showing that this was not an isolated lapse, but part of a broader pattern of treating rules for moving dangerous pathogens as negotiable, stretching back at least a decade.\n\nWHAT THE DOCUMENTS SHOW\n\n1       EcoHealth Alliance discussed having Munster hand-carry samples on a commercial flight. In a 2011 email about shipping samples from Congo to NIH’s Rocky Mountain Laboratories, an EcoHealth Alliance researcher noted that the courier could not transport dry ice and floated an alternative: “take our chances” shipping some samples in lysis buffer and serum on wet ice, while Munster could “hand carry” another set in viral transport media on dry ice during a later trip. “I think you can take up to 2kg with you on commercial flights,” the researcher wrote.\n\n2       “Just diagnostics” had a history within this research network.\n\nIn 2013, NIH moved to distribute a Jordan strain of MERS coronavirus to a group of investigators that included Munster at Rocky Mountain Laboratories and Ralph Baric at the University of North Carolina. The shipment NIH sent to the Baric Lab was incorrectly labeled as “diagnostic, not infectious,” a mistake flagged as “a big problem.” The shipment also lacked an itemized list of contents and the dangerous-goods declaration.\n\n3       Officials previously warned Munster that improper shipments could become a national scandal. In December 2021, Munster told colleagues he would arrange an international shipment of the Omicron variant “without the involvement of NIH shipping.” An NIH official warned him, in writing, that doing so risked becoming “a Washington Post moment or congressional inquiry,” and noted that his facility, Rocky Mountain Laboratories, had no approved shipping procedures on file.\n\n4       Pathogen samples in this network had gone missing in transit before.\n\nIn a 2022 email exchange with the subject line “inactivation diagnostic lysis buffers MPX,” a colleague asked Munster whether he had ever recovered his luggage; Munster replied, “[n]ope, so no Congo basin clade for now,” indicating the lost luggage had carried Congo Basin monkeypox material. In a separate 2022 exchange, a collaborator urged Munster to contact DARPA “asap” about sending coronavirus samples to the U.S. Army Medical Research Institute of Infectious Diseases (USAMRIID); Munster replied that he would, adding that “numbnuts lost the first shipment.”\n\n5       Returning from the Congo with monkeypox samples had happened before.\n\nIn April 2024, Kwe wrote that he and his colleagues had “just returned from the Congo with DNA from MPOX positive samples.” A related NIH sequencing request logged 35 monkeypox virus DNA samples derived from human patients and answered “Yes” when asked whether the samples contained or were derived from a regulated “select agent.”"
+        },
+        {
+          "page": 2,
+          "text": "From: Jon Epstein <Q @ cc ohealthalliance.org>\nTo: \"Feldmann, Heinrich (NIH/NIAID) 1 BRE onisid nin gov>, \"Munster, Vincent\n(NIH/NIAID) [F]\" A ecerermemeri .Z0v>, ‘Patricia Reed’\n@yahoo.com>, Ken Cameron <E Owes.org>, \"William B. Karesh,\nD.V.M\" (@ecohealthalliance.org>\nSubject: RE: Update on World Courier shipping of samples from Congo\nDate: Fri, 16 Sep 2011 19:05:37 -0400\nImportance: Normal\nInline-Images: image004.jpg; image001.jpg\n\nI’m pretty sure dry ice is available in Kinshasa as well, but the rep said that World Courier actually uses some third party cargo company that won’t ship anything with dry ice.\n\nUnfortunately, November is probably too late to begin processing the samples because our grant is due Dec 7th and we’d want to have the data to include in the preliminary section.\n\nAnother option is that we could take our chances shipping the samples in lysis buffer with the serum samples on wet ice, and then when Vincent is over in November perhaps he could hand carry the other set of samples in VTM on dry ice? | think you can take up to 2kg with you on commercial flights.\n\n-Jon\nJonathan H. Epstein DVM, MPH\nAssociate Vice President\n( 10) EcoHealth Alliance\n\\S\nEcoHealth Alliance\n| 460 West 34th Street - 17th floor | New York, NY 10001\nES is) | A bie) I (EA otic)\nwww.ecohealthalliance.org\n\nEcoHealth Alliance empowers local conservation scientists worldwide to protect nature and safeguard ecosystem and human health.\n\nFrom: Feldmann, Heinrich (NIH/NIAID) [E] [mailto {J @niaid.nih.gov]\nSent: Friday, September 16, 2011 6:49 PM\nTo: Jon Epstein; Munster, Vincent (NIH/NIAID) [F]; ‘Patricia Reed'; Ken Cameron; William B. Karesh, D.V.M\nSubject: RE: Update on World Courier shipping of samples from Congo\n\nThis is strange — all BSL4 shipments that World Courier does for us are on dry ice. The entire IATA transport system is based on dry ice shipment. Could the reason be a lack of access to dry ice? In that case, | think you can get dry ice from Kinshasa."
+        },
+        {
+          "page": 3,
+          "text": "I am sure that the serum will be fine on wet ice. The other option is that we use the class III cabinets for aliquoting (we could even use the portable ones for those specimens). This way we can keep an aliquot for future analysis. Vincent will be back in Brazzaville in November and could work on that if this is not too late.\n\nHeinz\nFrom: Jon Epstein [mailto:       @ecohealthalliance.org]\nSent: Friday, September 16, 2011 3:36 PM\nTo: Munster, Vincent (NIH/NIAID) [F]; 'Patricia Reed'; Ken Cameron; Feldmann, Heinrich (NIH/NIAID) [E]; William B.\nKaresh, D.V.M\nSubject: Update on World Courier shipping of samples from Congo\nImportance: High\nHi guys,\n\nI just spoke with World Courier about transporting the bat samples from Brazzaville to Hamilton Montana. The good news is that they will pick up from Brazzaville. However, we have a challenge with respect to cold chain: 1) They cannot provide, nor will they transport dry ice. I asked about whether they would transport a dry shipper, and the representative thought so, but is getting confirmation\n\n2) My understanding is that we don’t have access to a dry shipper in Brazzaville, and that it could take weeks, if not longer to buy one and get it set up for sample transport (am I correct?)\n\nSo, I have two thoughts about this, and I defer to Heinz and Vincent on this… Should we attempt to transport only the sera on wet ice packs? I’m thinking that at least antibodies are fairly stable and though the samples will thaw, we should still be able to detect EBOV antibodies if they’re present. Or, do you think we could send the throat, rectal, and urine swabs in Nuclisens lysis buffer as well, with the hope that nucleic acid would survive a thaw process as well? I would have liked to send the set in VTM, but I’m sure we would lose any opportunity to culture virus without proper cold chain.\n\nThe samples would go via France (the World Courier office based there is in charge of Congo). I didn’t, but will ask if they could add dry ice to the package once it reaches France for the transit between there and the US, for what it’s worth.\n\nIs there another way to source a dry shipper rapidly? From Kinshasa? Any other thoughts?\n\nI started a job order for the shipment with our account: Job #9400, if anyone needs to reference it.\n\nThanks,\nJon\nJonathan H. Epstein DVM, MPH\nAssociate Vice President\nEcoHealth Alliance"
+        },
+        {
+          "page": 4,
+          "text": "| 460 West 34th Street – 17th floor | New York, NY 10001\n             (direct) |               (mobile) |              (EHA office)\nwww.ecohealthalliance.org\n\nEcoHealth Alliance empowers local conservation scientists worldwide to protect nature and safeguard ecosystem and human health."
+        },
+        {
+          "page": 5,
+          "text": "From: EE (N14 /Niai0) [€)\" < @niaid.nin.gov>\nTo: EE (\\14/siaiv) (€)\" < @niaid.nih.gov>\nSubject: FW: MERS CoV\nDate: Thu, 22 Jan 2015 09:47:09 -0500\nImportance: Normal\nThis is the email about the incident we know about.\nBiologist\nNIH/NIAID/LID/ERVS\n:\n\nThe information in this e-mail and any of its attachments is confidential and may contain sensitive information. It should not be used by anyone who is not the original intended recipient. If you have received this e-mail in error please inform the sender and delete it from your mailbox or any other storage devices. The National Institute of Allergy and Infectious Diseases (NIAID) shall not accept liability for any statement made that are the sender’s own and not expressly made on behalf of the NIAID by one of its representatives.\n\nFrom: <Sims>, Amy Sims <HE email. unc. edu>\nDate: Monday, September 23, 2013 2:01 PM\nTo: \"Vogel, Leatrice (NIH/NIAID) [E]\" (@uiaid.nih.gov>\nCc: Kanta Subbarao <M @niaid.nih.gov>. (NIH/NIAID) [E]\"\n<E Onviaid. nib. gov>, \"Baric, Ralph\" (@email.unc.edu>\nSubject: Re: MERS CoV\nDear Kanta and Lea,\n| have been out for the last three weeks on various trips.\n| am officially back now and sifting through piles of emails and documents.\n\nAs such | have just realized that there was a big problem with the shipment of MERS from you guys. It was shipped as diagnostic, not infectious.\n\nThere's nothing that | can do about it now but this might cause us issues with the CDC. In the paperwork I've been given there was no itemized list of what was included the shipment. Can you please provide me with a letter stating what was in the shipment that | can include with the documentation | do have? The CDC prefers to see the dangerous goods declaration but obviously one wasn't generated for this shipment. | appreciate it. Thank you, Amy\n\nOn Sep 3, 2013, at 10:58 AM, Vogel, Leatrice (NIH/NIAID) [E] wrote:"
+        },
+        {
+          "page": 6,
+          "text": "Hello -\n\nI wanted to let you know we have packed the shipment of MERS for you and left it with our shipping department for overnight delivery by FedEx.\n\nIt should be billed to your account with your requested PO.\nYou will be getting 0.5ml of MERS-CoV/Hu/Jordan-N3/2012 p2 V81.\nThe titer on Vero 81 cells was 10^6.5 TCID50/ml\nPlease confirm receipt of the package tomorrow.\nThank you\nLea Vogel\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\nLeatrice N. Vogel\nBiologist\n(voice)\n(fax)\n{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{\nPlease consider the environment before printing.\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\nDisclaimer:\n\nThe information in this e-mail and any of its attachments is confidential and may contain sensitive information. It should not be used by anyone who is not the original intended recipient. If you have received this e-mail in error please inform the sender and delete it from your mailbox or any other storage devices. The National Institute of Allergy and Infectious Diseases (NIAID) shall not accept liability for any statement made that are the sender’s own and not expressly made on behalf of the NIAID by one of its representatives.\n\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\nFrom: <Sims>, Amy C <            @email.unc.edu<mailto:         @email.unc.edu>>\nDate: Friday, August 23, 2013 2:48 PM\nTo: \"Subbarao, Kanta (NIH/NIAID) [E]\" <           @niaid.nih.gov<mailto:         @niaid.nih.gov>>\nCc: Leatrice Vogel <      @niaid.nih.gov<mailto:    @niaid.nih.gov>>,                (NIH/NIAID) [E]\"\n<             @niaid.nih.gov<mailto:           @niaid.nih.gov>>, \"Baric, Ralph\"\n<      @email.unc.edu<mailto:         @email.unc.edu>>\nSubject: Re: MERS CoV\nAll,\nI finally got our CDC import permit approved. It is attached.\n\nWe would like to obtain the Jordan isolate of MERS-CoV at your earliest convenance."
+        },
+        {
+          "page": 7,
+          "text": "Also, please note that as the virus has been amplified in a laboratory setting UNC's Environmental Health and Safety office requires that the virus be shipped as a category A infectious substance.\n\nWe can provide shipping materials if need be but the virus must be shipped with this documentation.\n\nI mention this as the shipment to Vanderbilt went category B.\n\nOur Fedex number is              and if the following could be added as the customer number or PO that would be great!\n\nIf you have any questions please let me know.\nThank you so much! Amy\nBegin forwarded message:\nFrom: \"Sims, Amy C\" <           @email.unc.edu<mailto:          @email.unc.edu><mailto:         @email.unc.edu>>\nDate: July 29, 2013 5:51:48 PM EDT\nTo: \"             @niaid.nih.gov<mailto:           @niaid.nih.gov><mailto:           @niaid.nih.gov>\"\n<              @niaid.nih.gov<mailto:            @niaid.nih.gov><mailto:          @niaid.nih.gov>>, \"Vogel, Leatrice\n(NIH/NIAID)\" <        @niaid.nih.gov<mailto:     @niaid.nih.gov><mailto:    @niaid.nih.gov>>,\n(NIH/NIAID)\" <             @mail.nih.gov<mailto:           @mail.nih.gov><mailto:         @mail.nih.gov>>\nCc: \"Baric, Ralph S\" <     @email.unc.edu<mailto:       @email.unc.edu><mailto:     @email.unc.edu>>\nSubject: Fwd: MERS CoV\nHi,\nThis is Amy Sims from the Baric lab.\n\nI've attached the CDC import permit form filled out for us to acquire the Jordan strain of MERS-CoV.\n\nWould you please review it and make sure that I haven't made any errors?\n\nAlso, UNC's EHS requires that we receive the virus as a category A infectious shipment. Is there anything I can do to help with the shipment?\n\nDo you need anything else from me while we wait for the permit to be approved?\n\nThank you, Amy\n-----Original Message-----\nFrom: Subbarao, Kanta (NIH/NIAID) [E] [mailto:              @niaid.nih.gov]"
+        },
+        {
+          "page": 8,
+          "text": "Sent: Tuesday, June 25, 2013 10:55 AM\nTo: Baric, Ralph S; Denison, Mark (NIH); Munster, Vincent (NIH/NIAID) [E];\n              @gmail.com<mailto:               @gmail.com><mailto:                   @gmail.com>\nCc:                    CDR USARMY MEDCOM AFHSC (US);                            (NIH/NIAID) [E]; Vogel, Leatrice (NIH/NIAID) [E]\nSubject: MERS CoV\nDear Ralph, Mark, Vincent and Matt-\nI received the MERS CoV isolate from Jordan from                    at\n\nNAMRU-3 in Egypt through                    (cced) in the Armed Forces Health Surveillance Center (AFHSC). I asked for permission to share the virus with you.\n\nIf you read the email chain below, you will see that           has said that 'We have no problem with your sharing aliquots with the colleagues mentioned in your email. All we ask is the opportunity to foster future research between your colleagues and ours and that AFHSC-GEIS and NAMRU-3 (especially                  ) be acknowledged in published research involving this pathogen.'\n\nI am sure you will not hesitate to agree to this and that you will honor his request.\n\nPlease send me a copy of your CDC shipping permit and cc           and Lea.\nThe name of the virus is MERS-CoV Hu/Jordan-N3/2012\n\nWe will have to run your paperwork by our Safety office but will work to get you an aliquot as soon as possible.\n\nBest regards,\nKanta\n--\nKanta Subbarao, MD, MPH\n\nChief, Emerging Respiratory Viruses Section Laboratory of Infectious Diseases, NIAID, NIH\n\nPhone:\nFax:\nEmail:           @niaid.nih.gov<mailto:             @niaid.nih.gov><mailto:              @niaid.nih.gov>\n*******************************************\nThe information in this e-mail and any of its attachments is confidential\nand may contain sensitive information. It should not be used by anyone who\nis not the original intended recipient. If you have received this e-mail\nin error please inform the sender and delete it from your mailbox or any\nother storage devices. National Institute of Allergy and Infectious\nDiseases shall not accept liability for any statements made that are\nsender's own and not expressly made on behalf of the NIAID by one of its\nrepresentatives.\n*******************************************\nOn 6/25/13 10:18 AM,                       CDR USARMY MEDCOM AFHSC (US)\""
+        },
+        {
+          "page": 9,
+          "text": "<                    .mil@mail.mil<mailto:                       .mil@mail.mil><mailto:   .mil@mail.mil>>\nwrote:\nClassification: UNCLASSIFIED\nCaveats: NONE\nKanta,\n\nGlad to hear the work is going well. We have no problem with your sharing aliquots with the colleagues mentioned in your email. All we ask is the opportunity to foster future research between your colleagues and ours and that AFHSC-GEIS and NAMRU-3 (especially                )be acknowledged in published research involving this pathogen.\n\nAlso, I'm in the midst of arranging the delivery of another aliquot to the Naval Medical Research Center in Maryland. I've already asked that they supply you with another aliquot once they have grown it sufficiently and they have agreed. I assume you are still interested in acquiring and additional sample? Let me know.\n\nPhD\nCDR, PHS\nLeader, Respiratory Pillar Activities\nDivision of GEIS\nArmed Forces Health Surveillance Center (AFHSC)\nPhone:\nMobile:\nE-mail:                     .mil@mail.mil<mailto:                      .mil@mail.mil>\n<mailto                      .mil@mail.mil>\n-----Original Message-----\nFrom: Subbarao, Kanta (NIH/NIAID) [E] [mailto:       @niaid.nih.gov]\nSent: Tuesday, June 25, 2013 9:41 AM\nTo:                 J CDR USARMY MEDCOM AFHSC (US)\nCc:                      COL USARMY MEDCOM AFHSC (US);\n(NIH/NIAID) [E]\nSubject: MERS CoV\nDear      -\n\nThe Jordan isolate that we received from N3 grew well in cell culture, so we are preparing to begin some experiments. Thank you for your help in getting this virus.\n\nFrom the email correspondence with Dr. Lisa Hensley at the NIAID IRF in Frederick, I understood that we had your permission to share the virus with her."
+        },
+        {
+          "page": 10,
+          "text": "Several other people have been asking whether they can get an aliquot. I am including their names and affiliations below:\n\nRalph Baric, Univ of North Carolina\nMark Denison, Vanderbilt Univ\nMatthew Frieman, Univ of Maryland\nVincent Munster, NIAID Rocky Mountain Lab\n\nAll of these investigators have BSL3 (or BSL4 in the case of RML) labs and are experienced virologists. Please let me know if I can direct them to you for permission. I would be happy to ship the virus to them if you cc me.\n\nThank you again. Please let me know if there are projects that we could work on together. Is there an effort to do some serosurveys in members of the military who have been stationed in the region?\n\nBest wishes,\nKanta\n--\nKanta Subbarao, MD, MPH\n\nChief, Emerging Respiratory Viruses Section Laboratory of Infectious\n\nPhone:\nFax:\nEmail:           @niaid.nih.gov<mailto:            @niaid.nih.gov><mailto:   @niaid.nih.gov>\n*******************************************\n\nThe information in this e-mail and any of its attachments is confidential and may contain sensitive information. It should not be used by anyone who is not the original intended recipient. If you have received this e-mail in error please inform the sender and delete it from your mailbox or any other storage devices. National Institute of Allergy and Infectious Diseases shall not accept liability for any statements made that are sender's own and not expressly made on behalf of the NIAID by one of its representatives.\n\n*******************************************\nClassification: UNCLASSIFIED\nCaveats: NONE"
+        },
+        {
+          "page": 11,
+          "text": "Amy C. Sims, Ph.D.\nOffice:\n\n@ad.unc.edu<mailto i @ad.unc.edu><mailto II @ad.unc.edu> Amy C. Sims, Ph.D.\n\nOffice:\n\n@ad.unc.edu<mailto {I @ad.unc.edu><mailto I @ad.unc.edu> Amy C. Sims, Ph.D.\n\nOffice:\n@ad.unc.edu<mailto I @ad.unc.edu>\nAmy C. Sims, Ph.D.\nOffice:\n(@ad.unc.edu"
+        },
+        {
+          "page": 12,
+          "text": "From: \"Knox, Shamay (NIH/NIAID) [E]\" (@niaid.nih.gov>\nTo: \"Holland, Steven (NIH/NIAID) [E]\" (@niaid.nih.gov>, \"Munster, Vincent\n(NIH/NIAID) [E]\" <Y nih. gov>, \"Embry, Alan (NIH/NIAID) [E]\"\n@niaid.nih.gov>, \"Degrace, Marciela (NIH/NIAID) [E]\"\n@nih.gov>, \"Post, Diane (NIH/NIAID) [E]\" @niaid.nih.gov>,\n\"Handley, Gray ) [E}\" ER onisic nin cov \"Grewe, Charles\n(NIH/NIAID) CE)\" EE nian ‘gov>, \"Kennedy, George (NIH/NIAID) [E]\"\nEE 2211 nih. gov\nCe: \"Menk, Kay (NIH/NIAID) [E]\" <Q @niaid.nih.gov>\nSubject: RE: omicron update\nDate: Thu, 02 Dec 2021 17:34:25 -0500\nImportance: Normal\nHi everyone,\n\nI’m adding Chuck Grewe (NIAID’s Chief CO and OA Director) and George Kennedy (NIAID OA Policy Branch Chief). George’s branch is going to look into this issue for us. This is a tricky situation because if we ship materials ourselves without the authority to do so, and outside of the federal policy, it only takes one shipment to go wrong for it to end up as a Washington Post moment or congressional inquiry, like so many other acquisition/grant issues lately. This is a minor acquisition but given the nature of what we ship it could be high risk to NIAID, particularly in this climate. The Authority for international shipments is similar to the authority for leasing space in that it rests with GSA, and can be delegated under certain conditions. GSA controls Technical Service Orders (TSO) Shipping. When the NIH OD DLS office receives a request for shipping, they provide a Government Bill of Lading to the GSA administration. Then GSA procures the shipping on our behalf.\n\nThe exception that is referenced in the policy (that Kay noted) states that, the IC’s are able to use other appropriate mechanisms to purchase, but only after a policy is written and approved they the Director of DLS, see below:\n\nAppendix A: Supplement to Manual Chapter 26101-42-F; Section E. 1.c.\nDelegated Authority to Procure Shipping Services\n\nThe NIH Institutes/ Centers (IC) activities below are delegated specific authority to procure shipping services and issue Government Bills of Lading (GBL), or to use other appropriate mechanisms to pay delivery charges.\n\nReport of shipping activities will be provided as required by the Director, DLS. Although RML is listed as a site that could receive an exception, it does not currently have an approved SOP and process on file with DLS (we checked to confirm). That’s probably where the previous confusion occurred... that the location is listed and perhaps it was assumed an SOP was in place. In order for us to procure these services, RML should produce one and gain approval. We don’t have experience with this, or know what the SOP should contain, or the proper procedures to ensure we stay on the legal side of it.\n\nWe are awaiting more information from the DLS office, but will engage OA’s policy branch in taking this effort on from here.\n\nVincent, I’m unclear on your note below (I highlighted it in red). How do you plan to procure it?"
+        },
+        {
+          "page": 13,
+          "text": "Shamay\nFrom: \"Munster, Vincent (NIH/NIAID) [E]\" <                @nih.gov>\nDate: Thursday, December 2, 2021 at 9:48 AM\nTo: Steven Holland <        @niaid.nih.gov>, \"Embry, Alan (NIH/NIAID) [E]\" <       @niaid.nih.gov>,\n\n\"Degrace, Marciela (NIH/NIAID) [E]\" <                 @nih.gov>, \"Post, Diane (NIH/NIAID) [E]\"\n\n<      @niaid.nih.gov>, \"Handley, Gray (NIH/NIAID) [E]\" <         @niaid.nih.gov>, Shamay Knox\n<      @niaid.nih.gov>\nCc: \"Menk, Kay (NIH/NIAID) [E]\" <       @niaid.nih.gov>\nSubject: omicron update\nHi guys,\n\nJust heard back from Hong Kong, we will have a shipment hopefully coming in soon (early next week), we will directly distribute to             (Emory) for distribution throughout the SAVE network\n\nShamay: just to give you a heads-up we will arrange shipment from our end without the involvement of NIH shipping. It is absolutely critical that NIH and US researchers get access to the omicron variant ASAP\n\nLet me know if there are any further questions,\nCheers,\nVincent Munster, PhD\nChief Virus Ecology Section\nRocky Mountain Laboratories\nNIAID/NIH"
+        },
+        {
+          "page": 14,
+          "text": "From: \"Munster, Vincent (NIH/NIAID) [E]\" <                   @nih.gov>\nTo: \"Fischer, Robert (NIH/NIAID) [F]\" <           @niaid.nih.gov>\nSubject: RE: inactivation diagnostic lysis buffers MPX\nDate: Mon, 18 Jul 2022 10:41:23 -0400\nImportance: Normal\nNope, so no Congo basin clade for now\nVincent Munster, PhD\nChief Virus Ecology Section\nRocky Mountain Laboratories\nNIAID/NIH\nFrom: Fischer, Robert (NIH/NIAID) [F] <            @niaid.nih.gov>\nSent: Friday, July 15, 2022 9:52 AM\nTo: Munster, Vincent (NIH/NIAID) [E] <                   @nih.gov>\nSubject: RE: inactivation diagnostic lysis buffers MPX\nVincent,\nDid you ever get your luggage?\nBob\nFrom: Munster, Vincent (NIH/NIAID) [E] <                  @nih.gov>\nSent: Friday, July 15, 2022 9:04 AM\nTo: Relich, Ryan Ford <       @iupui.edu>; Fischer, Robert (NIH/NIAID) [F] <          @niaid.nih.gov>;\n(NIH/NIAID) [E] <                 @nih.gov>;                 (NIH/NIAID) [C] <               @nih.gov>\nSubject: inactivation diagnostic lysis buffers MPX\nHi Bob,\n\nRyan will be sending us some additional diagnostic lyses buffer to test for MPX inactivation. I would suggest you use both and        to push forward this part. Given the current circumstances getting this data out asap to diagnostic labs will be critical.\n\n/      : discuss with bob the best possible way to support him\nBob: can you send primer/probes and positive controls to Ryan?\nCheers,\nVincent Munster, PhD\nChief Virus Ecology Section\nRocky Mountain Laboratories\nNIAID/NIH"
+        },
+        {
+          "page": 15,
+          "text": "From: \"Munster, Vincent (NIH/NIAID) [E]\" <             @nih.gov>\nTo: \"Sara LaTrielle\" <     @cornell.edu>\nCc: \"Raina K. Plowright\" <      @cornell.edu>\nSubject: RE: Contact DARPA asap, re: CoV samples to USAMRIID\nDate: Tue, 09 Aug 2022 16:36:08 -0400\nImportance: Normal\nWill do, numbnuts lost the first shipment\nVincent Munster, PhD\nChief Virus Ecology Section\nRocky Mountain Laboratories\nNIAID/NIH\nFrom: Sara LaTrielle <      @cornell.edu>\nSent: Tuesday, August 9, 2022 2:28 PM\nTo: Munster, Vincent (NIH/NIAID) [E] <             @nih.gov>\nCc: Raina K. Plowright <     @cornell.edu>\nSubject: [EXTERNAL] Contact DARPA asap, re: CoV samples to USAMRIID\nVincent,\n\nDARPA reached out to us, requesting that you please get in touch with Nathalie asap, and respond to her email on the topic of sending CoV samples to USAMRIID. If they don't hear back from you soon, they may need to 'escalate'.\n\nI'll keep it short, as I know you are busy!\nBest,\nSara\nCAUTION: This email originated from outside of the organization. Do not click links or open attachments unless you recognize the\nsender and are confident the content is safe."
+        },
+        {
+          "page": 16,
+          "text": "From: \"Kwe Claude, Yinda (NIH/NIAID) [E]\" <              @nih.gov>\n               To:                (NIH/NIAID) [E]\" <     @niaid.nih.gov>\n              Cc: \"Munster, Vincent (NIH/NIAID) [E]\" <           @nih.gov>\n          Subject: Re: ROC Mpox sequencing\n             Date: Thu, 25 Apr 2024 13:27:24 -0400\n      Importance: Normal\n     Attachments: GRS.24-04-25.0135-_Your_Request_has_been_Submitted.eml\nHi        ,\nI didn’t hear from you concerning this.\nCheers,\nKwe\nFrom: Kwe Claude, Yinda (NIH/NIAID) [E] <                  @nih.gov>\nDate: Monday, April 22, 2024 at 11:49 AM\nTo:               (NIH/NIAID) [E] <          @niaid.nih.gov>\nCc: Munster, Vincent (NIH/NIAID) [E] <                @nih.gov>\nSubject: ROC Mpox sequencing\nHi        ,\n\nI hope this email finds you well. We just returned from the Congo with DNA from MPOX positive samples, and we're eager to perform full genome sequencing on these samples. Our aim is to address critical epidemiological questions surrounding the ongoing MPOX outbreak in Africa.\n\nWe have a total of 35 samples with ct values ranging from 15 to 36. Given the direct impact this sequencing will have on the ongoing outbreak response, we would greatly appreciate it if you could prioritize this.\n\nPlease let us know your thoughts.\nBest regards,\nKwe"
+        },
+        {
+          "page": 17,
+          "text": "From: NIAID RTB TAS Team <i @mail.nih.gov>\nTo: EE @nih.gov\nSubject: GRS.24-04-25.0135: Your Request has been Submitted\nDate: Thu, 25 Apr 2024 13:25:45 -0400\n|» NIAID RTB Header\nGRS.24-04-25.0135\nYour Request has been Submitted\nGenomics Research\nDear Claude Yinda,"
+        },
+        {
+          "page": 18,
+          "text": "Thank you for submitting your request on 04/25/2024 at 1:25 PM EDT via the RTB Technology Accessioning System.\n\nBelow are details of the request:\nRequest ID: GRS.24-04-25.0135\nStatus: Pending\nRequested By: Claude Yinda Kwe GE Gib. cov | +1 a)\nInstitute: National Institute of Allergy and Infectious Diseases\nSection: Genomics Research\nDescription: N/A\nFiles Uploaded:\n= ROC-Mpox_GRS Sample Manifest Template.xlsx\nProject Name: Republic of the Congo (ROC) Mpox sequencing\nProject Summary: We want to obtain the full genome sequences of mpox DNA from ROC patients following an unprecedented outbreak in the neighboring Democratic Republic of the Congo (DRC) which seems to spillover into ROC.\n\nData Analysis: - Consensus sequences\n- Sequencing depth maps\nOrganism: Other\nOther Organism: mpox virus\nExperiment Type: Viral Genome\n\nIf experiment includes Feature Barcodes or Hash Tags, send sequences to BE @niaid.nih.gov: No\n\nNumber Of Samples: 35\nSample Type: DNA\nDelivery ETA: 4/24/2024\n\nWould you like the original samples or any derivaties returned to you? If not, all material will be disposed of after 6 months: Yes\n\nDo these samples contain or were derived from a select agent?: Yes Are these samples derived from human patients and do you have IRB approval for sequencing?: Yes\n\nWould you like RTB (IDSS) to perform data analysis: Yes\nCAN: 8010044\nTo view the status of this request at any time, please visit:\nkk ——E_ Sl\nSection Contact RTB Contact Technical Support Contact\na... a *°.D. Ee ail nih.gov\nHE @nih.gov HE Onih.gov\nTe Fe"
+        },
+        {
+          "page": 19,
+          "text": "ip:NIH NIAID\nLogo\n\nSign up for govDELIVERY messages. © 2023 NIH RTB. All Rights Reserved."
+        }
+      ]
     }
   ]
 }

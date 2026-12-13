@@ -157,6 +157,8 @@
       return;
     }
     document.title = r.title + " — The Fauci Records";
+    var hlById = {};
+    (r.highlights || []).forEach(function (h) { hlById[h.id] = h; });
 
     var sourceBtns =
       '<div class="exhibit-actions">' +
@@ -240,6 +242,10 @@
         card.style.animationDelay = (0.05 * i) + "s";
         var facts = (c.facts || []).map(function (f) {
           var links = (f.exhibits || []).map(function (id) { return exById[id] ? docLink(exById[id]) : ""; }).join("");
+          links += (f.cites || []).map(function (hid) {
+            var h = hlById[hid];
+            return h ? '<a class="doclink" href="#p' + h.pages[0] + '"><span style="text-transform:none;letter-spacing:0">p. ' + h.pages[0] + "</span></a>" : "";
+          }).join("");
           return '<li class="fact"><span class="fact__text">' + esc(f.text) + "</span>" +
             '<span class="fact__links">' + links + "</span>" + noteHtml(f.note) + "</li>";
         }).join("");
@@ -278,6 +284,34 @@
         grid.appendChild(a);
       });
       root.appendChild(grid);
+    }
+
+    // Continuous document (whole-document OCR text with highlighted passages).
+    if (r.document && r.document.length) {
+      if (r.highlights && r.highlights.length) {
+        var kp = el("section", "section");
+        kp.innerHTML = '<div class="section__head"><h2>Key passages</h2></div>' +
+          '<ul class="facts">' + r.highlights.map(function (h) {
+            var span = h.pages[1] !== h.pages[0] ? h.pages[0] + "–" + h.pages[1] : h.pages[0];
+            return '<li class="fact"><span class="fact__text"><a href="#p' + h.pages[0] + '">' + esc(h.label) + "</a> " +
+              '<span class="mono" style="color:var(--ink-faint);font-size:.72rem">p. ' + span + "</span></span></li>";
+          }).join("") + "</ul>";
+        root.appendChild(kp);
+      }
+      var dHead = el("section", "section");
+      dHead.innerHTML = '<div class="section__head"><h2>Document</h2>' +
+        '<span class="count">' + r.document.length + " pages</span></div>" +
+        '<p class="section__sub">Reproduced from the released PDF by text extraction / OCR; redactions appear as in the original. The source PDF on paul.senate.gov is authoritative.</p>';
+      root.appendChild(dHead);
+      var docWrap = el("div", "transcript-doc");
+      r.document.forEach(function (pg) {
+        var block = el("div", "tpage");
+        block.id = "p" + pg.page;
+        block.innerHTML = '<div class="tpage__label mono">Page ' + pg.page + "</div>" +
+          '<div class="texhibit">' + transcriptHtml(pg.text) + "</div>";
+        docWrap.appendChild(block);
+      });
+      root.appendChild(docWrap);
     }
 
     initNotesToggle();
