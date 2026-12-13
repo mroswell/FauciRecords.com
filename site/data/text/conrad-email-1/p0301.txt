@@ -1,0 +1,50 @@
+                                          Draft prepared by NIAID and OSP with ASPR input 1.05.12
+
+but not currently Tier 1 select agents. For the purposes of this plan H5N1 and 1918 influenza
+viruses would need to be added to Phase I and II plans.
+
+Process:
+Federal program staff will review federally funded research, both extramural and intramural,
+involving Tier 1 select agents and H5N1 and 1918 influenza viruses for the purpose of identifying
+projects that may raise significant concerns about the risk of deliberate misuse in ways that
+could threaten public health or national security (i.e., dual use research of concern or “DURC”
+issues). The criteria for identifying research with Tier 1 select agents as DURC are listed below.1
+
+                      Table 3: Criteria for Identifying Dual Use Research of Concern*
+
+Although nearly all life sciences research has some potential to be dual use research, certain types of research may be
+more likely to be dual use research “of concern,” i.e., they generate information, products, or technologies that could
+be misused for harmful purposes and thus warrant especially careful assessment.
+
+Dual use research of concern is research that, based on current understanding, can be reasonably anticipated to
+provide knowledge, products, or technologies that could be directly misapplied to pose a threat to public health and
+safety, agriculture, plants, animals, the environment, or materiel.
+
+In particular, research that could facilitate or lead to any of the following should be carefully assessed for dual use
+research of concern potential:
+     1. Enhance the harmful consequences of a biological agent or toxin.
+     2. Disrupt immunity or the effectiveness of an immunization without clinical and/or agricultural
+           justification.
+     3. Confer to a biological agent or toxin, resistance to clinically and/or agriculturally useful prophylactic or
+           therapeutic interventions against that agent or toxin or facilitate their ability to evade detection
+           methodologies.
+     4. Increase the stability, transmissibility, or the ability to disseminate a biological agent or toxin.
+     5. Alter the host range or tropism of a biological agent or toxin.
+     6. Enhance the susceptibility of a host population.
+     7. Generate a novel pathogenic agent or toxin or reconstitute an eradicated or extinct biological agent.
+
+     *It should be noted that these criteria for identifying DURC will be used during the Phase I review of Tier 1
+     agents but have not yet been considered publically for application more generally. General criteria for
+     indentifying DURC will be developed as part of the process during Phase II leading to the development of a
+     final USG policy.
+
+Both currently funded grants and new proposals will be reviewed; that review will encompass
+original applications and progress reports. For projects identified as having significant DURC
+
+1 These criteria are based on the NSABB report entitled “Proposed Framework for the Oversight of Dual Use Life Sciences Research:
+Strategies for Minimizing the Potential Misuse of Research Information” which can be found at:
+http://oba.od.nih.gov/biosecurity/pdf/Framework%20for%20transmittal%200807_Sept07.pdf.
+These criteria are http://oba.od.nih.gov/biosecurity/pdf/Framework%20for%20transmittal%200807_Sept07.pdfused in the current
+draft “USG Policy and Guidance for Local Oversight of Dual Use Research.”
+
+                                                                                                                                3

@@ -1,0 +1,61 @@
+                                                   Draft prepared by NIAID and OSP 12.29.11
+
+     •   Other review entities (e.g., peer review, federal program staff review, and/or local
+         institutional review body) require advice on developing an adequate risk management
+         strategy in cases in where the potential risks are perceived as particularly high;
+     •   Other review entities (e.g., peer review, federal program staff review, and/or local
+         institutional review body) consider the only viable risk management strategy to be not
+         conducting or not communicating the research in question;
+     •   Research in question represents a particularly complex case or appears to fall outside
+         the current definition of dual use research of concern but still appears to present
+         significant concerns.
+
+Of note, the NSABB is a federal advisory body and subject to FACA requirements. Consideration
+should be given to the rapid establishment of a non-FACA federal review group comprised of
+federal employees that could move very quickly and could include the necessary specialized
+expertise (e.g., appropriate scientific, biosecurity, dual use, national security expertise etc).
+NSABB could be used only for the most difficult and complex cases.
+
+Terms and Conditions of Funding Dual Use Research of Concern: With regard to conditions of              Commented [HHS11]: Are these issues that you think can be
+                                                                                                        applied immediately, in phase 1?
+funding, if a project is identified as having significant dual use potential (as might be reasonably    Department of Health and Human Services
+anticipated for certain experiments involving Tier 1 select agents or H5N1), thought should be          2012-01-02 12:20:00
+given to the following:                                                                                 Commented [HHS12]: If we are truly worried about security
+    • Whether the work should be classified (in which case the work may not be appropriate              issues, do we need to notify the security community of the labs in
+                                                                                                        which this kind of research is being done? Do we have any concerns
+        for NIH or CDC, see below);                                                                     re lab personnel? Are there practical steps one could take without
+    • Selection of an appropriate funding mechanism (i.e., contract rather than a grant                 going overboard?
+                                                                                                        Department of Health and Human Services
+        mechanism to allow USG greater authority to require restricted/secure access to                 2012-01-02 12:21:00
+        specimens and findings);                                                                        Commented [D13]: This should happen first, prior to selection
+    • Whether the work should be classified (in which case the work may not be appropriate              of a funding option – if it should be classified, then another potential
+                                                                                                        funding agency with classification authority would take it from
+        for NIH or CDC, see below);                                                                     there.
+    • Inclusion of language in the terms of award regarding issues about communication of               DHHS
+                                                                                                        2012-01-03 08:02:00
+        data and sharing of reagents;
+    • Requirement that the PI be mindful of the dual use research of concern criteria
+        throughout the research project and notify their IBC and program officer if findings
+        emerge that fit those criteria (i.e., not wait until annual progress report or paper
+        publication). This takes into account the fact that the dual use of concern potential may
+        not be apparent at the outset of a project;
+    • Regular review by program staff of emerging findings described in progress reports for
+        dual use of concern potential.                                                                  Commented [D14]: Similarly, if findings are made that spill
+                                                                                                        over into more concerning areas – should there be another “check”
+                                                                                                        as to whether it remains unclassified?
+It should be noted that within the research portfolios of the National Institutes of Health (NIH)       DHHS
+                                                                                                        2012-01-03 08:03:00
+and the Centers for Disease Control and Prevention (CDC), it is anticipated that only an
+extremely small amount of research would fall under this category.
+
+It should also be noted that designation as dual use research of concern this is not the same as        Commented [HHS15]: At the end of the day, we’d like not to
+                                                                                                        stigmatize this kind of research
+designation as classified research. Certain branches of the government such as Homeland                 Department of Health and Human Services
+Security have a legitimate need to perform research with the express purpose of determining             2012-01-02 12:22:00
+how terrorists might deliberately weaponize biologic agents. Such research is classified and is
+thus already subject to much greater control than would be envisioned for DURC. NIH and CDC             Commented [HHS16]: Might we want to broaden this to the
+                                                                                                        entire department—HHS doesn’t perform classified research
+do not perform classified research. If during the conduct of research funded by these agencies it       Department of Health and Human Services
+                                                                                                        2012-01-02 12:22:00
+
+                                                                                                    5

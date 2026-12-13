@@ -1,0 +1,10 @@
+Region   Country       Institution                 Key Scientific Area(s)                 Contact Person
+
+                       International Tuberculosis
+                       Research Center, National
+                       Masan Tuberculosis
+         Korea,        Hospital                     Drug Resistant (MDR & XDR)            Seung Kyu Park (Director),
+         Republic of   Yonsei University College of Tuberculosis Diagnostic Development   Nackmoon Sung
+Asia     (South)       Medicine                     Leprosy                               Sang-Nae, Cho
+
+Asia     Nepal         Anandaban Hospital          Leprosy                                Patrick Brennan

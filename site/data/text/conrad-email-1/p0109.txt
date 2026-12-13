@@ -1,0 +1,13 @@
+Region       Country   Institution                    Key Scientific Area(s)                    Contact Person
+
+                                                      Biomedical projects in virology (hepatitis
+                                                      B and E, HIV and SARS virus),
+                                                      immunology (biology of the immune
+                                                      response and tuberculosis), structural
+                       International Centre for       biology, development of diagnostics,
+                       Genetic Engineering and        drugs and vaccine candidates for
+                       Biotechnology (ICGEB),         diseases like dengue, malaria and other website:
+South Asia   India     New Delhi                      infectious diseases.                       http://www.icgeb.res.in
+
+                       Nat. Inst. of Virology (NIV)
+South Asia   India     Pune                           HIV/AIDS, Flu Research                    website: http://www.niv.co.in/

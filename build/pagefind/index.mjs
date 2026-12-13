@@ -70,6 +70,23 @@ for (const r of data.releases) {
       { title: `${r.title} — document`, type: "Document", release: relLabel });
   }
 
+  // Multi-part companion documents (e.g. Conrad texts/email volumes): index
+  // each part's full OCR text; search results open the original PDF. The text
+  // is NOT inlined into data.js — only the search index carries it.
+  for (const part of r.parts || []) {
+    if (!part.slug) continue;
+    const ptdir = join(SITE, "data", "text", part.slug);
+    if (!existsSync(ptdir)) continue;
+    const body = readdirSync(ptdir)
+      .filter((f) => /^p\d+\.txt$/.test(f))
+      .sort()
+      .map((f) => stripStamp(readFileSync(join(ptdir, f), "utf8")))
+      .join(" ");
+    await add(part.pdf_url || `release.html?id=${encodeURIComponent(r.slug)}`,
+      `${r.title} — ${part.title} ${body}`,
+      { title: `${r.title} — ${part.title}`, type: "Document", release: relLabel });
+  }
+
   // Deposition transcript (one record for the whole transcript).
   if (r.kind === "transcript" && Array.isArray(r.transcript)) {
     const body = r.transcript.map((pg) => {

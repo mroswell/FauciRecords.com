@@ -1,0 +1,48 @@
+                                                                                             1/10/2020
+
+Related Coronavirus Basic Research
+
+   •   Peter Daszak (R01AI110964-06) studies coronavirus evolution, animal/human interface. Co-
+       investigators at Wuhan Institute of Virology.
+   •   Fang Li (R01AIAI089728-09) is funded to investigate the receptor recognition and cell entry.
+   •   Animal Model development:
+       o   Stanley Perlman (P01AI060699-11) mouse models for pathogenesis, vaccines/therapeutics.
+       o   Small animal: mouse models common, esp. Crispr-Cas9 humanized and transgenic strains.
+       o   NHP: Three NHP species used for MERS: rhesus macaques, marmosets, African Green
+           Monkeys (AGMs). Marmosets have most severe disease. NIAID has an IAA with USAMRIID
+           for development of AGMs.
+   •   CEIRS MERS Animal-Human Ecology Studies
+           o     MERS Surveillance in camels and bats. Ghazi Kayali & Richard Webby (St. Jude
+                 Children's Research Hospital); Mohamed Ali (National Research Centre, Egypt).
+           o     Animal sources of human infection with MERS CoV. Malik Peiris (University of Hong
+                 Kong); Richard Webby (St. Jude Children's Research Hospital). Longitudinal
+                 seroepidemiology studies of humans and animals in the Middle East and North Africa.
+Related Coronavirus Diagnostics:
+
+   •   MERS diagnostics: serologic and PCR. Point of care remains a gap.
+
+Related Coronavirus Medical Countermeasures:
+
+MERS Vaccines.
+
+   •   Phase I trials: ChAdOx1 (NCT04170829, NCT03399578, Oxford Univ), MVA-MERS-S
+       (NCT04119440, IDT), BVRS-GamVac (adeno vector NCT04128059, Russian MoH).
+   •   Phase II trials: GLS-5300 (DNA vax Inovio; Phase I at WRAIR no significant concerns), BVRS-
+       GamVac (adeno vector NCT04130594, Russian MoH).
+   •   CEPI is supporting MERS vaccine development with candidates from Inovio (DNA Spike), Themis
+       (measles vector), IDT (MVA vector), and Oxford University (ChAd vector, RML a collaborator).
+   •   VRC has stabilized the MERS-CoV spike protein in its prefusion conformation. The stabilized
+       protein, and mRNA expressing the spike protein through collaboration with Moderna
+       Therapeutics, is currently being evaluated in the humanized DPP4 mouse model at UNC.
+
+Therapeutics. Currently no MERS therapeutics approved.
+
+   •   mAb therapeutics for MERS-CoV (REGN3048 and REGN3051) evaluated in NHPs and showed
+       reduced dz if given prior to challenge. Phase I trial conducted at NIAID’s Phase I Clinical Trial
+       Units – manuscript in prep (NCT03301090).
+   •   NIAID preclinical services support for polyclonal SAB 301 (antibody produced in
+       transchromosomic cows. A Phase I trial at Clinical Center completed. NIAID will hold the US IND
+       for a Phase II/III trial to be conducted in the Kingdom of Saudi Arabia; protocol under devt.
+   •   Remdesivir improved symptoms and pathology in mouse models (Sheahan Nature Comms
+       2020); manuscript in review shows remdesivir prevents dz given 12 hrs prior to challenge; lessens
+       severity 12 hrs after challenge (Emmie de Witt).

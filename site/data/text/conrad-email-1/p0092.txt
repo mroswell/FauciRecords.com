@@ -1,0 +1,15 @@
+Region     Country        Institution                Key Scientific Area(s)                    Contact Person
+
+Southern                  Wits Health Consortium                                               James McIntyre, MD, Prof
+Africa     South Africa   (Soweto/Johannesburg)      HPTN, HVTN, IMPAACT, ACTG                 Glenda Gray, MBBCH, FCP
+
+                                                     HIV/AIDS: IeDEA Southern Africa,
+                          Center for Infectious      HPTN microbicide studies, CFAR
+Southern                  Disease Research in        international core, NICHD projects, FIC
+Africa     Zambia         Zambia (CIDRZ)- Lusaka     grantees                                  Jeffrey Stringer, MD
+
+                          Univerisity of Zimbabwe-
+                          Parirenyatwa Clinical
+                          Research Site; Medical
+Southern                  Research Council of        HIV/AIDS: ACTG, HPTN, IMPAACT,            Dr. Zvavahera Michael
+Africa     Zimbabwe       Zimbabwe (Harare)          CFAR (UNC)                                Chirenje

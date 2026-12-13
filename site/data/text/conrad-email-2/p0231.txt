@@ -1,0 +1,47 @@
+Pre-Decisional (DRAFT 05-04-16 2016)                                                 Internal Working Document
+
+Appendix B:
+
+(Abbreviated) Considerations on Issuing Travel Guidance in the Event of a Zika Virus Outbreak in the
+                              Contiguous United States and Hawaii
+
+Purpose
+CDC does not routinely issue travel notices within the contiguous United States and Hawaii. Although
+state health authorities are responsible for the management of domestic travel guidance, the federal
+government provides technical assistance to state and local health departments. This document
+supplements the CDC Zika Phased Response Plan and is intended to provide guidance that can support
+state decision making in developing travel guidance in the event of a Zika virus outbreak.
+
+Definitions
+For the purposes of this document,
+
+    •   Travel guidance is defined as information regarding travel to a geographic region in the
+        contiguous United States and Hawaii with ongoing local mosquito-borne transmission of Zika
+        virus.
+    •   For this document, ongoing Zika virus transmission is defined as the occurrence of vector-borne
+        Zika virus illness in >3 non-household members with onsets occurring over the span of 1
+        month.1
+
+Issuance of travel guidance
+A travel guidance would be relevant in situations where evidence suggests ongoing Zika virus
+transmission at a level that would produce significant risk to pregnant women or a strong possibility
+that transmission will increase to this level. An example of the latter situation would be an increasing
+number of cases early in the mosquito season.
+
+No single formula will be adequate for issuing travel guidance given myriad environmental variations
+throughout the United States and the epidemiologic circumstances of the identified Zika virus cases.
+
+A starting point for consideration of travel guidance is three cases (not due to travel to an area of
+ongoing transmission or sexual transmission) occurring in a one-mile diameter over the course of a
+month. The presence of three cases lessens the possibility that transmission did not occur within a
+single event (the Aedes aegypti can bite multiple people in a single blood meal). The flight range of an
+Aedes aegypti mosquito is approximately 200 yards, thus a one-mile diameter provides a margin of
+safety considering the movement of people in neighborhoods and accounts for unrecognized infected
+persons outside the margins of those previously recognized. The one-month period allows for at least
+
+1 The extrinsic incubation period (time from when a mosquito becomes infected after a blood meal to when it becomes
+
+infectious) is not precisely known for Zika virus. However, it is generally about 5-15 days for dengue virus at temperatures
+conducive for transmission. Thus, cases with onsets more than two weeks apart suggests ongoing transmission in the
+community.
+                                                                                                                               7

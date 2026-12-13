@@ -1,0 +1,17 @@
+                                                Interoperability
+ USB port/Lego pieces concept
+   – Lego pieces are not all exactly the same, but all interact to build
+     something bigger together
+   – USB drives all carry different applications but are all able to
+     connect to any computer
+ Results
+   – Plug and play framework that link people, data, and tools
+   – Enable more effective/efficient workflows
+   – Flexible, extensible, adaptable, sustainable, evolvable
+   – Multiple levels of access
+    Will be presented in interagency capability/requirements
+     documents
+
+                                                                           14
+
+                                  Slide 14

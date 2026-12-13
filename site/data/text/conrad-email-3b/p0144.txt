@@ -1,0 +1,43 @@
+Therapeutics
+Message: GOF studies are an important tool to predict the potential development of
+multi-drug resistance
+ •   Mutations in the virus that enable it to escape neutralization by the mAb therapeutics
+     provide important data to help predict the impact of future variants that arise naturally.
+ •   Being able to predict the development of drug resistance improves the ability to distribute
+     and clinically deploy available drugs, most effectively and efficiently.
+ •   FDA guidance for industry developing drugs to treat COVID-19 indicates that gain-of-
+     function studies to select for viruses resistant to the drug in cell culture as well as their
+     genotypic and phenotypic characterization should be conducted. Generating drug-
+     resistant strains of pathogens (whether SARS-CoV-2 or others) may identify the mutations
+     that contribute to resistance, the potential for resistance to other products in the same
+     drug class, and may be used to inform optimal treatment decisions.
+ •   GOF research involving highly pathogenic avian and human influenza viruses have
+     identified specific mutations that can confer multidrug resistance.
+
+Surveillance
+ Message: GOF research has improved our understanding of the epidemiology of
+ emerging pathogens and informs surveillance for future outbreaks.
+ •   Initial H5N1 influenza A and later H7N9 influenza A experiments identified amino acid
+     changes in multiple genes through viral passaging or site-directed mutagenesis.
+ •   Highlights mechanisms by which naturally occurring influenza virus strains might evolve to
+     replicate and transmit more efficiently within mammalian hosts.
+ •   Helps predict transmission patterns and pathogenicity, informing decisions about medical
+     countermeasure selection and stockpiling
+
+Alternate Example of GOF Research
+ Message: Not all gain of function research is considered GoF Research of Concern
+ (e.g., subject to P3CO)
+ •   Example: Inserting fluorescent proteins into viruses to visualize infection in vitro and in
+     vivo
+
+Historical examples of benefits using GOF (per current definitions)
+ Message: Some types of GoF research have dramatically advanced science, including
+ the development of some of the most successful vaccines in history
+ Note: the live-attenuated vaccines may have an altered growth characteristic or tropism but likely
+ wouldn’t be considered strictly GoF, given the attenuation.
+ • Measles vaccine: created by passaging the virus until mutations arose that altered virus
+     tropism---a technique that could be considered, by current definitions, GOF research
+ •   Vaccines for polio, smallpox, influenza: live-attenuated vaccines elicit immunity against
+     specific epitopes or whole pathogens without causing disease
+
+                                                 2

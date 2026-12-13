@@ -1,0 +1,11 @@
+Region       Country      Institution                  Key Scientific Area(s)                   Contact Person
+
+                          Int'l Center for Diarrheal
+South Asia   Bangladesh   Diseases Research            Diarrheal Diseases                       Calderwood//Petri
+
+                          All India Institute of Medical
+                          Sciences (AIIMS), New          A prominent medical research institue in
+South Asia   India        Delhi                          India - broad medical focus              website: www.aiims.edu/
+
+                          Christian Medical College,   A major medical college and research     website: http://www.cmch-
+South Asia   India        Vellore                      center near Chennai                      vellore.edu/

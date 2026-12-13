@@ -1,0 +1,60 @@
+    Study / report title,
+     author, and year                                  Predominant finding on natural immunity
+        published
+Memory in Vaccinated after vaccination. The levels of MV-specific CD8 T cells and MV-specific IgG remained stable,
+Subjects, Naniche, 2004 whereas the level of MV-specific CD4 T cells decreased significantly in subjects who had been
+                        vaccinated >21 years earlier.”
+                        “The success of vaccines is dependent on the generation and maintenance of immunological
+                        memory. The immune system can remember previously encountered pathogens, and memory
+58) Remembrance of      B and T cells are critical in secondary responses to infection. Studies in mice have helped to
+Things Past: Long-Term understand how different memory B cell populations are generated following antigen exposure
+B Cell Memory After     and how affinity for the antigen is determinant to B cell fate… upon re-exposure to an antigen
+Infection and           the memory recall response will be faster, stronger, and more specific than a naïve response.
+Vaccination, Palm, 2019 Protective memory depends first on circulating antibodies secreted by LLPCs. When these are
+                        not sufficient for immediate pathogen neutralization and elimination, memory B cells are
+                        recalled.”
+                         “Examined the magnitude, breadth, and durability of SARS-CoV-2 specific antibodies in two
+                         distinct B-cell compartments: long-lived plasma cell-derived antibodies in the plasma, and
+59) SARS-CoV-2 specific peripheral memory B-cells along with their associated antibody profiles elicited after in
+memory B-cells from      vitro stimulation. We found that magnitude varied amongst individuals, but was the highest in
+individuals with diverse hospitalized subjects. Variants of concern (VoC) -RBD-reactive antibodies were found in the
+disease severities       plasma of 72% of samples in this investigation, and VoC-RBD-reactive memory B-cells were
+recognize SARS-CoV-2     found in all but 1 subject at a single time-point. This finding, that VoC-RBD-reactive MBCs are
+variants of concern,     present in the peripheral blood of all subjects including those that experienced asymptomatic
+Lyski, 2021              or mild disease, provides a reason for optimism regarding the capacity of vaccination, prior
+                         infection, and/or both, to limit disease severity and transmission of variants of concern as they
+                         continue to arise and circulate.”
+60) Exposure to SARS-       “T-cell immunity is important for recovery from COVID-19 and provides heightened immunity
+CoV-2 generates T-cell      for re-infection. However, little is known about the SARS-CoV-2-specific T-cell immunity in virus-
+memory in the absence       exposed individuals…report virus-specific CD4+ and CD8+ T-cell memory in recovered COVID-19
+of a detectable viral       patients and close contacts…close contacts are able to gain T-cell immunity against SARS-CoV-2
+infection, Wang, 2021       despite lacking a detectable infection.”
+61) CD8+ T-Cell
+Responses in COVID-19 “The CD4 and CD8 responses generated after natural infection are equally robust, showing
+Convalescent Individuals activity against multiple “epitopes” (little segments) of the spike protein of the virus. For
+Target Conserved         instance, CD8 cells responds to 52 epitopes and CD4 cells respond to 57 epitopes across the
+Epitopes From Multiple spike protein, so that a few mutations in the variants cannot knock out such a robust and in-
+-
+
+Prominent SARS-CoV-2 breadth T cell response…only 1 mutation found in Beta variant-spike overlapped with a
+Circulating Variants,    previously identified epitope (1/52), suggesting that virtually all anti-SARS-CoV-2 CD8+ T-cell
+Redd, 2021and Lee,       responses should recognize these newly described variants.”
+2021
+62) Exposure to
+common cold
+coronaviruses can teach
+                         “Exposure to common cold coronaviruses can teach the immune system to recognize SARS-
+the immune system to
+                         CoV-2”
+recognize SARS-CoV-2,La
+Jolla, Crotty and Sette,
+2020
+63) Selective and cross-
+                            “Found that the pre-existing reactivity against SARS-CoV-2 comes from memory T cells and that
+reactive SARS-CoV-2 T
+                            cross-reactive T cells can specifically recognize a SARS-CoV-2 epitope as well as the homologous
+cell epitopes in
+                            epitope from a common cold coronavirus. These findings underline the importance of
+unexposed humans,
+                            determining the impacts of pre-existing immune memory in COVID-19 disease severity.”
+Mateus, 2020

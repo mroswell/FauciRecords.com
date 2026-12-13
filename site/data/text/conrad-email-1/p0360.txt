@@ -1,0 +1,28 @@
+                                 Steps for diagnostics clearance
+                                   (common activities with common goals)
+      Type of Technology
+Define Intended Use & Application
+Define Technology Requirements
+Identify Performers to develop technology – (to include sample
+    collection processing & analysis)                                   Common interagency
+                                                                        activities here
+Define Assay Design
+Reagent Selection
+    (Identify source & down selection of Antibodies, Antigens,
+    Immune Response Markers, DNA/RNA targets etc.)
+Conduct Bioinformatics study (in silico evaluation, Proteomic
+    analysis etc.)
+Develop detailed Validation Plan (method for validation)
+Identify & define panel to support validation (samples for               Separation of
+    testing)                                                             interagency activities
+Acquire samples & establish repository to support testing &              here
+    validation of Assay and Technology
+Conduct Validation Study
+Prepare Package for FDA submission
+
+                                                                 Note: FDA provides unbiased
+                                                                 assessments. Interagency should
+                                                                 require performers approach FDA at   5
+                                                                 all steps.
+
+                                              Slide 5

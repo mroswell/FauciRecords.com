@@ -1,0 +1,60 @@
+  Study / report title,
+   author, and year                                  Predominant finding on natural immunity
+      published
+                          “Current evidence points to most individuals developing strong protective immune responses
+                          following natural infection with SARSCoV-2. Within 4 weeks following infection, 90-99% of
+                          individuals infected with the SARS-CoV-2 virus develop detectable neutralizing antibodies. The
+43) COVID-19 natural      strength and duration of the immune responses to SARS-CoV-2 are not completely understood
+immunity, WHO, 2021       and currently available data suggests that it varies by age and the severity of symptoms.
+                          Available scientific data suggests that in most people immune responses remain robust and
+                          protective against reinfection for at least 6-8 months after infection (the longest follow up with
+                          strong scientific evidence is currently approximately 8 months).”
+                       “We conclude that memory antibodies selected over time by natural infection have greater
+44) Antibody Evolution potency and breadth than antibodies elicited by vaccination…boosting vaccinated individuals
+after SARS-CoV-2 mRNA with currently available mRNA vaccines would produce a quantitative increase in plasma
+Vaccination, Cho, 2021 neutralizing activity but not the qualitative advantage against variants obtained by vaccinating
+                       convalescent individuals.”
+45) Humoral Immune     “Measured antibodies in serum samples from 30,576 persons in Iceland…of the 1797 persons
+Response to SARS-CoV-2 who had recovered from SARS-CoV-2 infection, 1107 of the 1215 who were tested (91.1%)
+in Iceland,            were seropositive…results indicate risk of death from infection was 0.3% and that antiviral
+Gudbjartsson, 2020     antibodies against SARS-CoV-2 did not decline within 4 months after diagnosis (para).”
+46) Immunological
+                          “Analyzed multiple compartments of circulating immune memory to SARS-CoV-2 in 254
+memory to SARS-CoV-2
+                          samples from 188 COVID-19 cases, including 43 samples at ≥ 6 months post-infection…IgG to
+assessed for up to 8
+                          the Spike protein was relatively stable over 6+ months. Spike-specific memory B cells were
+months after infection,
+                          more abundant at 6 months than at 1 month post symptom onset.”
+Dan, 2021
+47) The prevalence of
+adaptive immunity to
+COVID-19 and              “Fifty-four studies, from 18 countries, with a total of 12 011 447 individuals, followed up to 8
+reinfection after         months after recovery, were included. At 6-8 months after recovery, the prevalence of
+recovery – a              detectable SARS-CoV-2 specific immunological memory remained high; IgG – 90.4%… pooled
+comprehensive             prevalence of reinfection was 0.2% (95%CI 0.0 – 0.7, I2 = 98.8, 9 studies). Individuals who
+systematic review and recovered from COVID-19 had an 81% reduction in odds of a reinfection (OR 0.19, 95% CI 0.1 –
+meta-analysis of 12 011 0.3, I2 = 90.5%, 5 studies).”
+447 individuals, Chivese,
+2021
+48) Reinfection Rates
+                         “Retrospective cohort study of one multi-hospital health system included 150,325 patients
+among Patients who
+                         tested for COVID-19 infection…prior infection in patients with COVID-19 was highly protective
+Previously Tested
+                         against reinfection and symptomatic disease. This protection increased over time, suggesting
+Positive for COVID-19: a
+                         that viral shedding or ongoing immune response may persist beyond 90 days and may not
+Retrospective Cohort
+                         represent true reinfection.”
+Study, Sheehan, 2021
+49) Assessment of SARS-
+CoV-2 Reinfection 1 Year “The study results suggest that reinfections are rare events and patients who have recovered
+After Primary Infection from COVID-19 have a lower risk of reinfection. Natural immunity to SARS-CoV-2 appears to
+in a Population in       confer a protective effect for at least a year, which is similar to the protection reported in
+Lombardy, Italy, Vitale, recent vaccine studies.”
+2020
+50) Prior SARS-CoV-2      “We observed no symptomatic reinfections in a cohort of healthcare workers…this apparent
+infection is associated   immunity to re-infection was maintained for at least 6 months…test positivity rates were 0%
+with protection against   (0/128 [95% CI: 0–2.9]) in those with previous infection compared to 13.7% (290/2115 [95% CI:
+symptomatic               12.3–15.2]) in those without (P<0.0001 χ2 test).”

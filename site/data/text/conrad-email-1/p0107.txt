@@ -1,0 +1,15 @@
+Region       Country   Institution                 Key Scientific Area(s)                     Contact Person
+
+                                                   A GOI Department within the Ministry of
+                                                   Science & Technology; funds
+                       Department of               biotechnology research in health,          website:
+South Asia   India     Biotechnology (DBT)         agriculture, etc.                          dbtindia.nic.in/index.asp
+
+                                                   New GOI Department within the Ministry
+                       Department of Health        of Health & Family Welfare; funds
+South Asia   India     Research (DHR)              biomedical research
+
+                                                   A GOI Agency within DHR, it funds
+                       Indian Council of Medical   biomedical research in India (like NIH);
+                       Research (ICMR), New        ICMR also has many biomedical
+South Asia   India     Delhi                       research institutes across India           website: www.icmr.nic.in/

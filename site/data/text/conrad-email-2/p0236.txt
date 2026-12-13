@@ -1,0 +1,19 @@
+Pre-Decisional (DRAFT 05-04-16 2016)                                           Internal Working Document
+
+        group of ZIP codes. This geographic delineation will take into consideration relevant epidemiologic,
+        geographic, and privacy concerns. Note: the description of this geographic area should align with the
+        state health department’s description for travel guidance (Appendix B) but allow operationalizing
+        activities outlined in 4 below.
+
+    3. CDC will provide information on a designated website noting areas of transmission risk in the form of
+       aggregate ZIP codes (or, if appropriate, by county, state or other geographic delineation) which will be
+       available to blood collection organizations and blood banks, as required under current FDA guidance.
+
+    4. Blood collection organizations will defer donors who report residing, visiting, or working in those
+       delineated areas of risk and will determine how to pose the geographic questions for donor travel
+       screening, in accordance with current FDA guidance.
+
+CDC will work with federal, state, and other partners to determine criteria for notification that an area is no
+longer at risk for local vector-borne transmission.
+
+                                                                                                                  12

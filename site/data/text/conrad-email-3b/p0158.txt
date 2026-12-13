@@ -1,0 +1,67 @@
+  Study / report title,
+   author, and year                                 Predominant finding on natural immunity
+      published
+                          re-encounter, whereas memory B cells expressed receptors capable of neutralizing virus when
+                          expressed as monoclonal antibodies. Therefore, mild COVID-19 elicits memory lymphocytes
+                          that persist and display functional hallmarks of antiviral immunity.”
+                         “Performed multimodal single-cell sequencing on peripheral blood of patients with acute
+                         COVID-19 and healthy volunteers before and after receiving the SARS-CoV-2 BNT162b2 mRNA
+                         vaccine to compare the immune responses elicited by the virus and by this vaccine…both
+                         infection and vaccination induced robust innate and adaptive immune responses, our analysis
+                         revealed significant qualitative differences between the two types of immune challenges. In
+                         COVID-19 patients, immune responses were characterized by a highly augmented interferon
+20) Discrete Immune
+                         response which was largely absent in vaccine recipients. Increased interferon signaling likely
+Response Signature to
+                         contributed to the observed dramatic upregulation of cytotoxic genes in the peripheral T cells
+SARS-CoV-2 mRNA
+                         and innate-like lymphocytes in patients but not in immunized subjects. Analysis of B and T cell
+Vaccination Versus
+                         receptor repertoires revealed that while the majority of clonal B and T cells in COVID-19
+Infection, Ivanova, 2021
+                         patients were effector cells, in vaccine recipients clonally expanded cells were primarily
+                         circulating memory cells…we observed the presence of cytotoxic CD4 T cells in COVID-19
+                         patients that were largely absent in healthy volunteers following immunization. While hyper-
+                         activation of inflammatory responses and cytotoxic cells may contribute to immunopathology
+                         in severe illness, in mild and moderate disease, these features are indicative of protective
+                         immune responses and resolution of infection.”
+                        “Bone marrow plasma cells (BMPCs) are a persistent and essential source of protective
+                        antibodies… durable serum antibody titres are maintained by long-lived plasma cells—non-
+                        replicating, antigen-specific plasma cells that are detected in the bone marrow long after the
+21) SARS-CoV-2
+                        clearance of the antigen … S-binding BMPCs are quiescent, which suggests that they are part of
+infection induces long-
+                        a stable compartment. Consistently, circulating resting memory B cells directed against SARS-
+lived bone marrow
+                        CoV-2 S were detected in the convalescent individuals. Overall, our results indicate that mild
+plasma cells in humans,
+                        infection with SARS-CoV-2 induces robust antigen-specific, long-lived humoral immune
+Turner, 2021
+                        memory in humans…overall, our data provide strong evidence that SARS-CoV-2 infection in
+                        humans robustly establishes the two arms of humoral immune memory: long-lived bone
+                        marrow plasma cells (BMPCs) and memory B-cells.”
+22) SARS-CoV-2
+infection rates of
+antibody-positive        “The SARS-CoV-2 Immunity and Reinfection Evaluation study… 30 625 participants were
+compared with            enrolled into the study… a previous history of SARS-CoV-2 infection was associated with an 84%
+antibody-negative        lower risk of infection, with median protective effect observed 7 months following primary
+health-care workers in infection. This time period is the minimum probable effect because seroconversions were not
+England: a large,        included. This study shows that previous infection with SARS-CoV-2 induces effective immunity
+multicentre, prospective to future infections in most individuals.”
+cohort study (SIREN),
+Jane Hall, 2021
+23) Pandemic peak
+                          “Enrolled 200 patient-facing HCWs between March 26 and April 8, 2020…represents a 13%
+SARS-CoV-2 infection
+                          infection rate (i.e. 14 of 112 HCWs) within the 1 month of follow-up in those with no evidence
+and seroconversion
+                          of antibodies or viral shedding at enrolment. By contrast, of 33 HCWs who tested positive by
+rates in London frontline
+                          serology but tested negative by RT-PCR at enrolment, 32 remained negative by RT-PCR through
+health-care workers,
+                          follow-up, and one tested positive by RT-PCR on days 8 and 13 after enrolment.”
+Houlihan, 2020
+24) Antibodies to SARS- “Critical to understand whether infection with Severe Acute Respiratory Syndrome Coronavirus
+CoV-2 are associated    2 (SARS-CoV-2) protects from subsequent reinfection… 12219 HCWs participated…prior SARS-
+with protection against CoV-2 infection that generated antibody responses offered protection from reinfection for
+                        most people in the six months following infection.”

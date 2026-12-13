@@ -1,0 +1,61 @@
+                                                           Draft prepared by NIAID and OSP 12.29.11
+
+            A Proposed HHS Policy for Oversight of Dual Use Research of Concern
+
+Recent discussions concerning the appropriate communication of important research findings
+reported in two unpublished manuscripts describing studies involving highly pathogenic H5N1
+avian influenza virus have highlighted both the extraordinary complexities of addressing the
+issue of dual use biomedical research as well as the immediate need for both federal and local
+institutional processes for the oversight of ongoing and proposed research that may have dual
+use potential. This document outlines a proposed policy framework for USG assessment and
+oversight of the dual use potential of the research it funds. The proposed approach is a phased
+one (see table 1) in which lessons learned in each phase will inform subsequent and broader
+policy development. Phase I, intended for immediate implementation, focuses on an
+assessment by federal program staff of NIH and CDC funded research involving Tier 1 select
+agents for the purpose of identifying projects that may raise significant concerns about the risk
+of deliberate misuse in ways that could threaten public health or national security (i.e., dual use
+research of concern or “DURC” issues). Phase II, intended for implementation in the latter half
+of 2012, focuses on finalizing the proposed USG policy for local oversight of dual use research.
+During Phase II, primary responsibility for DURC oversight will shift to the local institutions.                            Commented [HHS1]: I’m not sure that shifting responsibility to
+                                                                                                                            local institutions will fly or is what is needed—I think we may want
+                                                                                                                            to talk about shared responsibility, or layered responsibilities, with
+                                                                                                                            primary at the local level
+Table 1                                                                                                                     Department of Health and Human Services
+                                                                                                                            2012-01-02 11:55:00
+                                         Phase I                                               Phase II
+
+Scope        -Tier 1 Select Agents + H5N1 and 1918 Influenza                     - Tier I select agents +H5N1+1918          Commented [HHS2]: Probably restrict to HPAI in some way
+             -Federal oversight                                                  - Federal and local oversight              Department of Health and Human Services
+                                                                                                                            2012-01-02 11:56:00
+
+Timeframe    Jan-Spring, 2012                                                    Beginning Spring 2012 –
+                                                                                 implementation of local oversight
+                                                                                 policy
+
+             NIH and CDC identify intramural and extramural research they        USG issues for public comment the
+Actions      support involving Tier 1 select agents + H5N1 and 1918              draft USG policy for local oversight
+             influenza viruses and assesses whether research meets the
+             DURC criteria. This review would include analysis of progress
+             reports.
+             Both currently funded grants and new proposals will be                                                         Commented [HHS3]: Grants, contracts and cooperative
+             reviewed; review will encompass original applications and                                                      agreements?
+             progress reports.                                                                                              Department of Health and Human Services
+                                                                                                                            2012-01-02 11:58:00
+             For projects identified as having significant DURC potential, NIH   USG hosts public consultation forum
+             and CDC staff discuss possible mitigation strategies with local                                                Commented [HHS4]: Should investigators be asked to flag
+             institutions:                                                                                                  proposals with DURC potential? Should it be part of the boilerplate
+                                                                                                                            or should it be an analogous section to the human subjects sections?
+             (1) Identify possible concerns regarding communication of                                                      Department of Health and Human Services
+                   data and sharing of reagents; and                                                                        2012-01-02 11:58:00
+             (2) Requiring the institution where the research is being
+                                                                                                                            Commented [HHS6]: This will likely need to dovetail
+                   performed to regularly review the emerging research                                                      Department of Health and Human Services
+                   findings for DURC potential and, if the criteria are met,                                                2012-01-02 12:01:00
+                   notify the program officer and propose a risk mitigation
+                   strategy.                                                                                                Commented [HHS5]: Are there some minimum components of
+             The federal funding agency will work in collaboration with the      USG issues final policy                    such a strategy? Likely they are routine biosecurity practices already
+             institution on the development of a risk management plan that                                                  in place, but articulating them will help instill public confidence
+                                                                                                                            Department of Health and Human Services
+             could include, for example, institutional review of proposed                                                   2012-01-02 12:00:00
+
+                                                                                                                        1

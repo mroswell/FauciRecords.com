@@ -1,0 +1,44 @@
+    originating from the lab of Dr. Peter Palese. BARDA contracts financed the production
+    of a GMP clinical lot of two stem-based chimeric HA influenza vaccines. DMID is
+    currently working with VTEU investigators to develop a Phase I clinical trial.
+o   NIAID-funded scientists continued work on an HA stem-based universal influenza
+    vaccine by constructing viruses expressing chimeric HA with globular head and stem
+    combinations from different HA subtypes. As further proof of this concept, the
+    investigators showed that H3 stem-based chimeric HA influenza virus constructs
+    protect mice from H7N9 challenge. (http://jvi.asm.org/content/87/12/6542.long)
+o   Researchers supported by NIAID employed a novel bioinformatics strategy -
+    computationally optimized broadly reactive antigen (COBRA) - to design a universal
+    influenza vaccine. Using COBRA, the researchers produced a synthetic form of the
+    H5N1 HA protein that protected vaccinated non-human primates from lethal challenge
+    with multiple clades of H5N1 influenza.
+    (http://jid.oxfordjournals.org/content/205/10/1562.full)
+o   DMID is collaborating with Sanofi Pasteur to provide preclinical services to advance
+    COBRA-generated universal vaccine candidates including pandemic H1, pandemic H3
+    and pandemic influenza B vaccines towards clinical trials.
+o   DMID supported several nanoparticle vaccine platforms to improve potency and
+    breadth of influenza virus immunity and to provide a foundation for broader vaccine
+    protection against emerging influenza viruses and other pathogens.
+o   Intramural researchers (Taubenberger) reported the use of virus-like particles
+    displaying H1, 3, 5 and 7 hemagglutinins in mice, demonstrating protection against a
+    wide variety of influenza A viruses (1918 H1, 1957 H2, avian H5, H6, H7, H10 and H11).
+    Aggregate protection was 94% across challenges. Ferret studies are forthcoming.
+    (http://mbio.asm.org/content/6/4/e01044-15.full.pdf+html)
+o   Researchers at NIAID’s Vaccine Research Center (VRC) are developing ferritin
+    nanoparticle vaccines using whole-length hemagglutinin or stem portions of the
+    protein.
+    - Stem only: In the August 24, 2015 issue of Nature Medicine, VRC described use of
+         an H1 HA stem-only immunogen, which offered heterosubtypic protection against
+         H5N1 challenge in mice and ferrets (100% survival in mice, 66% in ferrets).
+         Notably, the antibodies were not neutralizing, suggesting ADCC or related
+         mechanism of protection. No pilot GMP material yet produced.
+    - Full length: In the July 4 2013 issue of Nature, VRC described use of H1, H3 and B
+         full-length HA ferritin nanoparticles in ferrets, conferring protection against
+         unmatched H1N1 virus. VRC has GMP pilot lots of two full-length HA ferritin
+         nanoparticles (H1 and H2), slated for phase I early 2016.
+         (http://www.nature.com/nature/journal/v499/n7456/pdf/nature12202.pdf)
+o   Researchers at the VRC have also initiated Phase I/II studies of a novel influenza
+    vaccination strategy that includes vaccination with a DNA-based vaccine (a DNA
+    "prime"), followed by vaccination with licensed seasonal trivalent inactivated influenza
+    vaccine ("boost").
+
+                                      2

@@ -1,0 +1,59 @@
+       From: "Kurilla, Michael (NIH/NIAID) [E]" <          @niaid.nih.gov>
+          To: "Fauci, Anthony (NIH/NIAID) [E]" <          @niaid.nih.gov>
+         Cc: "Conrad, Patricia (NIH/NIAID) [C]" <          @niaid.nih.gov>
+     Subject: Update on Plan B following briefing with DHS
+        Date: Thu, 22 May 2008 07:35:00 -0400
+  Importance: Normal
+
+Tony,
+
+This is an update following a briefing by DHS (organized by BARDA and attended by NIH and CDC)
+regarding the issue below.
+
+Bottom line: there’s nothing new here.
+
+This was a literature review based on published reports of reported naturally occurring antimicrobial
+resistance in anthrax. Making the assumption (pretty good) that resistance to one antibiotic likely extends
+to the class (for example, cipro resistance would like render all fluoroquinolones resistant), DHS concluded
+that of currently available antibiotics, once cipro and doxycycline resistance occurs, the possible
+alternatives are limited to azithromycin (Zithromax) and amoxicillin/clavulanic acid (Augmentin).
+
+We currently have anima model work underway to evaluate these (and others). Timelines are a little vague
+at this point, but we will likely rejigger the order to answer these questions as quickly as possible.
+
+Michael G Kurilla, MD-PhD
+
+Director, Office of BioDefense Research Affairs
+
+Associate Director for BioDefense Product Development
+
+DMID, NIAID, NIH, DHHS
+
+6610 Rockledge Dr. Rm. 5111
+
+Bethesda, MD 20892-6604
+
+(F)
+
+                                                        To be sure of hitting the target, shoot first and call whatever you hit the target.
+                                                                                                                     — Ashleigh Brilliant
+
+From: Fauci, Anthony (NIH/NIAID) [E]
+Sent: Thursday, May 08, 2008 4:13 PM
+To: Gerberding, Julie L. (CDC)
+Cc: Besser, Richard E. (CDC); Kurilla, Michael (NIH/NIAID) [E]; Folkers, Greg (NIH/NIAID) [E]; Conrad, Patricia
+(NIH/NIAID) [C]
+Subject: FW: Update on Plan B
+
+Julie:
+  I have checked this out and I believe that we have more clarity on what is going on. Your e-mail to me was the first that I
+had heard of any of this. Mike Kurilla from NIAID has just now discussed this with Rich Besser and to the best of our
+understanding, DHS has been studying the phenomenon of conferring of antimicrobial resistance in a variety of potential
+pathogens and checking what drugs the microbes are then sensitive and/or resistant to. Neither I nor Mike Kurilla had
+heard about this activity, but now we hear that it will be the subject of a sub-PCC. This may be the meeting that is
+scheduled for tomorrow, but according to Rich, this subject is not on the agenda. Unfortunately, I will not be able to attend
+that meeting, but Mike Kurilla will represent me. I agree with you that DHS should not be handling this without keeping
+CDC and NIH in the loop regarding these activities. We will convey this sentiment to DHS.
+ Thanks again for the heads-up.
+Best regards,
+Tony

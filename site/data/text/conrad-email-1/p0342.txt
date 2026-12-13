@@ -1,0 +1,41 @@
+    •   However, adaptation to the ferret does not necessarily mean it is adapted to the human.
+    •   Papers show that you can adapt a virus to a ferret or mouse, but this adaptation does not reflect
+        the way the virus behaves in a human.
+    •   Examples:
+            o (Kanta) PR8 flu virus is the backbone of all flu viruses used in inactivated flu vaccines
+                    ▪ PR8 was originally a human virus and was not virulent in mice
+                    ▪ PR8 was passaged extensively in mice and is now highly virulent in mice, but is
+                         no longer a threat to humans and does not cause illness in ferrets
+            o (Jeff) Pigs are susceptible to human viruses but humans are not very susceptible to pig
+                viruses; [David notes that some of the newer pig viruses do sometimes go back into
+                humans]
+            o (David) 1918-virus adapted to mice & ferrets following isolation in the 1930’s—Where
+                were all the dead mice in 1918?
+
+Prior Similar Studies
+
+    •   Since 1999, numerous labs have introduced genetic changes in H5 HA to affect receptor binding
+        to study host specificity and transmissibility
+    •   A number of groups have modified the H5 receptor binding from ∝ 2-3 (“avian-like”) binding to
+         ∝ 2-6 (“mammalian-like”) binding
+             o 29 different single mutations that have been introduced into the H5 HA
+             o 21 double mutant pairs
+             o 12 triple mutants
+    •   Most evaluated in mice, ferrets, guinea pigs, chickens or ducks
+             o Transmission studies in ferrets, guinea pigs, and ducks
+    •   Most resulted in dual ∝ 2-3 and ∝ 2-6 binding; few resulted in complete switch from ∝ 2-3 to
+        complete ∝ 2-6 binding [David notes that clearly humans have BOTH 2,3 and 2,6, so the
+        distinction is complicated and binding pattern effects don’t strictly correlate with infectivity and
+        pathogenicity]
+    •   CDC H5N1 paper, November 2011, Virology
+             o Introduced mutations
+             o Increased aerosol transmissibility in 1/3 ferrets (for context, pandemic H1N1 and
+                 seasonal H3N2 transmit 3/3 ferrets)
+             o No further passaging among ferrets
+    •   Daniel Perez, H9N2
+             o Took H9N2 avian viruses and made them transmissible in ferrets through passaging
+             o Ferret-specific adaptations occurred through multiple passages resulting in a virus that’s
+                 transmissible in ferrets but does not cause severe disease
+             o No evidence that this has occurred in other animals in nature
+             o H9N2 has been shown on occasion to infect people but caused mild illness and no
+                 fatality; some studies in Asia purport to show high levels of H9 antibody in farmers

@@ -1,0 +1,7 @@
+Special Considerations
+
+RIHES is a pluripotent site. This lab developed a simplified CD4 test
+that has been commercialized and is being evaluated by NIAID for use
+in many developing countries. The Pharmacology Laboratory is the
+only lab outside of the US that is accredited by our Pharmacology
+Quality Assurance contract to perform pharmacokinetics clinical trials.

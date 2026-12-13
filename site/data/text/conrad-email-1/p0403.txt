@@ -1,0 +1,12 @@
+EXPERIMENT 7: Previous experiments have shown swine to play an important role in influenza ecology
+by serving as a “mixing vessel” for influenza viruses. To assess the potential of HPAI H5N1 viruses to
+reassort with human influenza viruses in nature, investigators propose to co-infect swine with various
+HPAI H5N1 and human influenza viruses. Viruses will be taken out of the infected swine and tested in
+the ferret model for pathogenicity and transmissibility.
+
+EXPERIMENT 8: Dr. Fouchier’s work in generating a HPAI H5N1 virus transmissible by aerosol in ferrets
+indicated that genes other than HA may play a role in conferring transmission. To characterize the role
+of internal influenza genes in transmission, the investigators propose to generate various HPAI H5N1
+reassortant viruses that retain the HPAI H5N1 HA and NA genes and contain one or more internal genes
+from a transmissible pandemic H1N1 influenza virus. The investigators will examine pathogenicity and
+transmissibility of the reassortant viruses in ferrets and guinea pigs.

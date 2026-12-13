@@ -1,0 +1,54 @@
+EOP/NSC" <                   @nsc.eop.gov>, "Elvander, Erika (OS/OGA)" <                @hhs.gov>, "Cavanaugh, Brian
+J. EOP/NSC" <                   @nsc.eop.gov>, "Bakewell, Richard A" <             @state.gov>, "Thomas, Gloria
+(HHS/OS/OGA)" <                 @hhs.gov>, "Butler, Jay C. (CDC/DDID/OD)" <      @cdc.gov>, "Bright, Rick
+(OS/ASPR/BARDA)" <              @hhs.gov>, "Armstrong, Brett (GSA.GOV)" <                  @gsa.gov>,
+"            @gsa.gov" <             @gsa.gov>, "Marwaha, Brianne C" <               @state.gov>, "Carstens, Virgil W"
+<             @state.gov>, "Hassell, David (Chris) (OS/ASPR/IO)" <             @hhs.gov>, "McMillin, Virginia D.
+EOP/WHO" <                      @who.eop.gov>, "Telle, Adam R. EOP/WHO" <                  @who.eop.gov>,
+"Sugarman, AJ J. EOP/WHO" <                    @who.eop.gov>, "Planning, David M. EOP/WHO"
+<                  @who.eop.gov>, "Feddersen, Brett (FAA)" <                   @faa.gov>, "Padget, Larry G"
+<          @state.gov>, "Greene Richard S. (GH/HIDN) [USAID] (           @usaid.gov)" <       @usaid.gov>, "Baehr,
+James S. EOP/WHO" <                  @who.eop.gov>, "Magrino, Christopher" <                        @HQ.DHS.GOV>,
+"                 @cbp.dhs.gov" <                   @cbp.dhs.gov>, "              @cbp.dhs.gov"
+<               @cbp.dhs.gov>, "Tobin, Elizabeth D. EOP/NSC" <                   @nsc.eop.gov>, "Jonas, Seth H.
+EOP/NSC" <               @nsc.eop.gov>, "Martin, Gregory J" <           @state.gov>, "Music, Chris G. EOP/OMB"
+<             @omb.eop.gov>, "Ali, Nausher" <         @state.gov>, "Burris, Meghan K. EOP/WHO"
+<                 @who.eop.gov>, "Henning, Alexa A. EOP/WHO" <                          @who.eop.gov>, "Daravi, Roma
+S. EOP/WHO" <                  @who.eop.gov>, "Horstman, John H. EOP/WHO" <                        @who.eop.gov>,
+"Music, Francesca (MIL)" <                        @mail.mil>, "O'berry, Donna (DOT.GOV)" <               @dot.gov>,
+"OS Hinz, Deborah" <           @dot.gov>, "Stahlman, James (MIL)" <                       @mail.mil>, "Stimson, Brian
+(HHS/OGC)" <                @hhs.gov>, "Davis, May M. EOP/WHO" <               @who.eop.gov>, "Lekan, Scott (ACF)"
+<            @acf.hhs.gov>, "Bailey, Drew M. EOP/OMB" <                   @omb.eop.gov>, "                @dot.gov"
+<               @dot.gov>, "De La Riva, Etienne EOP/NSC" <                    @nsc.eop.gov>, "Vindman, Yev S.
+EOP/NSC" <                     @nsc.eop.gov>, "Thallam, Satya P. EOP/OMB" <                  @omb.eop.gov>, "Allen,
+Ronald G. EOP/NSC" <                 @nsc.eop.gov>, "Redd, Stephen (CDC/DDPHSIS/OD)" <         @cdc.gov>, "Schuchat,
+Anne MD (CDC/OD)" <        @cdc.gov>, "Bain, Ally P. EOP/OMB" <                @omb.eop.gov>, "Schmoyer, Michael
+(OS/ONS)" <                    @hhs.gov>, "Joyce, Shannon M. EOP/OMB" <                       @omb.eop.gov>,
+"Lepore, Loretta (CDC/OD/OCS)" <       @cdc.gov>
+Subject: Instructions for nCoV PCC tomorrow
+
+Dear Colleagues,
+
+SAP Ruggiero will convene a restricted PCC on the nCoV response tomorrow at 0900 hrs in the WHSR JFK. With
+exception of CDC Atlanta and NIAD there will be no SVTC. Departments, Agencies as well as EOP components (listed
+below) will only be allowed one seat in the room. Accordingly, individuals attending this meeting must have the
+authority to speak on the behalf of their organization. The main focus of this meeting will be to prepare a range of
+options for presentation to Deputies tomorrow afternoon that capture intermediate policy options between the status
+quo and banning all air travel from China to the United States.
+
+Please see the language below regarding the specifics of what will be discussed and outcomes that need to be achieved
+in order to inform your selection of an attendee to the meeting tomorrow.
+
+1. Immigration and Nationality Act 212 (f) [DHS, DHS/CBP and State].
+2. Immigration and Nationality Act 212 (a)(1)(A)(1) (although this is likely not going to be an effective option, because it’s
+use seemingly requires a determination that someone is ill). [DHS, DHS/CBP, and State].
+3. Transportation Security Authorities [DHS, DHS/TSA, and DOT/FAA].
+4. Air Carrier Authorities [DOT/FAA, DHS, DHS/TSA].
+5. Quarantine Authorities [HHS/CDC].
+
+Flight restriction authority is at 49 U.S.C. 44907(e). This is a complex authority, that DOT/FAA, DHS, and State all have
+roles in implementing. If we’re having the implementation and scoping discussion, we should probably have this one
+too. And given that most (but not all) of these authorities rely on regulatory authority, OMB OIRA will likely feel like it
+should have a voice in the discussions.
+
+Please use the WAVES link to register for attendance. https://events.whitehouse.gov/?rid=7QBM6W26K3

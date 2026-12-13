@@ -1,0 +1,11 @@
+Region     Country        Institution                Key Scientific Area(s)                Contact Person
+
+                          University of Cape Town,
+                          Institute of Infectious
+Southern                  Diseases and Molecular                                           Dr. Henry Boom/Dr. Willem
+Africa     South Africa   Medicine                   Tuberculosis                          Hanekom
+
+                          University of Cape Town,
+                          Institute of Infectious
+Southern                  Diseases and Molecular
+Africa     South Africa   Medicine                   Tuberculosis, pediatric diagnostics   Dr. Mark Hatherill

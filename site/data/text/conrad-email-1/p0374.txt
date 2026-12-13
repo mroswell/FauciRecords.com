@@ -1,0 +1,50 @@
+                                    For Official Use Only
+                                          DRAFT
+infectious disease related data and information in near real-time to assist medical providers with
+treatment decisions and commanders in planning, preparing, and executing health protection.
+
+This Diagnostics capability is part of a layered approach, and will:
+   • assist in the diagnosis of individuals exposed to threats, as well as provide identification
+       and refined characterization of threats;
+   • utilize information from sensors, detectors, sampling, and hazard modeling systems;
+   • support decisions for protection, treatment, decontamination, and attribution based on the
+       analytical results;
+   • include clinical, and support environmental analysis;
+   • address current and future CBR threats and provide for insertion of technology upgrades
+       and commonality of components; and
+   • include both new FDA-approved systems and an integration of existing systems to
+       achieve a common operating picture.
+
+The key enablers for an integrated diagnostics capability require:
+   • alignment of new platforms and assays;
+   • completed validation, updating, and standardization of rapid assays and continued use of
+       qualified test materials;
+   • elimination of key gaps in diagnostic assays for CBR and health emergencies;
+   • established regulatory paths for emergency assays and approval of new and innovative
+       diagnostics; and
+   • broad access and sharing of highly curated data/information (e.g. MicrobeNet/others).
+
+Policy. The Interagency will continue progress and oversight of diagnostics. Investments in
+diagnostics range from development of companion, point-of-need, and high-content (i.e.
+multiplex) to predictive diagnostics. The Interagency will continue engagement to support a
+regulatory framework that sustains development of innovative next-generation diagnostics,
+improving preparedness without compromising safety and quality.
+
+Oversight. Cooperation within the Interagency will drive diagnostic discovery to ensure a
+robust pipeline and accelerate new technologies into development, providing novel technologies
+including platforms and systems, and regulatory science. The combination of these efforts will
+provide diagnostics to meet both public health and national security needs in a timely, efficient,
+and cost-effective manner. The Interagency will draft and follow a separate implementation plan
+for this cooperative effort.
+    The Interagency Diagnostics Working group will maintain interagency administration, and
+the Portfolio Advisory Committee and agreements pre-positioned between agencies involved in
+diagnostics development and deployment will align candidate product development as best
+possible considering unique requirements may exist for a given department agency based on its
+mission. Interagency activities require a data/information and material sharing agreement as a
+foundation. Additionally, interagency agreements ensure collaboration on methods of discovery,
+share sequence data, and access organizational databases. As part of the Interagency Diagnostics
+Working Group, the FDA gains awareness of upcoming regulatory needs, while the Interagency
+provides information early and understanding of review requirements facilitating and
+accelerating the process. Interagency efforts include investments in high performance
+
+                                                 3

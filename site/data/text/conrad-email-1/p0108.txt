@@ -1,0 +1,9 @@
+Region       Country   Institution                    Key Scientific Area(s)                    Contact Person
+
+                                                      Basic and Applied biochemistry,
+                                                      biomedical science. Basic research on
+                       Indian Institute of Chemical   tropical diseases (e.g., Leishmaniasis)
+South Asia   India     Biology (IICB), Kolkata        and diseases of global importance         website: http://www.iicb.res.in/
+
+                       Indian Institute of Science    Basic/Fundamental Science research        website:
+South Asia   India     (IISc), Bangalore              (biomedical, physical, etc.)              http://www.iisc.ernet.in/

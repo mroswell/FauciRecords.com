@@ -1,0 +1,13 @@
+Region     Country        Institution                Key Scientific Area(s)         Contact Person
+
+Southern                  CAPRISA-University of                                     Prof Salim Abdool Karim,
+Africa     South Africa   KwaZulu Natal (Durban)     HVTN, ACTG, MTN                MBChB, PhD
+
+                          National Institute of
+Southern                  Communicable Diseases,
+Africa     South Africa   Johannesburg               Emerging infectious diseases   Heinrich Feldmann
+
+                          University of Cape Town,
+                          Institute of Infectious
+Southern                  Diseases and Molecular
+Africa     South Africa   Medicine                   Tuberculosis Diagnostics       Jerrold Ellner

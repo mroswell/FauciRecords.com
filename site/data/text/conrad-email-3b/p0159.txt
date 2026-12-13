@@ -1,0 +1,62 @@
+  Study / report title,
+   author, and year                                   Predominant finding on natural immunity
+      published
+reinfection, Lumley,
+2021
+25) Longitudinal analysis
+shows durable and         “Evaluate 254 COVID-19 patients longitudinally up to 8 months and find durable broad-based
+broad immune memory immune responses. SARS-CoV-2 spike binding and neutralizing antibodies exhibit a bi-phasic
+after SARS-CoV-2          decay with an extended half-life of >200 days suggesting the generation of longer-lived plasma
+infection with persisting cells… most recovered COVID-19 patients mount broad, durable immunity after infection, spike
+antibody responses and IgG+ memory B cells increase and persist post-infection, durable polyfunctional CD4 and CD8
+memory B and T cells, T cells recognize distinct viral epitope regions.”
+Cohen, 2021
+26) Single cell profiling
+                          “Used single-cell RNA sequencing and functional assays to compare humoral and cellular
+of T and B cell
+                          responses to two doses of mRNA vaccine with responses observed in convalescent individuals
+repertoires following
+                          with asymptomatic disease… natural infection induced expansion of larger CD8 T cell clones
+SARS-CoV-2 mRNA
+                          occupied distinct clusters, likely due to the recognition of a broader set of viral epitopes
+vaccine, Sureshchandra,
+                          presented by the virus not seen in the mRNA vaccine.”
+2021
+27) SARS-CoV-2
+antibody-positivity        “SARS-CoV-2 antibody-positive persons from April 16 to December 31, 2020 with a PCR-
+protects against           positive swab ≥14 days after the first-positive antibody test were investigated for evidence of
+reinfection for at least   reinfection, 43,044 antibody-positive persons who were followed for a median of 16.3 weeks…
+seven months with 95%      reinfection is rare in the young and international population of Qatar. Natural infection appears
+efficacy, Abu-Raddad,      to elicit strong protection against reinfection with an efficacy ~95% for at least seven months.”
+2021
+28) Orthogonal SARS-
+CoV-2 Serological Assays “Conducted a serological study to define correlates of immunity against SARS-CoV-2. Compared
+Enable Surveillance of to those with mild coronavirus disease 2019 (COVID-19) cases, individuals with severe disease
+Low-Prevalence           exhibited elevated virus-neutralizing titers and antibodies against the nucleocapsid (N) and the
+Communities and          receptor binding domain (RBD) of the spike protein…neutralizing and spike-specific antibody
+Reveal Durable Humoral production persists for at least 5–7 months… nucleocapsid antibodies frequently become
+Immunity, Ripperger,     undetectable by 5–7 months.”
+2020
+                           “In the general population using representative data from 7,256 United Kingdom COVID-19
+29) Anti-spike antibody
+                           infection survey participants who had positive swab SARS-CoV-2 PCR tests from 26-April-2020
+response to natural
+                           to 14-June-2021…we estimated antibody levels associated with protection against reinfection
+SARS-CoV-2 infection in
+                           likely last 1.5-2 years on average, with levels associated with protection from severe infection
+the general population,
+                           present for several years. These estimates could inform planning for vaccination booster
+Wei, 2021
+                           strategies.”
+                         “12,541 health care workers participated and had anti-spike IgG measured; 11,364 were
+                         followed up after negative antibody results and 1265 after positive results, including 88 in
+30) Antibody Status and whom seroconversion occurred during follow-up…a total of 223 anti-spike–seronegative health
+Incidence of SARS-CoV-2 care workers had a positive PCR test (1.09 per 10,000 days at risk), 100 during screening while
+Infection in Health Care they were asymptomatic and 123 while symptomatic, whereas 2 anti-spike–seropositive health
+Workers, Lumley, 2021 care workers had a positive PCR test… the presence of anti-spike or anti-nucleocapsid IgG
+                         antibodies was associated with a substantially reduced risk of SARS-CoV-2 reinfection in the
+                         ensuing 6 months.”
+31) Researchers find       “A study of the blood of older people who survived the 1918 influenza pandemic reveals that
+long-lived immunity to     antibodies to the strain have lasted a lifetime and can perhaps be engineered to protect future
+1918 pandemic virus,       generations against similar strains…the group collected blood samples from 32 pandemic
+CIDRAP, 2008               survivors aged 91 to 101..the people recruited for the study were 2 to 12 years old in 1918 and

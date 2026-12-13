@@ -1,0 +1,12 @@
+Region       Country   Institution                   Key Scientific Area(s)                      Contact Person
+
+                       National AIDS Research        HIV/AIDS: HPTN, MTN, Therapeutics
+South Asia   India     Institute (NARI), Pune        research, CFAR (UCLA)                       Sanjay M. Mehendale
+
+                                                     Cholera and other enteric infections,
+                       National Institute of Cholera HIV/AIDS, Avian Influenza. It is a WHO
+                       and Enteric Diseases          collaborating centre for research and       website:
+South Asia   India     (NICED), Kolkata              training on diarrhoeal diseases in India.   http://www.niced.org.in/
+
+                       National Institute of         Research in immunology, auto-immune
+South Asia   India     Immunology, New Delhi         diseases                                    website: www.nii.res.in/

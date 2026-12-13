@@ -1,0 +1,49 @@
+<         @niaid.nih.gov>; Strickler-Dinglasan, Patricia (NIH/NIAID) [E] <                      @niaid.nih.gov>
+Subject: RE: Global Virome Mapping
+
+Hi Karen,
+
+You are very welcome. I wish I could have finished it earlier.
+
+The process for used to screen some of the projects is that some codes in our thesaurus group a few strains of
+pathogens together and when a report is asking for a specific strain, we have to screen for it.
+For this report there is also a threshold of 50% proration for the code used to capture the specific strain, for it to
+be included in the report.
+
+The report selects organisms and their proration and sorts them by research area (vaccine, therapeutics,
+diagnostics, and pathogensis/other).
+It further sorts the report by groups of pathogens (viruses, bacteria, parasites, and fungi) and then sorts the
+projects further by pathogen.
+
+Here is the list of codes I had to screen:
+
+Equine morbillivirus/related to Bat paramyxovirus (screen 2223)
+Simian foamy virus (screen 2650 RETROVIRUSES, OTHER)
+Capnocytophaga canimorsus (screen 7590)
+Edwardsiella tarda (screen 7490)
+Erysipelothrix rhusiopathiae (screen 7990)
+Mycobacterium marinum (screen 8139)
+PASTEURELLA – including P. multocida (7460 has many species)
+RHODOCOCCUS EQUI (cause Rhodococcus pneumonia) (screen 8125)
+STREPTOCOCCUS SUIS (cause S. meningitis) AND S. INIAE (cause S. cellulitis) (screen
+7739)
+BABESIA MICROTI (screen 4170)
+DIROFILARIA IMMITIS (screen 4517) FY14 none
+GIARDIA LAMBLIA (screen 4120 GIARDIA)
+Ancylostoma ceylanicum, A. caninum (screen 4569 HOOKWORMS, OTHER)
+Opisthorchis viverrini (screen also Clonorchis sinensis - it is the same as O. viverrini) (screen
+4345 OPISTHORCHIS)
+PLASMODIUM KNOWLESI (monkey malaria) (screen 4169 PLASMODIA, OTHER)
+Trichophyton and Microsporum (cause tinea/ringworm/dermatophytosis) (screen 8690)
+
+Naomi
+
+From: Bateman, Karen (NIH/NIAID) [E]
+Sent: Tuesday, July 05, 2016 5:19 PM
+To: Sin David Korchak, Naomi (NIH/NIAID) [E] <                 @nih.gov>; NIAID SIR Access
+<                 @niaid.nih.gov>
+Cc: Abbey, Lillian (NIH/NIAID) [E] <      @niaid.nih.gov>; Mulach, Barbara (NIH/NIAID) [E]
+<         @niaid.nih.gov>; Strickler-Dinglasan, Patricia (NIH/NIAID) [E] <                 @niaid.nih.gov>
+Subject: RE: Global Virome Mapping
+
+Thank you again for your efforts. I know this was not straightforward.

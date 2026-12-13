@@ -1,0 +1,43 @@
+                     NIAID-supported Universal Flu Vaccine Research
+                                              August 2015
+
+Johns Hopkins Universal Flu Study
+   • Article: Restricted replication of the live attenuated influenza A virus vaccine during infection of
+       primary differentiated human nasal epithelial cells
+           o William A. Fischer II, Landon S. King, Andrew P. Lane, Andrew Pekosz, Vaccine, Volume
+               33, Issue 36, 26 August 2015, Pages 4495–4504
+Summary of article
+
+    •   The study was supported by funds from the NIAID’s basic research grant and contract funding by
+        NIAID Centers of Excellence for Influenza Research and Surveillance (CEIRS) (R01AI097417,
+        HHSN272201400007C).
+    •   NIAID has funded the research of Dr. Andrew Pekosz at JHU to establish a system for isolating
+        and differentiating primary human nasal epithelial cell (hNECs) cultures.
+    •   The goal of this paper was to gain a better understanding of the viral and cellular factors that
+        are critical for virus replication by examining wild type influenza virus and LAIV strains in hNECs,
+        a culture system that is more representative of human in vivo conditions than standard
+        immortalized cell culture.
+    •   The authors found that LAIV strains show a much greater degree of attenuation in hNEC cultures
+        than they display in other cell culture systems, suggesting there are nasal epithelial cell specific
+        factors contributing to the attenuated replication.
+    •   The attenuation of LAIV strains in hNEC cell culture appears to be at the level of production of
+        infectious virus particles. There is little difference in the ability of LAIV and wild-type virus to
+        infect hNECs, synthesize viral proteins or produce viral particles, but there is a 10,000 fold
+        reduction in infectious virus production after LAIV infection of hNEC cultures. This suggests that
+        the LAIV produces significantly greater levels of non-infectious virus than wild-type virus.
+    •   These data may allow researchers and vaccine manufacturers to identify novel cellular and viral
+        factors that can be used to adjust the replication of LAIV in a manner that will improve its
+        effectiveness as a vaccine.
+
+NIAID-Supported Universal Influenza Vaccine Research
+
+    •   A number of influenza researchers have focused their efforts on the development of a universal
+        influenza vaccine that would increase the breadth and duration of protection. NIAID is
+        supporting preclinical and clinical grants and contracts to help advance universal influenza
+        vaccine candidates towards clinical trials.
+
+             o   NIAID is collaborating with BARDA and CDC to support a first-in-man clinical trial to
+                 investigate the human immune response to stem-based chimeric hemagglutinin (HA)
+                 influenza virus vaccines. CDC generated GLP seed virus constructs from plasmids
+
+                                                     1

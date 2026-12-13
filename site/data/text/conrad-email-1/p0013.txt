@@ -1,0 +1,60 @@
+Kurilla, Michael (NIH/NIAID) [E] ; Linden, Carol (OS/ASPR) ; Lucas, John (DOD/OASD/HA) ; boris lushniak; Maher, Carmen
+T. (FDA) ; Mansoura, Monique (HHS/ASPR/BARDA) ; Mazanec, Mary (HHS/ASPR) ; Midthun, Karen (FDA) ; Novak, Ben
+(HHS/ASRT) ; Perdue, Michael (HHS/ASPR) ; Pillai, Segaran ; Prasher, Joanna ((HHS/ASPR/BARDA) ; Reed, Jean
+(DOD/CBDP) ; Robinson, Craig (VA) ; Robinson, Robin ((HHS/ASPR/BARDA) ; Rotz, Lisa (CDC/CCID/NCPDCID) ; Skvorak,
+John (DOD/USAMRIID) ; Peter Verga; Von Tersch, Robert (DOD) ; Wallace, Katherine (VA) ; Yeskey, Kevin (HHS/ASPR)
+Cc: Alpern, Dannette M. (FDA) ; Balady, Michael (HHS/ASPR/BARDA) ;               @HHS.GOV; Chavez, Richard (DOD) ;
+Cliffer, Kenneth (HHS/ASPR) ; Conrad, Patricia (NIH/NIAID) [C] ; Crocker, Tammy (CDC/COTPER/DSNS) (CTR) ; Disbrow,
+Gary (HHS/ASPR/BARDA) ; Floria, Paul (NIH/NIAID) [E] ; Gellin, Bruce (HHS/OPHS) ; Green, Belinda (HHS/ASPR) ;
+Hatchett, Richard (NIH/NIAID) [E] ; Henderson, Cynthia (HHS/OS) ; Hewitt, Judith (NIH/NIAID) [E] ; Highnam, Peter
+(HHS/ASPR) ; Jaffe, Richard (DOD) ; Kelley, Cynthia L. (FDA) ; Lee, Barbara D (HHS/ASPR) ; Liss, Alan (HHS/ASPR/BARDA)
+; Minor, Eloise (HHS/ASPR) ; Minson, Matt (HHS/ASPR) ; Moss, Marcille (HHS/ASPR/BARDA) ; Gerald Parker; Payne,
+Matthew (OS/ASPR) ; Payne, Pamela (HHS/ASPR/BARDA) ; Pesik, Nicki (CDC/CCID/NCPDCID) ; Phillips, Sally (AHRQ) ;
+Pierce, Fostine S. (CDC/COTPER/DSNS) (CTR) ; Sawyer, Leigh (HHS/ASPR) ; Goldie, Chrisy (NIH/NIAID) [E] ; Semmens,
+Carol (Reed POC) ; Shelton, Janice A. (FDA) ; Stallings, Helen (HHS/ASPR/BARDA) (CTR) ; Takafuji, Ernie (HHS/ASPR) ;
+Tytel, Jessica (HHS/ASPR) ; Vesely, COL Keith (DOD/HA) ; Williams, Terry (HHS/ASPR/BARDA) ; Wortman, Judith
+(NIH/NIAID) [E] ; Wright, Casey (HHS/ASPR) ; Yeskey, Debra (HHS/ASPR)
+Sent: Thu Jan 15 18:32:58 2009
+Subject: FW: Action Items from Jan 14 EEC - for EEC members
+Dear Enterprise Executive Committee (EEC) Members:
+
+For you reference, please see below the action items and decisions discussed at the EEC meeting on 14 January 2009.
+ The meeting summary will be sent to you next week. Should you have any questions or need further information, please
+feel free to contact me as soon as possible. Have a great evening!
+
+             Topic                                                       Decision
+ Multidrug Resistant            The EEC endorses the Multidrug Resistant Anthrax Response Strategy Preliminary
+ Anthrax Response               Report and approves moving it forward to Dr. Kadlec and the Homeland Security
+ Strategy (MARS)                Council.
+ Preliminary Report
+
+   Meeting
+                                              Action                                    Lead       Status/Timeline
+     Date
+ 14 Jan 09      Meet with Dr. Kadlec and HSC transitional staff to brief the MARS     Lawlor     January 16
+                Preliminary Report and indicate PHEMCE’s willingness to take on
+                the action items identified as part of the plan for addressing MDR
+                anthrax.
+ 14 Jan 09      Change slide 11 item for “Within One Year” from “Evaluate safety      Lawlor     New
+                and efficacy …” to “Initiate evaluation of safety and efficacy ….”
+ 14 Jan 09      Address potential delay in response to an anthrax event due to        FDA, CDC   New
+                the need for issuance of an Emergency Use Authorization (EUA)
+                to provide antibiotics for mass post-exposure prophylaxis, even
+                those FDA-approved for that indication.
+ 14 Jan 09      Consider what additional in vitro testing, animal model tests,        Anthrax    New
+                and/or human trials on combination antibiotic therapies for           IPT
+                anthrax should be performed. These may include studies likely to
+                be importantly informative to an MDR anthrax response,
+                particularly with regard to possible safety and efficacy issues and
+                synergistic and antagonistic effects of particular drug
+                combinations.
+ 14 Jan 09      Determine in consultation with the National Biodefense Analysis       DHS        New
+                and Countermeasures Center (NBACC) what potential issues and
+                constraints could be associated with testing anthrax vaccine
+                efficacy against MDR anthrax, from the perspective of the
+                Biological and Toxins Weapons Convention (BTWC), and
+                determine solutions to address any problems that would hinder
+                important testing (e.g. review of protocols through the NBACC
+                review process).
+ 14 Jan 09      Determine responsibilities and pursue proposed activities             Anthrax    New
+                indicated in the Multidrug Resistant Anthrax Response Strategy        IPT

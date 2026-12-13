@@ -1,0 +1,48 @@
+    humans. The efficacy study has been conducted at the USAMRIID BSL4 facility as a two-
+    phase study to test the effect of treatment dose and the time of treatment initiation (Fig. 2).
+
+• GS-5734 administered as an IV bolus injection once daily beginning 3 days post infection at
+  10 mg/kg for 12 days or 10 mg/kg on the first dosing day followed by 3 mg/kg for additional
+  11 days resulted in 100% survival at Day 28 (Fig. 3A). All vehicle-treated animals died due to
+  EBOV infection by Day 9 after infection.
+
+• GS-5734 treatment at 10 mg/kg/day reduced the peak plasma viremia by a mean of 4.5
+  log10 compared to control animals (Fig. 3B).
+
+• GS-5734 treatment at 10 mg/kg/day prevented severe thrombocytopenia and coagulation
+  defects observed in the control infected animals. The treated animals exhibited minimal to no
+  clinical symptoms of EVD. Additionally, minimal changes in markers of liver, kidney, and
+  pancreas organ damage were observed compared to control animals.
+
+• The observed efficacy was achieved at doses that do not induce any adverse effects in
+  healthy monkeys when administered daily by IV bolus injection for 14 days.
+
+Safety
+
+• GS-5734 showed no in vitro interaction with a panel of 68 pharmacologically relevant
+  receptors, ion channels, and transporters. The NTP metabolite showed a selective inhibition
+  of viral RNA polymerases, but did not inhibit host RNA or DNA polymerases, including
+  mitochondrial polymerases at concentrations as high as 200 μM (Table 1).
+
+• Fourteen-day GLP toxicology studies have been completed in cynomolgus monkeys and
+  rats. There were no adverse findings in the cynomolgus monkeys resulting in NOAEL of
+  10 mg/kg/day. In rats, fully reversible renal effects were noted and were considered adverse
+  in males at 5 mg/kg/day and in females at 20 mg/kg/day. The renal effects are potentially
+  related to a differential metabolism of GS-5734 in rats. No notable effects were observed in in
+  vivo CNS, respiratory and cardiovascular safety studies.
+
+Current Status and Plans for Development
+
+•   The IND filing is targeted for July 15, 2015.
+
+•   A Phase 1, single ascending dose study in healthy volunteers will be initiated in August
+    2015 at doses up to 225 mg. The estimated human efficacious dose is 194 mg based on
+    allometric scaling from the efficacious dose in EBOV-infected rhesus monkeys. The human
+    dose could potentially be lower based on data demonstrating more efficient intracellular
+    formation of the active NTP metabolite in human PBMCs compared to monkey PBMCs.
+
+•  The drug product for Phase 1 will be available by the end of June 2015. The intended route
+   of administration is by IV infusion.
+Figures and Tables
+
+CONFIDENTIAL                                                                                     2

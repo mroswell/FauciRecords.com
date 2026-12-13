@@ -1,0 +1,5 @@
+Fig. 1 Bat SL-CoV-WIV1 uses ACE2 to directly infect human cells.
+A newly isolated wild-type bat SL-CoV-WIV1 is found to use ACE2 as a cellular
+entry receptor and replicate in human alveolar basal epithelial cells (A549), pig
+kidney-15 cells (PK15) and Chinese horseshoe bat kidney cells (RS1CT). (Figure
+provided by Meng Wang, Wuhan Institute of Virology.)

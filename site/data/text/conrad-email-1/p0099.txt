@@ -1,0 +1,14 @@
+Region   Country   Institution                    Key Scientific Area(s)   Contact Person
+
+                   China CDC, the Chinese
+                   Academy of Science
+                   (Institute of Microbiology),
+                   the Chinese Academy of
+                   Medical Sciences, and
+Asia     China     Tsinghau University            Influenza                Dr. Ray Chen, NIAID
+
+                   Henan Chest Hospital &
+Asia     China     Fudan University               TB                       Ray Chen
+
+                   Shandong Provincial Chest
+Asia     China     Hospital                       Tuberculosis             Dr. Xin Ma

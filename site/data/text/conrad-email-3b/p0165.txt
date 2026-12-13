@@ -1,0 +1,65 @@
+  Study / report title,
+   author, and year                                  Predominant finding on natural immunity
+      published
+                        “Better understanding of antibody responses against SARS-CoV-2 after natural infection might
+                        provide valuable insights into the future implementation of vaccination policies. Longitudinal
+64) Longitudinal
+                        analysis of IgG antibody titers was carried out in 32 recovered COVID-19 patients based in
+observation of antibody
+                        the Umbria region of Italy for 14 months after Mild and Moderately-Severe infection…study
+responses for
+                        findings are consistent with recent studies reporting antibody persistency suggesting that
+14 months after SARS-
+                        induced SARS-CoV-2 immunity through natural infection, might be very efficacious against re-
+CoV-2 infection,
+                        infection (>90%) and could persist for more than six months. Our study followed up patients up
+Dehgani-Mobaraki, 2021
+                        to 14 months demonstrating the presence of anti-S-RBD IgG in 96.8% of recovered COVID-19
+                        subjects.”
+65) Humoral and
+                           “Characterized humoral and circulating follicular helper T cell (cTFH) immunity against spike in
+circulating follicular
+                           recovered patients with coronavirus disease 2019 (COVID-19). We found that S-specific
+helper T cell responses
+                           antibodies, memory B cells and cTFH are consistently elicited after SARS-CoV-2 infection,
+in recovered patients
+                           demarking robust humoral immunity and positively associated with plasma neutralizing
+with COVID-19, Juno,
+                           activity.”
+2020
+66) Convergent antibody “149 COVID-19-convalescent individuals…antibody sequencing revealed the expansion of
+responses to SARS-CoV- clones of RBD-specific memory B cells that expressed closely related antibodies in different
+2 in convalescent       individuals. Despite low plasma titres, antibodies to three distinct epitopes on the RBD
+individuals, Robbiani,  neutralized the virus with half-maximal inhibitory concentrations (IC50 values) as low as
+2020                    2 ng ml−1.”
+67) Rapid generation of
+durable B cell memory
+to SARS-CoV-2 spike and “COVID-19 patients rapidly generate B cell memory to both the spike and nucleocapsid
+nucleocapsid proteins in antigens following SARS-CoV-2 infection…RBD- and NCP-specific IgG and Bmem cells were
+COVID-19 and             detected in all 25 patients with a history of COVID-19.”
+convalescence, Hartley,
+2020
+68) Had COVID? You’ll
+                           “People who recover from mild COVID-19 have bone-marrow cells that can churn out
+probably make
+                           antibodies for decades…the study provides evidence that immunity triggered by SARS-CoV-2
+antibodies for a lifetime,
+                           infection will be extraordinarily long-lasting.”
+Callaway, 2021
+69) A majority of          In greater Vancouver Canada, “using a highly sensitive multiplex assay and positive/negative
+uninfected adults show     thresholds established in infants in whom maternal antibodies have waned, we determined
+preexisting antibody       that more than 90% of uninfected adults showed antibody reactivity against the spike protein,
+reactivity against SARS-   receptor-binding domain (RBD), N-terminal domain (NTD), or the nucleocapsid (N) protein
+CoV-2, Majdoubi, 2021      from SARS-CoV-2.”
+70) SARS-CoV-2-reactive
+T cells in healthy donors “The results indicate that spike-protein cross-reactive T cells are present, which were probably
+and patients with         generated during previous encounters with endemic coronaviruses.”
+COVID-19, Braun, 2020
+71) Naturally enhanced
+neutralizing breadth   “A cohort of 63 individuals who have recovered from COVID-19 assessed at 1.3, 6.2 and 12
+against SARS-CoV-2 one months after SARS-CoV-2 infection…the data suggest that immunity in convalescent individuals
+year after infection,  will be very long lasting.”
+Wang, 2021
+72) One Year after Mild “Long-lasting immunological memory against SARS-CoV-2 after mild COVID-19.”
+COVID-19: The Majority
+of Patients Maintain

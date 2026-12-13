@@ -1,0 +1,66 @@
+    Study / report title,
+     author, and year                                 Predominant finding on natural immunity
+        published
+Specific Immunity, But
+-
+
+One in Four Still Suffer
+from Long-Term
+Symptoms, Rank, 2021
+                            “Immune responses to SARS-CoV-2 following natural infection can persist for at least 11
+73) IDSA, 2021              months… natural infection (as determined by a prior positive antibody or PCR-test result) can
+                            confer protection against SARS-CoV-2 infection.”
+74) Assessment of
+protection against
+                          Denmark, “during the first surge (ie, before June, 2020), 533 381 people were tested, of whom
+reinfection with SARS-
+                          11 727 (2·20%) were PCR positive, and 525 339 were eligible for follow-up in the second surge,
+CoV-2 among 4 million
+                          of whom 11 068 (2·11%) had tested positive during the first surge. Among eligible PCR-positive
+PCR-tested individuals in
+                          individuals from the first surge of the epidemic, 72 (0·65% [95% CI 0·51–0·82]) tested positive
+Denmark in 2020: a
+                          again during the second surge compared with 16 819 (3·27% [3·22–3·32]) of 514 271 who
+population-level
+                          tested negative during the first surge (adjusted RR 0·195 [95% CI 0·155–0·246]).”
+observational study,
+Holm Hansen, 2021
+                            “Adaptive immune responses limit COVID-19 disease severity…multiple coordinated arms of
+75) Antigen-Specific
+                            adaptive immunity control better than partial responses…completed a combined examination
+Adaptive Immunity to
+SARS-CoV-2 in Acute         of all three branches of adaptive immunity at the level of SARS-CoV-2-specific CD4+ and
+COVID-19 and                CD8+ T cell and neutralizing antibody responses in acute and convalescent subjects. SARS-CoV-
+Associations with Age       2-specific CD4+ and CD8+ T cells were each associated with milder disease. Coordinated SARS-
+and Disease Severity,       CoV-2-specific adaptive immune responses were associated with milder disease, suggesting
+Moderbacher, 2020
+                            roles for both CD4+ and CD8+ T cells in protective immunity in COVID-19.”
+                         “Collected blood from COVID-19 patients who have recently become virus-free, and therefore
+76) Detection of SARS- were discharged, and detected SARS-CoV-2-specific humoral and cellular immunity in eight
+CoV-2-Specific Humoral newly discharged patients. Follow-up analysis on another cohort of six patients 2 weeks post
+and Cellular Immunity in discharge also revealed high titers of immunoglobulin G (IgG) antibodies. In all 14 patients
+COVID-19 Convalescent tested, 13 displayed serum-neutralizing activities in a pseudotype entry assay. Notably, there
+Individuals, Ni, 2020    was a strong correlation between neutralization antibody titers and the numbers of virus-
+                         specific T cells.”
+77) Robust SARS-CoV-2-      “Analysed the magnitude and phenotype of the SARS-CoV-2 cellular immune response in 100
+specific T-cell immunity
+-
+                            donors at six months following primary infection and related this to the profile of antibody
+is maintained at 6          level against spike, nucleoprotein and RBD over the previous six months. T-cell immune
+months following            responses to SARS-CoV-2 were present by ELISPOT and/or ICS analysis in all donors and are
+primary infection, Zuo,     characterised by predominant CD4+ T cell responses with strong IL-2 cytokine expression…
+2020                        functional SARS-CoV-2-specific T-cell responses are retained at six months following infection.”
+
+78) Negligible impact of “Performed a comprehensive analysis of SARS-CoV-2-specific CD4+ and CD8+ T cell responses
+SARS-CoV-2 variants on from COVID-19 convalescent subjects recognizing the ancestral strain, compared to variant
+                         lineages B.1.1.7, B.1.351, P.1, and CAL.20C as well as recipients of the Moderna (mRNA-1273)
+CD4+ and CD8+ T cell     or Pfizer/BioNTech (BNT162b2) COVID-19 vaccines… the sequences of the vast majority of
+reactivity in COVID-19 SARS-CoV-2 T cell epitopes are not affected by the mutations found in the variants analyzed.
+exposed donors and       Overall, the results demonstrate that CD4+ and CD8+ T cell responses in convalescent COVID-
+vaccinees, Tarke, 2021 19 subjects or COVID-19 mRNA vaccinees are not substantially affected by mutations.”
+
+79) A 1 to 1000 SARS- Israel, “out of 149,735 individuals with a documented positive PCR test between March 2020
+CoV-2 reinfection     and January 2021, 154 had two positive PCR tests at least 100 days apart, reflecting a
+proportion in members reinfection proportion of 1 per 1000.”
+of a large healthcare
+provider in Israel: a

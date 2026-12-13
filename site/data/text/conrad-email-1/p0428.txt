@@ -1,0 +1,50 @@
+From: Munster, Vincent (NIH/NIAID) [E]
+
+I think the finding is both significant and very interesting. However, because of the problems with the cold-chain and shipping
+they faced, they could not recover any more fragments of the genome of the detected virus in the fecal pellet of the Egyptian
+tomb bat (nice name indeed). They utilized generic PCR assays targeting the polymerase (and to other genes which did not
+yield any products). These assays are designed to detect all "known" coronaviruses (technically this was the first assay they used
+to identify MERS-CoV in the patient from Saudi Arabia) and targets conserved area's of the genome (which therefor might lack a
+bit resolution in being able to tease-out similar but different viruses). Given the gene similarity this suggest that smtg very
+similar to MERS-CoV is circulating in the Saudi Bats. However, because no further sequences are available it is not clear
+whether this is MERS-CoV or MERS-CoV-like. Similar to the camels I think this basically tells us more and broader surveillance
+and ecological studies should be set-up to investigate these finding.
+
+Interesting finding (although not quite unexpected given the prevalence of coronaviruses in bats), but one has to be a bit
+cautious not to over interpret these results,
+
+Cheers,
+
+Vincent Munster, PhD
+Chief, Virus Ecology Unit
+Laboratory of Virology
+Rocky Mountain Laboratories
+NIAID/NIH
+903 South 4th street
+Hamilton, MT 59840
+
+From: Heilman, Carole (NIH/NIAID) [E]
+Sent: Wednesday, August 21, 2013 5:00 PM
+To: Folkers, Greg (NIH/NIAID) [E]; Spiro, David (NIH/NIAID) [E]; Lambert, Linda (NIH/NIAID) [E]
+Cc: Morens, David (NIH/NIAID) [E]; Fauci, Anthony (NIH/NIAID) [E]; NIAID COGCORE; Auchincloss, Hugh (NIH/NIAID)
+[E]; Aviles, Ricardo (NIH/NIAID) [C]; Billet, Courtney (NIH/NIAID) [E]; Conrad, Patricia (NIH/NIAID) [E]; Doepel, Laurie
+(NIH/NIAID) [E]; Harvey, Hillery (NIH/NIAID) [E]; Hudgings, Carole (NIH/NIAID) [E]; Lane, Cliff (NIH/NIAID) [E];
+McGowan, John J. (NIH/NIAID) [E]
+Subject: RE: Reality check?
+
+Hillery and I have been talking about this…. I couldn’t have stated it better. I would just “state the facts” and be careful
+not to say that the “virus isolated from bats was identical to the human virus”. It seems to have morphed to that
+statement.
+
+From: Folkers, Greg (NIH/NIAID) [E]
+Sent: Wednesday, August 21, 2013 4:31 PM
+To: Spiro, David (NIH/NIAID) [E]; Heilman, Carole (NIH/NIAID) [E]; Lambert, Linda (NIH/NIAID) [E]
+Cc: Morens, David (NIH/NIAID) [E]; Fauci, Anthony (NIH/NIAID) [E]; NIAID COGCORE; Auchincloss, Hugh (NIH/NIAID)
+[E]; Aviles, Ricardo (NIH/NIAID) [C]; Billet, Courtney (NIH/NIAID) [E]; Conrad, Patricia (NIH/NIAID) [E]; Doepel, Laurie
+(NIH/NIAID) [E]; Folkers, Greg (NIH/NIAID) [E]; Harvey, Hillery (NIH/NIAID) [E]; Hudgings, Carole (NIH/NIAID) [E]; Lane,
+Cliff (NIH/NIAID) [E]; McGowan, John J. (NIH/NIAID) [E]
+Subject: Reality check?
+
+There has been and will be a fair amount of media hoopla about the MERS “virus” found in the Saudi bat.
+
+http://cii.columbia.edu/blog.aspx?cid=Q7f3KO

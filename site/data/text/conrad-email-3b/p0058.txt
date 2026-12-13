@@ -1,0 +1,33 @@
+Event: 2:15 pm ET call with NAS -
+Start Date: 2020-02-03 14:00:00 -0500
+End Date: 2020-02-03 14:30:00 -0500
+Organizer: Fauci, Anthony (NIH/NIAID) [E] <                       @niaid.nih.gov>
+
+Location: dial in from VRC
+Categories: ,Important
+Class: X-PERSONAL
+Date Created: 2020-02-17 19:34:20 -0500
+Date Modified: 2024-08-15 07:51:07 -0400
+Priority: 5
+
+Attach: 405.eml
+
+“Zoom” Call-in info is as follows (and is included at top of agenda):
+
+Zoom Dial-in Info:
+Time: Feb 3, 2020 02:00 PM Eastern Time (US and Canada)
+Join from PC, Mac, Linux, iOS or Android:
+Telephone:
+Meeting ID:
+International numbers available:
+
+Andrew M. Pope, Ph.D.
+Director
+Board on Health Sciences Policy
+Health and Medicine Division
+The National Academies of Sciences,
+   Engineering, and Medicine
+      @nas.edu
+               , direct
+               , office
+Find us at nationalacademies.org/HMD

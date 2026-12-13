@@ -1,0 +1,43 @@
+                                 Transmissibility of Influenza Viruses
+                                     Discussion February 9, 2012
+                                  Morens, Subbarao, Taubenberger
+
+Ferret Animal Model
+
+   •   Review of data shows ferrets are the best available model for studying influenza in humans
+           o Other potential models, e.g. pigs, NHP, precluded by expense & ethical issues
+
+                    PROS                                                 CONS
+           •   Permissive for human           •   Permissive for numerous flu subtypes* so may not reflect
+               flu                                what will happen in humans
+           •   Show symptoms                  •   Studies in immunologically naïve animals (pathogenicity may
+               (sneeze, cough, fever)             be over-estimation b/c no pre-existing immunity, as would
+                                                  be expected in humans)**
+           •   Best available                 •   Transmission study parameters not standardized across labs.
+               transmission model
+
+   •   Examples:
+          o *Experiments have shown that ferrets can be infected with a wide variety of viruses that
+              commonly found in animals such as LPAI, equine, swine, and canine viruses; many of
+              these animal viruses that easily infect ferrets are unable to cause illness in and/or infect
+              humans
+          o **Flu virulence in ferrets does not necessarily reflect virulence level in humans, e.g.,
+              2009 H1N1 pandemic virus was highly virulent in ferrets
+
+Animal Passaging & Fundamental Virology
+
+   •   Animal passaging is used extensively in virology (e.g., flu, SARS, ebola)
+   •   When you have a virus that does not cause obvious disease in a potential animal model you can
+       passage it 10-15 times to get a virus that is more transmissible and/or virulent in that species,
+       whether it’s a mouse, ferret, guinea pig, or NHP. This does not automatically mean that the
+       virus is more virulent in humans or in other animal model species
+   •   The idea of passage in a particular species does not tell you anything about how it would behave
+       in another species b/c the adaptation mutations are often quite host-specific
+   •   Based on a number of experiments, there is no real data to indicate that a virus transmissibility
+       and/or virulence in one species would behave the same in another host species
+   •   Host species adaptation may be truly host-species specific, which means there would be no way
+       to adequately model human adaptation in any animal model
+   •   Once a virus is adapted to a particular species through passaging, the virus becomes specific to
+       that host. Whether the model is good, moderate, fair, or poor, findings within that species do
+       not necessarily translate to any other species.
+   •   No one is arguing whether or not the ferret is the best available animal model.

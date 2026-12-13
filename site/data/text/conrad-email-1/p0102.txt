@@ -1,0 +1,24 @@
+Region   Country    Institution                     Key Scientific Area(s)                Contact Person
+
+                    Armed Forces Research
+                    Institute of Medical Sciences
+Asia     Thailand   (AFRIMS)                      HIV/AIDS                                DAIDS; Peggy Johnston
+
+                    Chest Disease Institute,
+                    Nonthaburi, Thailand
+
+                    Bamrasnaradura Infectious
+                    Disease Hospital,
+                    Nonthaburi, Thailand
+
+                    Faculty of Tropical Medicine,
+                    Mahidol University,
+                    Bangkok, Thailand
+
+                    Queen Sirikit National
+                    Institute of Child Health,
+                    Bangkok, Thailand
+
+                    Siriraj Hospital, Bangkok,
+                    Thailand
+Asia     Thailand                                   Influenza/Other Infectious Diseases   DCR: Libby Higgs

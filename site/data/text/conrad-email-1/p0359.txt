@@ -1,0 +1,22 @@
+                               What still needs to be done
+Develop diagnostic capabilities across all levels of care
+ Point of Need (PoN)/Point of Care/ PoC)/Pen-side
+ Field Intermediate/Small or Local Hospitals
+ Local/State Domestic/International Health Departments
+ Regional Medical Center/Reference Labs
+
+                                                                   Device
+                                               Research &
+                                                                Manufacturing &
+                                               Development
+                                                                  Validation
+
+                                               Cross-Cutting
+                                               Bioinformatics
+                                                                Deployment/Use
+                                                and Support
+                                                 Activities
+
+                                                                                  4
+
+                                   Slide 4

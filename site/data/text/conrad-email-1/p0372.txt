@@ -1,0 +1,49 @@
+                                     For Official Use Only
+                                           DRAFT
+                           INTERAGENCY DIAGNOSTICS STRATEGY
+
+BACKGROUND
+     As addressed in the National Strategy for Countering Biological Threats (PPD2) released in
+November 2009, the Unites Stated requires a comprehensive approach that recognizes the
+importance of reducing threats from chemical, biological, and radiological (CBR) threats or
+outbreaks of infectious disease whether natural, accidental, or deliberate in nature. The U.S.
+Government must develop and field capabilities to detect the emergence and progression of
+known and unknown dangerous threats by addressing resources (finances, facilities, and
+expertise) to support research and development, validation studies, and deployment costs for
+diagnostic approaches. Integration of interagency frameworks into a U.S. Government
+framework is of utmost importance. Key domestic agencies include the Departments of Defense
+(DoD), Agriculture (USDA), Health and Human Services (HHS), and Homeland Security
+(DHS).
+
+      The Interagency shares a vision to improve the ability to detect, diagnose, treat, prevent,
+and respond to health threats. This infers that an overarching goal is an established and
+integrated global diagnostics capability that will rapidly determine the presence of any threat in a
+clinical specimen or environmental sample, serving as the solid foundation for a swift and
+decisive response. The capability includes deployable and pre-positioned, multi-use test systems
+and protocols across the levels of health care. Diagnostics is a component of a layered approach
+to detect, identify, and characterize CBR threats and emerging infectious diseases and is linked
+to medical countermeasure deployment and use. The integrated effort will focus initially on
+biological agents and then expand to cover chemical and radiological threats in the near future.
+In addition, diagnostics refers to FDA-cleared technologies and assays, while environmental
+biosurveillance can rely on technologies still under or yet to begin regulatory review.
+
+POLICY, OVERSIGHT, AND PROGRAMS
+Diagnostics Defined. Diagnostics are medical devices informing a medical decision, to include
+determination of a medical countermeasure to treat pathology. The interagency will provide
+candidate diagnostic technologies and assays through all levels of research and development, and
+the Food and Drug Administration (FDA) will clear diagnostics after regulatory review. While
+the focus will be on developing FDA-cleared devices for diagnostic purposes, there is also a
+mission for non-FDA-cleared detection systems to enable biosurveillance and early warning. In
+many cases, the fundamental technology is the same for these non-FDA-regulated purposes. For
+diagnostics purposes, systems and devices should serve multiple missions and support several
+levels of care that fall within the following taxonomy to ensure the greatest interoperability:
+
+   •   Point-of-Need/Point-of-Care/Pen-Side: an extremely low cost device should enable
+       determination of whether or not in depth medical treatment is necessary. This should be
+       a simple device (self-administered or administered by a basic care provider), requiring
+       minimal training and minimal operational requirements. This device could include
+       sample preservation and storage for subsequent confirmatory analyses. It should also
+       include the capability to diagnose a limited number of threats that are of high likelihood,
+       but be configurable for different threat conditions.
+
+                                                 1

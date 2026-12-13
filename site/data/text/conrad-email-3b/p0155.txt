@@ -1,0 +1,62 @@
+vaccine mandates and societal upheaval due to job loss, denial of societal privileges etc. Tearing apart the vaccinated and
+the unvaccinated in a society, separating them, is not medically or scientifically supportable.
+The Brownstone Institute previously documented 30 studies on natural immunity as it relates to Covid-19.
+This follow-up chart is the most updated and comprehensive library list of 79 of the highest-quality, complete, most robust
+scientific studies and evidence reports/position statements on natural immunity as compared to the COVID-19 vaccine-
+induced immunity and allow you to draw your own conclusion. I’ve benefited from the input of many to put this together,
+especially Ramin Oskoui, MD, Peter McCullough, MD, Howard Tenenbaum, DDS, PhD, Parvez Dara, MD.
+Evidence on natural immunity versus COVID-19 vaccine induced immunity as of October 15th 2021:
+   Study / report title,
+    author, and year                                Predominant finding on natural immunity
+       published
+                           “Cumulative incidence of COVID-19 was examined among 52,238 employees in an American
+                           healthcare system. The cumulative incidence of SARS-CoV-2 infection remained almost zero
+1) Necessity of COVID-
+                           among previously infected unvaccinated subjects, previously infected subjects who were
+19 vaccination in
+                           vaccinated, and previously uninfected subjects who were vaccinated, compared with a steady
+previously infected
+                           increase in cumulative incidence among previously uninfected subjects who remained
+individuals, Shrestha,
+                           unvaccinated. Not one of the 1359 previously infected subjects who remained unvaccinated
+2021
+                           had a SARS-CoV-2 infection over the duration of the study. Individuals who have had SARS-CoV-
+                           2 infection are unlikely to benefit from COVID-19 vaccination…”
+                          “Studied T cell responses against the structural (nucleocapsid (N) protein) and non-structural
+2) SARS-CoV-2-specific T (NSP7 and NSP13 of ORF1) regions of SARS-CoV-2 in individuals convalescing from coronavirus
+cell immunity in cases of disease 2019 (COVID-19) (n = 36). In all of these individuals, we found CD4 and CD8 T cells that
+COVID-19 and SARS, and recognized multiple regions of the N protein…showed that patients (n = 23) who recovered
+uninfected controls, Le from SARS possess long-lasting memory T cells that are reactive to the N protein of SARS-CoV
+Bert, 2020                17 years after the outbreak of SARS in 2003; these T cells displayed robust cross-reactivity to
+                          the N protein of SARS-CoV-2.”
+                       “A retrospective observational study comparing three groups: (1) SARS-CoV-2-naïve individuals
+                       who received a two-dose regimen of the BioNTech/Pfizer mRNA BNT162b2 vaccine, (2)
+3) Comparing SARS-CoV- previously infected individuals who have not been vaccinated, and (3) previously
+2 natural immunity to  infected and single dose vaccinated individuals found para a 13 fold increased risk of
+vaccine-induced        breakthrough Delta infections in double vaccinated persons, and a 27 fold increased risk for
+immunity: reinfections symptomatic breakthrough infection in the double vaccinated relative to the natural immunity
+versus breakthrough    recovered persons…the risk of hospitalization was 8 times higher in the double vaccinated
+infections,Gazit, 2021 (para)…this analysis demonstrated that natural immunity affords longer lasting and stronger
+                       protection against infection, symptomatic disease and hospitalization due to the Delta variant
+                       of SARS-CoV-2, compared to the BNT162b2 two-dose vaccine-induced immunity.”
+4) Highly functional
+virus-specific cellular   “Studied SARS-CoV-2–specific T cells in a cohort of asymptomatic (n = 85) and symptomatic (n =
+immune response in        75) COVID-19 patients after seroconversion…thus, asymptomatic SARS-CoV-2–infected
+asymptomatic SARS-        individuals are not characterized by weak antiviral immunity; on the contrary, they mount a
+CoV-2 infection, Le Bert, highly functional virus-specific cellular immune response.”
+2021
+                         “A total of 2,653 individuals fully vaccinated by two doses of vaccine during the study period
+                         and 4,361 convalescent patients were included. Higher SARS-CoV-2 IgG antibody titers were
+5) Large-scale study of
+                         observed in vaccinated individuals (median 1581 AU/mL IQR [533.8-5644.6]) after the second
+antibody titer decay
+                         vaccination, than in convalescent individuals (median 355.3 AU/mL IQR [141.2-998.7];
+following BNT162b2
+                         p<0.001). In vaccinated subjects, antibody titers decreased by up to 40% each subsequent
+mRNA vaccine or SARS-
+                         month while in convalescents they decreased by less than 5% per month…this study
+CoV-2 infection, Israel,
+                         demonstrates individuals who received the Pfizer-BioNTech mRNA vaccine have different
+2021
+                         kinetics of antibody levels compared to patients who had been infected with the SARS-CoV-2
+                         virus, with higher initial levels but a much faster exponential decrease in the first group”.

@@ -1,0 +1,17 @@
+Table 1. Inhibition of viral and host polymerases by the active NTP metabolite of GS-5734.
+
+                                                   IC50 (µM)
+
+                Viral Polymerases                            Host Polymerases
+Compound
+
+                RSV        HCV         DNA           DNA           DNA          RNA      mtRNA
+               RNA Pol    RNA Pol      Pol α         Pol β         Pol         Pol II    Pol
+
+  NTP            1.0        4.2        >200          >200          >200         >200      >200
+metabolite
+
+  Assay         15.0        0.14        4.7           1.9           1.2       0.004        4.2
+  Control       BI-D       MK-608    Aphidicolin    3’dTTP        3’dTTP    α-Amanitin   3’dGTP
+
+CONFIDENTIAL                                                                                     6

@@ -1,0 +1,29 @@
+10S IMESSAGE/SMS/MMS
+CHAT PARTICIPANTS
+Number of participants 2
+Display names
+Local user
+CONVERSATION DETAILS
+Number of messages 3248
+First message sent date/time 4/16/2015 5:16:41.000 PM
+Last message sent date/time 12/29/2022 1:20:16.000 PM
+Case time zone Eastern Standard Time
+® Sent
+Fauci 4/16/2015 5:16:41.000
+PM
+Please call me on my cell
+~ Received
+4/20/2015 8:40:09.000 PM
+Am on phone with friend from Australia. Sorry
+® Sent
+Fauci 5/2/2015 5:57:43.000 PM
+Call me on my cell please. No problems
+~ Received
+5/8/2015 4:32:42.000 PM
+Yming is here
+~ Received
+5/11/2015 11:38:12.000 AM
+U just called my office- butt call I think. All ok?
+~ Received
+5/12/2015 2:30:09.000 PM
+Ru back from NYC?

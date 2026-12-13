@@ -1,0 +1,45 @@
+Pre-decisional Working Draft 05/04/2016
+Other factors that influence the decision to issue domestic travel guidance include:
+
+Human factors:
+  • Number of cases identified and whether the number is increasing or decreasing.
+  • Increasing or decreasing trends in case incidence.
+  • Known or suspected links between cases (e.g., multiple infections in a household may be less of
+     a concern than cases scattered in a neighborhood).
+  • Evidence of ongoing transmission (disease onsets >2 weeks apart).
+  • Geographic distribution of cases in an area (e.g., clustered cases in an area would suggest a
+     higher intensity of transmission).
+  • Travel patterns to and from area.
+  • Population density.
+
+Vector surveillance and control factors:
+   • History of Aedes aegypti or Aedes albopictus in the area.
+   • Presence of Aedes aegypti (greater concern) or Aedes albopictus (less concern).
+   • Vector density.
+   • Vector control interventions of sufficient intensity likely to decrease infection incidence in areas
+       where case exposure likely occurred.
+
+Environmental and ecological factors:
+   • History of local dengue or chikungunya transmission in the area.
+   • Area is within estimated geographic range of Aedes aegypti or Aedes albopictus.
+   • Area is above 2000m elevation and unlikely to have Aedes aegypti.
+   • Current or projected temperature supports vector activity.
+   • Cases identified early or late in mosquito season.
+
+Infrastructure in area:
+    • Proportion of homes with air conditioning.
+    • Proportion of homes with intact screens on windows and doors.
+
+Geographic boundaries for travel guidance:
+A starting point would be an area of approximately one mile in diameter. This boundary can be
+adjusted according to the estimated certainty that cases are not occurring outside the boundary (e.g.,
+cases of illness compatible with Zika that are not yet confirmed but lie outside the original boundary)
+and according to recognizable landmarks for the public. Expanding the boundary by one-half mile from
+the furthest case is a reasonable first step.
+
+Discontinuation of travel guidance:
+A travel guidance may be discontinued if evidence suggests that ongoing Zika virus transmission is
+slowing or stopped (e.g., decreasing numbers of Zika virus cases) and/or if unfavorable environmental
+conditions are predicted to limit continued transmission (e.g., sufficiently cool temperatures that lower
+
+                                                                                                        3

@@ -1,0 +1,50 @@
+       From: "Conrad, Patricia (NIH/NIAID) [E]" <                     @niaid.nih.gov>
+          To: "Aviles, Ricardo (NIH/NIAID) [C]" <                    @niaid.nih.gov>
+     Subject: FW: IRD DURC
+        Date: Thu, 12 Apr 2012 13:39:00 -0400
+  Importance: Normal
+
+This too was added for jon cohen day. He will need hardcopy in folder.
+
+Patricia L. Conrad
+Special Assistant to the Director
+
+From: Heilman, Carole (NIH/NIAID) [E]
+Sent: Thursday, April 12, 2012 8:24 AM
+To: Fauci, Anthony (NIH/NIAID) [E]; Auchincloss, Hugh (NIH/NIAID) [E]
+Cc: Giovanni, Maria (NIH/NIAID) [E]; Conrad, Patricia (NIH/NIAID) [E]; Glowinski, Irene (NIH/NIAID) [E]
+Subject: FW: IRD DURC
+
+Tony/Hugh:
+
+At our internal DURC meeting yesterday, Maria’s group presented a project that our group voted (split decision) should be
+considered DURC. As this is a new H5N1 project that we just became aware of ---we need to see if you are both in
+agreement as we will need to update the flip cards with this information. The details are below – but briefly, this is an
+bioinformatics approach to analyzing existing data that has the potential to get to a similar endpoint as Ron has done in
+the lab….. predicting the required amino acid/genetic substitutions that are associated with increased transmissibility of
+H5N1 in mammals. In this case it would be essentially a computer program. A very helpful tool for public health…the
+question is whether this “knowledge” ( a DURC criteria) could also be used for ill purposes. As I mentioned, we just need
+to know if you are comfortable with including this on the list. As you are both aware, the list evolves as
+grants/contracts/projects come and go.
+
+Carole
+
+    ·     A computational comparative analysis strategy was designed and performed by Dr. Richard Scheuermann ( key
+         personnel and supported by the Influenza Research Database, an NIAID funded Bioinformatics Resource Center)
+         to identify amino acid substitutions that may be involved in allowing H5N1 to jump from avian reservoirs to
+         human host using comparative analysis tools as well as statistical tools, that extends the analysis beyond standard
+         comparative genomics analysis of avian and human influenza viral genomes.
+
+    ·     Once the bioinformatics analysis strategy was designed, Dr. Scheuermann used public accessible genomic data
+         from NCBI and publicly available comparative analysis tools such as IRD SNP analysis tool, IRD Meta-CATS tool for
+         identifying positions through multi-sequence alignment that significantly differ between groups of sequences
+         possessing specific phenotypes, phylogenetic tree tools, and statistical analysis tools (to control for sampling bias
+         and founder effects) to identify amino acid variants that are found in both avian and human viruses over time in
+         different countries. In fact, preliminary analysis on the PB2 protein of influenza H5N1 found one amino acid
+         variant as a result of a sequence alteration in lysine at position 627 using this computational strategy. This
+         sequence alternation has been suggested through experimental evidence to be involved in mammalian host viral
+         replication, which begins to suggest the validity of this computational strategy.
+
+What are the issues of concern?
+   1. A computational comparative analysis strategy has been designed using publically available data and tools.
+      Strategy is designed by Richard but it is anticipated that other bioinformatic scientists could develop a similar

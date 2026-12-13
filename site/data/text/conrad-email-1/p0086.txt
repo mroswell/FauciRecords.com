@@ -1,0 +1,7 @@
+Region       Country    Institution                 Key Scientific Area(s)              Contact Person
+
+                        Mulago Hospital, Makerere   Drug Resistant (MDR) Tuberculosis
+Eastern Africa Uganda   University Medical School   Diagnostic Development              Roy Mugerwa
+
+                        Mulago Hospital, Makerere                                       Dr. Henry Boom/Dr. Harriet
+Eastern Africa Uganda   University Medical School   Tuberculosis                        Myanja

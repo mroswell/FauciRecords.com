@@ -1,0 +1,63 @@
+    Study / report title,
+     author, and year                                 Predominant finding on natural immunity
+        published
+                           Researchers recorded “40 tentative re-infections in 14, 840 COVID-19 survivors of the first
+                           wave (0.27%) and 253 581 infections in 8, 885, 640 individuals of the remaining general
+6) SARS-CoV-2 re-          population (2.85%) translating into an odds ratio (95% confidence interval) of 0.09 (0.07 to
+infection risk in Austria, 0.13)…relatively low re-infection rate of SARS-CoV-2 in Austria. Protection against SARS-CoV-2
+Pilz, 2021                 after natural infection is comparable with the highest available estimates on vaccine
+                           efficacies.” Additionally, hospitalization in only five out of 14,840 (0.03%) people and death in
+                           one out of 14,840 (0.01%) (tentative re-infection).
+7) mRNA vaccine-
+induced SARS-CoV-2-
+specific T cells recognize “Spike-specific T cells from convalescent vaccinees differed strikingly from those of infection-
+-
+
+B.1.1.7 and B.1.351        naïve vaccinees, with phenotypic features suggesting superior long-term persistence and
+variants but differ in     ability to home to the respiratory tract including the nasopharynx. These results provide
+longevity and homing       reassurance that vaccine-elicited T cells respond robustly to the B.1.1.7 and B.1.351 variants,
+properties depending       confirm that convalescents may not need a second vaccine dose.”
+on prior infection status,
+Neidleman, 2021
+                            “Months after recovering from mild cases of COVID-19, people still have immune cells in their
+8) Good news: Mild
+                            body pumping out antibodies against the virus that causes COVID-19, according to a study from
+COVID-19 induces
+                            researchers at Washington University School of Medicine in St. Louis. Such cells could persist
+lasting antibody
+                            for a lifetime, churning out antibodies all the while. The findings, published May 24 in the
+protection, Bhandari,
+                            journal Nature, suggest that mild cases of COVID-19 leave those infected with lasting antibody
+2021
+                            protection and that repeated bouts of illness are likely to be uncommon.”
+9) Robust neutralizing  “Neutralizing antibody titers against the SARS-CoV-2 spike protein persisted for at least 5
+antibodies to SARS-CoV- months after infection. Although continued monitoring of this cohort will be needed to confirm
+2 infection persist for the longevity and potency of this response, these preliminary results suggest that the chance
+months, Wajnberg, 2021 of reinfection may be lower than is currently feared.”
+                            “Concurrently, neutralizing activity in plasma decreases by five-fold in pseudo-type virus
+                            assays. In contrast, the number of RBD-specific memory B cells is unchanged. Memory B cells
+10) Evolution of
+                            display clonal turnover after 6.2 months, and the antibodies they express have greater somatic
+Antibody Immunity to
+                            hypermutation, increased potency and resistance to RBD mutations, indicative of continued
+SARS-CoV-2, Gaebler,
+                            evolution of the humoral response…we conclude that the memory B cell response to SARS-
+2020
+                            CoV-2 evolves between 1.3 and 6.2 months after infection in a manner that is consistent with
+                            antigen persistence.”
+11) Persistence of
+neutralizing antibodies a “Assessed the persistence of serum antibodies following WT SARS-CoV-2 infection at 8 and 13
+year after SARS-CoV-2 months after diagnosis in 367 individuals…found that NAb against the WT virus persisted in
+infection in humans,      89% and S-IgG in 97% of subjects for at least 13 months after infection.”
+Haveri, 2021
+                            “Eleven large cohort studies were identified that estimated the risk of SARS‐CoV‐2 reinfection
+12) Quantifying the risk    over time, including three that enrolled healthcare workers and two that enrolled residents
+of SARS‐CoV‐2               and staff of elderly care homes. Across studies, the total number of PCR‐positive or antibody‐
+reinfection over time,      positive participants at baseline was 615,777, and the maximum duration of follow‐up was
+Murchu, 2021                more than 10 months in three studies. Reinfection was an uncommon event (absolute rate 0%–
+                            1.1%), with no study reporting an increase in the risk of reinfection over time.”
+13) Natural immunity to Makary writes “it’s okay to have an incorrect scientific hypothesis. But when new data proves it
+covid is powerful.        wrong, you have to adapt. Unfortunately, many elected leaders and public health officials have
+Policymakers seem         held on far too long to the hypothesis that natural immunity offers unreliable protection
+afraid to say so, Makary, against covid-19 — a contention that is being rapidly debunked by science. More than 15
+2021                      studies have demonstrated the power of immunity acquired by previously having the virus. A

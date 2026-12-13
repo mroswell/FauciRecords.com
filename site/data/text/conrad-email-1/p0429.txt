@@ -1,0 +1,11 @@
+http://wwwnc.cdc.gov/eid/article/19/11/13-1172_article.htm
+
+But there was no “live” virus – just a short sequence
+
+        “We were unable to recover additional sequences beyond the 190-nt RdRp fragment represented in
+        Figure 2 but are confident in the fidelity of the finding. First, although RdRp is a conserved portion of the
+        CoV genome, there is no precedent for 100% identity of a bat sequence with a human MERS CoV
+        sequence.”
+
+How confident are folks that his is real?   I do understand that Lipkin is the best, and the sequence homology with human
+fragment was ~100% .....but still.

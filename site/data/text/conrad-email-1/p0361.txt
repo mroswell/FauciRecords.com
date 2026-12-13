@@ -1,0 +1,45 @@
+                                                                                      Areas of interagency activity
+                                                                             (agencies focus on different levels of care)
+                                         Research and Development                                  Validation                     Bioinformatics             Deployment/Use
+Assay Development and Validation          Access to strains and materials (DoD CDC)                Improve curated               Improve capacity to      Validate and transition assays to operational settings (DoD
+Develop assay content that informs        Inventory/Catalog laboratory diagnostics capabilities     databases, data                assemble, annotate,       CDC DHS)
+medical treatment decisions &              to establish baseline (DoD CDC)                           warehousing, and data          and analyze genetic and  Consensus on gold standards for evaluation and
+improves biosurveillance                  Develop gap assays, syndrome based assays (AMR            integration/ visualization     proteomic information     assessment (DoD CDC DHS USDA)
+                                           assays) (DoD CDC)                                         platforms (DoD CDC             (DoD CDC USDA)
+                                          Develop metagenomics capabilities for novel agent         USDA)
+                                           detection and development of non-culture diagnostics
+                                           (DoD CDC USDA)
+                                          Enhance genotyping, proteomics, and bioinformatics
+                                           capabilities (DoD CDC USDA)
+                                          Biomarker discovery (DoD CDC)
+
+Diagnostic devices and platforms         Singleplex, Multiplex, Threat agnostic diagnostics (DoD  Development of Human  Platforms for                      Field testing and evaluation of new assays within the
+Develop innovative diagnostics across 4   CDC DHS USDA)                                             Response Biomarkers or     Communication of                global arena (DoD CDC)
+levels of care: PON/POC; Field           Hand-held devices for PoN use (DoD USDA)                  Diagnostic Assays for      Diagnostics Results to         Improved pathways for assay optimization, validation, and
+Intermediate; State/Local/Ministries of  Biospecimen collection/preservation/preparation           Biologic Threats, Chem     Casualties/Care                 implementation (DoD CDC DHS USDA)
+Health; Reference Laboratory              (DoD CDC)                                                 Agents, and/or Radiation   Providers (DoD HHS)
+                                         COTS PoC Platform Development/Adoption (Molecular         Exposure (DoD HHS)        Automatic
+                                          & Immuno) (DoD HHS)                                      Transition of              Communication of
+                                         Processes/Devices for Sample                              Countermeasure Assays      Diagnostics Test Data
+                                          Collection/Preparation/Transport (DoD HHS)                to Existing Platforms      from Clinical Labs to
+                                         COTs Gene Expression Diagnostic Platform                  (DoD CDC DHS HHS)          Public Health
+                                          Development (DoD CDC HHS)                                                            Monitoring Facilities
+                                                                                                                               (DoD CDC DHS HHS)
+
+Laboratory Infrastructure/ Capacity       Establish minimal assay performance standards (DoD       Develop minimal               Develop minimal       Establish laboratory standards (CDC DHS)
+Develop infrastructure to support test     CDC DHS USDA)                                             common standards and           common standards and  Strengthen laboratory workforce (CDC)
+deployment, use and platform              Validation panels (DoD CDC DHS USDA)                      requirements (DoD CDC          requirement (DoD CDC  Ensure access to quality reagents, equipment, and
+interoperability (workforce               Calibration standards (DoD CDC DHS USDA)                  DHS USDA)                      DHS)                   facilities (DoD CDC)
+development, bioinformatics, training,    Minimize/harmonize platforms (DoD CDC DHS USDA)                                                                Expand surge capacity (DoD CDC)
+and interoperability of animal, human,                                                                                                                    Develop algorithms for presumptive and confirmatory
+environmental assays, and platforms)                                                                                                                       testing (DoD CDC USDA)
+                                                                                                                                                          Provision of samples for QA (DoD CDC)
+                                                                                                                                                          Strengthen country capacity to enhance IHR activities (DoD
+                                                                                                                                                           CDC)
+
+Regulatory Standards                      Collaborate on FDA regulatory roadmap development                                                                  Develop regulation that supports deployment and training
+Interagency effort to develop              for next generation technologies (DoD CDC)                                                                          pre-EUA declaration (DoD CDC)
+public/animal performance standards       Standardized assay validation and approval across                                                                                                                           6
+and regulatory approaches                  agencies for next generation assays (DoD CDC)
+
+                                                                                                       Slide 6

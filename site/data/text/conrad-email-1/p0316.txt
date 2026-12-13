@@ -1,0 +1,47 @@
+                                     Draft prepared by NIAID and OSP with HHS input 1.05.12
+
+             institution on the development of a risk management plan that
+             could include, for example, institutional review of proposed
+             presentations, manuscripts, etc.
+             USG will refer local institutions to available tools
+             http://oba.od.nih.gov/biosecurity/biosecurity_documents.html.
+
+Phase I
+
+Scope: In the immediate short term (January 1 – Spring 2012), the NIH and CDC will conduct a
+comprehensive assessment of the DURC potential of the research it funds involving Tier 1 select
+agents. Executive Order 13546 defines Tier 1 select agents and toxins as those that present the
+greatest risk of deliberate misuse with the most significant potential for mass causalities or
+devastating effects to the economy, critical infrastructure, or public confidence. The proposed
+list of Tier 1 agents is currently posted in the Federal Register for public comment. The proposed
+list includes the following 13 agents drawn from the CDC and USDA select agents:
+
+                                 Table 2: Proposed Tier 1 Select Agents
+
+                  HHS                              Overlap                                USDA
+•   Ebola virus                     •    Bacillus anthracis                  •   Foot-and-mouth disease virus
+•   Francisella tularensis          •    Burkholderia mallei                 •   Rinderpest virus
+•   Marburg virus                   •    Burkholderia pseudomallei
+•   Variola major virus
+•   Variola minor virus
+•   Yersinia pestis
+•   Botulinim neurotoxin
+•   Toxin-producing strains of
+    Clostridium botulinum
+
+While the phase I approach will not encompass all potential life sciences research with DURC
+potential, it offers several important advantages:
+    • It focuses on a subset of biologic agents considered to present the greatest risk of
+        deliberate misuse in ways that would threaten public health and national security;
+    • It offers a clearly defined list of agents such that research projects that need to be
+        assessed for DURC potential can be readily identified;
+    • It circumscribes to a manageable number the research projects that would be subject
+        to the new oversight process and therefore offers an opportunity to pilot the new
+        policy;
+    • All institutions working with Tier 1 select agents will likely have an institutional
+        biosafety committee (IBC) to assist in the oversight of the dual use issues.
+
+Of note, one drawback to limiting the scope to the Tier 1 agents is that it does not capture
+highly pathogenic avian influenza H5N1 virus or 1918 influenza, which are USDA select agents
+
+                                                                                                                2

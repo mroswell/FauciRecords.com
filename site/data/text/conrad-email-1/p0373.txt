@@ -1,0 +1,49 @@
+                                    For Official Use Only
+                                          DRAFT
+   •   Field Intermediate/Small or Local Hospitals: a device providing more information to the
+       attending health care provider to inform of special treatment requirements and
+       transmissibility, along with increasing levels of information on the agent or emerging
+       pathogen causing the disease.
+   •   Local/State Domestic/International Health Departments: a device should inform attending
+       healthcare provider of treatment applications.
+   •   Regional Medical Center/Reference Laboratory: a device or system should confirm
+       exactly the agent or pathogen present, lead to medical countermeasure application, and
+       provide information for informing public health measures for protection against further
+       infection. It is a diagnostic located in a laboratory facility and, co-located with trained
+       laboratory staff, and can diagnose the presence of pathogens or other agents at a
+       confirmatory level. This is an FDA-cleared device that also can operate at a Clinical
+       Laboratory Improvement Amendments (CLIA) moderate-high complexity. It is capable
+       of diagnosing all known threats as well as characterizing unknown threats to guide
+       countermeasures.
+   •   Bioinformatics Backbone: all devices should provide information usable by all other
+       levels of devices, and should interact with diagnostics used within the interagency
+       healthcare missions.
+
+     When facing an unknown, the integration of CBR threat diagnostics with endemic infectious
+disease syndromic panels, routine occupational environmental health monitoring (for chemical
+and radiological exposures), and the front end of the pathogen discovery pipeline is essential for
+quickly distinguishing the routine from the emerging or engineered threat. The Interagency
+diagnostics enterprise should meet Stakeholder Panel on Agent Detection Assays (SPADA)
+standards.
+
+     This diagnostics effort is revolutionary in that it is driving to transform diagnostics into a
+point-of-need technology rather than relying on laboratories. This would transform medical care
+because results would not serve as merely a confirmation of treatment decisions, but would
+provide immediate guidance and confirmation. It will build on best practices, emerging science,
+and will provide new technologies to meet the needs of the Nation in identifying CBR threats
+and infectious disease thereby helping to incentivize industrial partners. Being a pioneering
+effort means this diagnostics effort must chart a new path to diagnostic technology and
+regulatory approval, including platforms and assays. As such, the critical path could uncover
+hurdles impossible to foresee, but not impossible to overcome.
+
+     Interagency agrees to work together to maximize investments, if issues of concern arise the
+Interagency Diagnostics Working Group will be the forum for resolution and the participants
+have authority for resolutions.
+
+Diagnostics Principles. The desired operational role or use for diagnostics within different
+Departments and Agencies is the ability to rapidly detect and identify threats including emerging
+infectious diseases, enabling a swift response. The Interagency will rely on a system of
+capabilities that are globally available and include deployable (Point-of-Care/Point-of-Need/Pen-
+Side) technologies. The desired operational outcome is to provide CBR threat and emerging
+
+                                                 2

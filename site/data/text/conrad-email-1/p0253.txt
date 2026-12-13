@@ -1,0 +1,52 @@
+       From: "Fauci, Anthony (NIH/NIAID) [E]"
+              </O=NIH/OU=NIHEXCHANGE/CN=NIAID/CN=AFAUCI>
+          To: "Kurilla, Michael (NIH/NIAID) [E]" <        @niaid.nih.gov>
+         Cc: "Conrad, Patricia (NIH/NIAID) [E]" <          @niaid.nih.gov>, "Heilman, Carole
+              (NIH/NIAID) [E]" <              @niaid.nih.gov>
+     Subject: RE: DARPA Prophecy Workshop
+        Date: Sun, 13 Jun 2010 11:30:14 -0400
+  Importance: Normal
+
+Thanks, Mike. Tell him that I got his e-mail and we will decide the best way to handle this once we learn more.
+
+From: Kurilla, Michael (NIH/NIAID) [E]
+Sent: Sunday, June 13, 2010 11:20 AM
+To: Fauci, Anthony (NIH/NIAID) [E]
+Cc: Conrad, Patricia (NIH/NIAID) [E]; Heilman, Carole (NIH/NIAID) [E]
+Subject: Re: DARPA Prophecy Workshop
+
+Tony,
+
+I'll see Michael Callahan tomorrow (he and are co-chairing a symposium in DC all day). I can speak to him and get a better
+sense of what they are looking for. It might make most sense to send someone from DMID to their upcoming meeting to
+learn more.
+
+There's no need for a response from you at this time.
+
+Mike
+--------------------------
+Sent from my BlackBerry Wireless Handheld. Please excuse my typing; I suffer from blackberry thumb syndrome.
+
+From: Fauci, Anthony (NIH/NIAID) [E]
+To: Kurilla, Michael (NIH/NIAID) [E]
+Cc: Conrad, Patricia (NIH/NIAID) [E]; Heilman, Carole (NIH/NIAID) [E]
+Sent: Sun Jun 13 08:31:39 2010
+Subject: RE: DARPA Prophecy Workshop
+
+Do I need to respond to this person and if so, what should we say?
+
+From: Kurilla, Michael (NIH/NIAID) [E]
+Sent: Friday, June 11, 2010 5:06 PM
+To: Fauci, Anthony (NIH/NIAID) [E]
+Cc: Conrad, Patricia (NIH/NIAID) [E]; Heilman, Carole (NIH/NIAID) [E]
+Subject: RE: DARPA Prophecy Workshop
+
+Tony,
+
+This is a DARPA funded effort focused on novel approaches to understanding viral evolution (this makes the assumption,
+but probably a good one, that emerging viral diseases are primarily driven by natural selection within animal population
+as a result of immune system pressure).
+
+We were approached several years ago by a group which included IBM that proposed doing something quite similar. As I
+recall, they were suggesting that with sufficient computing power along with an advanced understanding of the biology
+(in the case of influenza it was largely comprehending the fitness impact resulting from HA mutations), they could predict

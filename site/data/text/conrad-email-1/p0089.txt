@@ -1,0 +1,8 @@
+Region     Country        Institution                Key Scientific Area(s)              Contact Person
+
+Southern
+Africa     Malawi         UNC Project - Lilongwe     HIV/AIDS: CHAVI, HPTN               US PI: Myron (Mike) Cohen
+
+                          Chris Hani - Baragwanath
+Southern                  Hospital in Soweto,        HIV mother-to-child transmission,
+Africa     South Africa   Johannesburg               vaccine evaluation, microbicides.   Glenda Gray

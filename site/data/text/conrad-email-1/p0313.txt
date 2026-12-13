@@ -1,0 +1,56 @@
+                                                  Draft prepared by NIAID and OSP 12.29.11
+
+•   Examination of illustrative models of research oversight, including some local processes for
+    oversight of DUR;
+•   Analysis of relevant studies and activities regarding dual use research, such as the AAAS-NAS
+    Survey of Scientist Attitudes and Actions on Dual Use Research in the Life Sciences; a study
+    on the knowledge and attitudes of EU and Japanese life sciences researchers on the issue of
+    dual use research; and the UC Berkeley “Experiments of Concern” Advice Portal;
+•   A briefing on threat assessments by ODNI, FBI, and DHS staff;
+•   a USG-sponsored Public Consultation to engage the scientific community and research
+    organizations on the NSABB’s proposed oversight framework;
+•   A Roundtable with a wide variety of potentially affected stakeholders regarding an early
+    draft of the federal policy; and most recently
+•   A Roundtable with a working group of the NSABB regarding the current version of the draft
+    policy.
+
+Of note, the draft policy will be further refined based on the experience gained through the
+phase I process.
+
+Process for Oversight of Dual Use Life Sciences Research:
+
+There are four basic components of the local oversight process:                                         Commented [HHS18]: I would anticipate that there are still
+                                                                                                        federal responsibilities along the research continuum, as in phase 1,
+   • Education and training of investigators and institutional officials about dual use research        that develp and maintain awareness of DURC by NIH/CDC. As
+        issues;                                                                                         written, I have the sense that this proposal is for them to go away
+                                                                                                        and be replaced by local action only. I don’t think this is a good
+   • Investigators assess their research for dual use potential on an ongoing basis;                    idea. Rather, many of the issues discussed in Phase 1, including
+   • If the research may be dual use research of concern, it undergoes institutional review             Terms and Conditions, would still be desirable as part of a long term
+                                                                                                        policy.
+        (e.g., review by Institutional Biosafety Committees) that includes verification of DURC         Department of Health and Human Services
+        potential, risk assessment, and development of a risk management plan.                          2012-01-02 12:26:00
+
+   • Laboratory heads must file an annual attestation with their institution that they are
+        assessing their work throughout the research process to identify potential dual use
+        aspects that may be of concern.                                                                 Commented [D19]: How is the new process at local level
+                                                                                                        supported/monitored by the USG? Do we provide the training
+                                                                                                        materials? IBCs are recommended by the USG – will their charter be
+For the majority of cases, it is envisioned that institutions will be able to conduct risk              revised accordingly? I think if these things at the local level are
+                                                                                                        done in partnership with the USG it makes more sense…
+assessments and develop risk management plans for cases of DURC. However, as outlined in                \
+Phase I above, there may be some complex cases in which consultation at the Federal level may           DHHS
+be helpful.                                                                                             2012-01-03 08:07:00
+
+The USG anticipates implementing the policy as a term and condition of federal funding for life
+sciences research.
+
+Next Steps:
+
+In February 2012, following interagency clearance, the draft policy and guidance will be
+published in the Federal Register for public comment. The FR notice will also include a series of
+questions to scientific community and general public regarding the feasibility of the proposed
+oversight system, the anticipated burden of the proposed system, and requesting ideas for
+alternative approaches to oversight of dual use research. The policy will be revised in light of
+public comment, and, if needed, additional public input will be sought on key issues through a
+
+                                                                                                    7

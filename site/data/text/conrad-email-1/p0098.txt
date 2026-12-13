@@ -1,0 +1,19 @@
+Region    Country    Institution               Key Scientific Area(s)                   Contact Person
+
+South                Universidad Peruana
+America   Peru       Cayetano Heredia          HIV/AIDS
+
+                                                                                        Division of Microbiology &
+                                                                                        Infectious Diseases
+                                                                                        (DMID/NIAID): Marian
+South                Naval Medical Research    Enterotoxigenic E. coli, Campylobacter   Wachtel, Shahida Baqar, &
+America   Peru       Center Detachment         jejuni, Brucellosis                      Alec Ritchie
+
+                                                                                                                     Asia
+Region    Country    Institution               Key Scientific Area(s)                   Contact Person
+
+Asia      Cambodia   National Malaria Center   Malaria                                  DIR: Rick Fairhurst
+
+                     China CDC - NATIONAL
+                     CENTER/AIDS/STD                                                    DAIDS: David Burns; China:
+Asia      China      CONTROL & PREVENTION HIV/AIDS                                      Yiming Shao

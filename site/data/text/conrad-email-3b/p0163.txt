@@ -1,0 +1,65 @@
+  Study / report title,
+   author, and year                                  Predominant finding on natural immunity
+      published
+reinfection, Hanrath,
+2021
+51) mRNA vaccine-
+induced T cells respond
+identically to SARS-CoV-   “In infection-naïve individuals, the second dose boosted the quantity and altered the
+2 variants of concern      phenotypic properties of SARS-CoV-2-specific T cells, while in convalescents the second dose
+but differ in longevity    changed neither. Spike-specific T cells from convalescent vaccinees differed strikingly from
+and homing properties      those of infection-naïve vaccinees, with phenotypic features suggesting superior long-term
+depending on prior         persistence and ability to home to the respiratory tract including the nasopharynx.”
+infection status,
+Neidleman, 2021
+                       “Using HLA class I and II predicted peptide “megapools,” circulating SARS-CoV-2-specific
+52) Targets of T Cell
+                           +          +
+Responses to SARS-CoV- CD8 and CD4 T cells were identified in ∼70% and 100% of COVID-19 convalescent patients,
+2 Coronavirus in       respectively. CD4+ T cell responses to spike, the main target of most vaccine efforts, were
+Humans with COVID-19 robust and correlated with the magnitude of the anti-SARS-CoV-2 IgG and IgA titers. The M,
+Disease and Unexposed spike, and N proteins each accounted for 11%–27% of the total CD4+ response, with additional
+Individuals, Grifoni,
+                       responses commonly targeting nsp3, nsp4, ORF3a, and ORF8, among others. For CD8+ T cells,
+2020
+                       spike and M were recognized, with at least eight SARS-CoV-2 ORFs targeted.”
+                         “Much of the study on the immune response to SARS-CoV-2, the novel coronavirus that causes
+                         COVID-19, has focused on the production of antibodies. But, in fact, immune cells known as
+53) NIH Director’s Blog:
+                         memory T cells also play an important role in the ability of our immune systems to protect us
+Immune T Cells May
+                         against many viral infections, including—it now appears—COVID-19.An intriguing new study of
+Offer Lasting Protection
+                         these memory T cells suggests they might protect some people newly infected with SARS-CoV-
+Against COVID-19,
+                         2 by remembering past encounters with other human coronaviruses. This might potentially
+Collins, 2021
+                         explain why some people seem to fend off the virus and may be less susceptible to becoming
+                         severely ill with COVID-19.”
+54) Ultrapotent
+antibodies against      “Our study demonstrates that convalescent subjects previously infected with ancestral variant
+diverse and highly      SARS-CoV-2 produce antibodies that cross-neutralize emerging VOCs with high potency…potent
+transmissible SARS-CoV- against 23 variants, including variants of concern.”
+2 variants, Wang, 2021
+                           “Requiring the vaccine in people who are already immune with natural immunity has no
+55) Why COVID-19
+                           scientific support. While vaccinating those people may be beneficial – and it’s a reasonable
+Vaccines Should Not Be
+                           hypothesis that vaccination may bolster the longevity of their immunity – to argue
+Required for All
+                           dogmatically that they must get vaccinated has zero clinical outcome data to back it. As a
+Americans, Makary,
+                           matter of fact, we have data to the contrary: A Cleveland Clinic study found that vaccinating
+2021
+                           people with natural immunity did not add to their level of protection.”
+56) Protracted yet
+coordinated
+differentiation of long-   “Screened 21 well-characterized, longitudinally-sampled convalescent donors that recovered
+lived SARS-CoV-2-          from mild COVID-19…following a typical case of mild COVID-19, SARS-CoV-2-specific CD8+ T
+specific CD8+ T cells      cells not only persist but continuously differentiate in a coordinated fashion well into
+during COVID-19            convalescence, into a state characteristic of long-lived, self-renewing memory.”
+convalescence, Ma,
+2021
+57) Decrease in Measles “Characterized the profiles of measles vaccine (MV) vaccine-induced antigen-specific T cells
+Virus-Specific CD4 T Cell over time since vaccination. In a cross-sectional study of healthy subjects with a history of MV
+                          vaccination, we found that MV-specific CD4 and CD8 T cells could be detected up to 34 years

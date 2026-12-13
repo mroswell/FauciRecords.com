@@ -1,0 +1,37 @@
+                        The Value of Gain of Function Research
+     GOF research studies are commonly used to:
+       o Understand human-pathogen interactions and mechanisms of pathogenesis
+       o Enable the development of vaccines and therapeutics in animal models
+       o Assess the pandemic potential of infectious agents and inform pandemic
+           preparedness research (e.g., surveillance of key mutations that confer
+           transmissibility or pathogenicity)
+
+Animal Models
+ Message: GOF studies enable viral isolates to be adapted to animal model hosts to
+ study and accelerate the development of medical countermeasures
+ •    SARS-CoV Mouse Model:
+      o Developed by modifying a human SARS-CoV isolate through 15 serial passages, after
+         which it was lethal to young mice.
+      o Conferred increased virulence and replicated features of SARS-CoV disease in humans.
+      o Provided a robust and reproducible challenge model for testing interventions.
+ •    MERS-CoV Mouse Model:
+      o The polyclonal Ab SAB-301 was tested in MERS mouse models; completed a Phase 1
+        human clinical trial at the NIH Clinical Center.
+      o Polyclonal antibody rapidly adapted for SARS-CoV-2 (SAB-185); currently in Ph2/3
+        human clinical studies (ACTIV-2)
+ •    SARS-CoV-2 Animal Models:
+      o Remdesivir was tested in mouse models for SARS-1 and SARS-2 using the mouse-
+         adapted version of those viruses. Note: the SARS-1 mouse adaptation predated the
+         GoF pause, but would have been considered subject to it.
+      o Virus challenge models (mouse adapted strain and the transgenic ACE2 mice) were
+        used to test the mRNA-1273 vaccine in collaboration with R. Baric.
+      o To date, NIAID has 27 medical countermeasures in small animal models of SARS-CoV-2
+        completed or underway through preclinical services contracts.
+
+Vaccines
+Message: GOF adaptations of viruses can be used to improve vaccine production
+ •    Influenza: GOF experiments have helped develop high-growth reassortant viruses for
+      annual flu vaccine production.
+ •    Example: Mutated PR8 backbone improved growth of flu viruses (Kawaoka, 2015)
+
+                                              1

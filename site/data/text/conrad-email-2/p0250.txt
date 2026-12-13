@@ -1,0 +1,34 @@
+      From: "Fauci, Anthony (NIH/NIAID) [E]" <             @niaid.nih.gov>
+         To: "Billet, Courtney (NIH/NIAID) [E]" <       @niaid.nih.gov>
+        Cc: "Folkers, Greg (NIH/NIAID) [E]" <                @niaid.nih.gov>, "Conrad, Patricia
+             (NIH/NIAID) [E]" <          @niaid.nih.gov>, "Stover, Kathy (NIH/NIAID) [E]"
+             <             @nih.gov>
+    Subject: Re: ASF: For your review, MA re strategy for predicting flu mutations
+       Date: Thu, 12 May 2016 08:36:46 -0400
+ Importance: Normal
+
+Looks fine. Thanks
+
+On May 11, 2016, at 2:42 PM, Billet, Courtney (NIH/NIAID) [E] <              @niaid.nih.gov> wrote:
+
+For your review, an MA on an upcoming paper from Kawaoka et al, concerning a strategy for predicting flu mutations
+before they occur in nature.
+
+DMID also shared with us the following info to address gain-of-function/DURC concerns:
+
+    ·    This study was reviewed and found not to constitute Dual Use Research of Concern.
+    ·    The methods used in this manuscript could select for influenza variants that could escape vaccine-based
+        immunity.
+    ·    The selection of antigenic escape variants was completed before the US Government issued a Research Funding
+        Pause on October 17, 2014, on selected gain-of-function research on influenza, MERS and SARS viruses.
+    ·    The experiments conducted for this manuscript are designed to assess the emergence of neutralizing antibody
+        resistant viruses and are not reasonably anticipated to result in any net gain in the transmissibility or
+        pathogenicity of seasonal influenza A virus strains relative to the parental virus strain.
+    ·    This project contains experiments that are designed to recapitulate what occurs in nature in regards to
+        influenza drift.
+
+<Kawaoka flu variants NSWB DMID FOG.DOCX>
+
+<NSWB Clearance Sheet Flu variants.doc>
+
+<NMICROBIOL 2016 58_auproof - 04-25-16 final.pdf>

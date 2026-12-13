@@ -1,0 +1,73 @@
+    Study / report title,
+     author, and year                                 Predominant finding on natural immunity
+        published
+and the actual 2008         many recalled sick family members in their households, which suggests they were directly
+NATURE journal              exposed to the virus, the authors report. The group found that 100% of the subjects had
+publication by Yu           serum-neutralizing activity against the 1918 virus and 94% showed serologic reactivity to the
+                            1918 hemagglutinin. The investigators generated B lymphoblastic cell lines from the peripheral
+                            blood mononuclear cells of eight subjects. Transformed cells from the blood of 7 of the 8
+                            donors yielded secreting antibodies that bound the 1918 hemagglutinin.” Yu: “here we show
+                            that of the 32 individuals tested that were born in or before 1915, each showed sero-reactivity
+                            with the 1918 virus, nearly 90 years after the pandemic. Seven of the eight donor samples
+                            tested had circulating B cells that secreted antibodies that bound the 1918 HA. We isolated B
+                            cells from subjects and generated five monoclonal antibodies that showed potent neutralizing
+                            activity against 1918 virus from three separate donors. These antibodies also cross-reacted
+                            with the genetically similar HA of a 1930 swine H1N1 influenza strain.”
+                            “No significant difference was observed between the 20B and 19A isolates for HCWs with mild
+32) Live virus
+                            COVID-19 and critical patients. However, a significant decrease in neutralisation ability was
+neutralisation testing in
+                            found for 20I/501Y.V1 in comparison with 19A isolate for critical patients and HCWs 6-months
+convalescent patients
+                            post infection. Concerning 20H/501Y.V2, all populations had a significant reduction in
+and subjects vaccinated
+                            neutralising antibody titres in comparison with the 19A isolate. Interestingly, a significant
+against 19A, 20B,
+-
+
+                            difference in neutralisation capacity was observed for vaccinated HCWs between the two
+20I/501Y.V1 and
+                            variants whereas it was not significant for the convalescent groups…the reduced neutralising
+20H/501Y.V2 isolates of
+                            response observed towards the 20H/501Y.V2 in comparison with the 19A and 20I/501Y.V1
+SARS-CoV-2, Gonzalez,
+                            isolates in fully immunized subjects with the BNT162b2 vaccine is a striking finding of the
+2021
+                            study.”
+33) Differential effects
+                         “Characterized SARS-CoV-2 spike-specific humoral and cellular immunity in naïve and
+of the second SARS-CoV-
+                         previously infected individuals during full BNT162b2 vaccination…results demonstrate that the
+2 mRNA vaccine dose on
+                         second dose increases both the humoral and cellular immunity in naïve individuals. On the
+T cell immunity in naïve
+                         contrary, the second BNT162b2 vaccine dose results in a reduction of cellular immunity in
+and COVID-19 recovered
+                         COVID-19 recovered individuals.”
+individuals, Camara,
+2021
+34) Op-Ed: Quit Ignoring
+     -
+
+                         “Epidemiologists estimate over 160 million people worldwide have recovered from COVID-19.
+Natural COVID
+                         Those who have recovered have an astonishingly low frequency of repeat infection, disease, or
+Immunity, Klausner,
+                         death.”
+2021
+                         “To evaluate evidence of SARS-CoV-2 infection based on diagnostic nucleic acid amplification
+35) Association of SARS- test (NAAT) among patients with positive vs negative test results for antibodies in an
+CoV-2 Seropositive       observational descriptive cohort study of clinical laboratory and linked claims data…the cohort
+Antibody Test With Risk included 3 257 478 unique patients with an index antibody test…patients with positive
+of Future Infection,     antibody test results were initially more likely to have positive NAAT results, consistent with
+Harvey, 2021             prolonged RNA shedding, but became markedly less likely to have positive NAAT results over
+                         time, suggesting that seropositivity is associated with protection from infection.”
+                            “Investigated the risk of subsequent SARS-CoV-2 infection among young adults (CHARM marine
+36) SARS-CoV-2              study) seropositive for a previous infection…enrolled 3249 participants, of whom 3168 (98%)
+seropositivity and          continued into the 2-week quarantine period. 3076 (95%) participants…Among 189
+subsequent infection        seropositive participants, 19 (10%) had at least one positive PCR test for SARS-CoV-2 during the
+risk in healthy young       6-week follow-up (1·1 cases per person-year). In contrast, 1079 (48%) of 2247 seronegative
+adults: a prospective       participants tested positive (6·2 cases per person-year). The incidence rate ratio was 0·18 (95%
+cohort study, Letizia,      CI 0·11–0·28; p<0·001)…infected seropositive participants had viral loads that were about 10-
+2021                        times lower than those of infected seronegative participants (ORF1ab gene cycle threshold
+                            difference 3·95 [95% CI 1·23–6·67]; p=0·004).”

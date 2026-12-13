@@ -1,0 +1,48 @@
+                                     For Official Use Only
+                                           DRAFT
+computing, bioinformatics, assay development and development of tools to efficiently analyze
+sequences and assess threats. For the Interagency, collaboration is essential:
+
+   •   Establish resource access agreements. There are multiple entities, components, and
+       systems requiring attention. Agreements will facilitate rapid access to strains and agents
+       for use as standards for comparison, and will develop a path forward on diagnostics
+       including both point-of-need and companion diagnostics, enabling immediate decisions
+       on response. Interagency partnerships will both streamline and strengthen efforts.
+
+   •   Data/document access. Interagency activities require data/information sharing agreements
+       as a foundation. These required documents allow collaboration on methods of discovery
+       and facilitate exchange of data (i.e. bioinformatics).
+
+Programs. Ideally, the same products and protocols will meet Interagency needs at similar
+levels of capability. However, an identical product is not required to fill all Interagency missions
+and those products do not require unified development. This allows for the development of
+interim solutions that help accelerate the establishment of an integrated global and deployable
+system for diagnostics.
+     To build health security around the globe, diagnostic capabilities must be deployable at all
+levels of operations. Not only does this require capabilities that function at the point-of-need, in
+the field and at field-intermediate sights, and within established infrastructure but must also
+communicate through a common bioinformatics system. This communication is of importance
+in linking diagnostic capabilities and supporting biosurveillance. The Interagency will support
+international outreach and cooperative laboratory engagements.
+     There is a need for consistent and predictable pathways for regulation of diagnostics. This
+will improve the balance between safety and quality without compromising preparedness.
+Further, interagency engagement in development of a regulatory framework, with the FDA and
+after, will support development of innovative next-generation diagnostics. The Interagency will
+identify and develop new regulatory tools to match the pace of innovative developments, will
+require and facilitate performers approaching FDA early and often, and will support mechanisms
+for regulatory prioritization.
+     The strategic vision is to provide an integrated diagnostics capability enabling the integration
+of interagency actions, supporting and expanding global health surveillance, and using
+deployable diagnostic capabilities across the levels of health care. The implementation plan will
+supply details for moving forward together for this vision.
+
+CONCLUSION
+      The rapid identification of a threat to national security posed by CBR agents and emerging
+infectious diseases is an ongoing challenge. The U.S. is developing diagnostic capabilities for
+those threats because of the impact those threats pose to national security. The goal is to
+establish an integrated global diagnostics system that will rapidly determine and identify any
+threat in a clinical or environmental sample, thus providing a foundation for swift and decisive
+responses. This will fulfill the shared Interagency goal to detect, diagnose, treat, prevent, and
+respond to health threats.
+
+                                                 4

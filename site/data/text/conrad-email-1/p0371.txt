@@ -1,0 +1,48 @@
+                                                 Diagnostics Landscape: Opportunities for
+                                                    Collaborative Capability Development
+                      • Public health research                                                      • Industry engagement/ innovation
+                      • Genomics, transcriptomics,                                                  • Front-end sample collection,
+                        proteomics                                                                    preparation, transport
+                                                                                                      technologies
+                      • Genotypic/phenotypic data
+                        generation                                                                  •Multi-tiered diagnostics
+                                                                                                    capability
+                      • Biomarker discovery
+                                                                                                      • POC/PON
+                      • Metagenomics
+                                                                                                      • Field intermediate
+                                                                                                      • Reference Lab
+                                                                                      Device        •FDA regulatory roadmap
+                                                               Research &
+                                                                                    Manufacturing
+                                                               Development
+                                                                                    & Validation                       Actionable Information for
+          Improve detection,                                                                            Epidemiology four levels of care:
+          diagnosis, treatment,                                                                                      • Point of Need (PoN)/Point of
+          and prevention of                                                                                            Care/ PoC)/Pen-side
+                                                                                                                     • Field Intermediate/Small or
+          disease from exposure
+                                                                                                                       Local Hospitals
+          to biological, chemical,                                                                                   • Local/State
+          and radiological threat                                                                                      Domestic/International
+          agents                                                                                         Surveillance Health Departments
+                                                              Cross-Cutting                                          • Regional Medical
+                                                                 Support           Deployment/Use                      Center/Reference Laboratory
+
+                                                                Activities
+                     • Materials access (strains,                                                   • US and global deployment
+                       reagents, specimens, validation                                              • Workforce development
+                       panels)                                                                      • Training and proficiency testing
+                     • Minimal assay performance                                                    • Laboratory strengthening
+                       standards
+                                                                                                    • Surge capacity
+                     • Bioinformatics/shared databases
+                     • IT interoperability across devices
+                       and laboratory networks
+                     • Data modeling/advanced analytics
+
+Goals/requirements – drive what we need
+R&D and Manufacturing/Validation – allow us to make it
+Deployment and Use – use (along with Epi/Surv data) to generate public health actionable information
+Infrastructure – enabling capabilities to support all other activities
+                                                                              Slide 16

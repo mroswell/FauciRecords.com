@@ -1,0 +1,9 @@
+Region    Country   Institution                    Key Scientific Area(s)                   Contact Person
+
+                    FIOCRUZ Therapeutic and        HIV/AIDS: HPTN, ACTG , CFAR
+                    Prevention HIV/AIDS            (UCSD, University of Washington); Also
+South               Clinical Trials Unit (Rio de   Schistosoma, Plasmodium,
+America   Brazil    Janeiro)                       Leshmaniasis, Chagas Disease             Beatriz Grinsztejn, MD, PhD
+
+South
+America   Peru      Socios En Salud                Tuberculosis                             Megan Murray

@@ -1,0 +1,25 @@
+Region   Country   Institution                    Key Scientific Area(s)                 Contact Person
+
+                   National Hospital for
+                   Tropical Diseases
+                   (previously NIITD), Hanoi,
+                   Vietnam
+
+                   National Pediatric Hospital,
+                   Hanoi, Vietnam
+
+                   Hospital for Tropical
+                   Diseases, Ho Chi Minh City,
+                   Vietnam
+
+                   Pediatric Hospital #1, Ho
+                   Chi Minh City, Vietnam
+
+                   Pediatric Hospital #2, Ho
+Asia     Vietnam   Chi Minh City, Vietnam         Influenza/Other Infectious Diseases    DCR: Libby Higgs
+
+                   The Hospital for Tropical      Respiratory diseases, malaria, emerging
+Asia     Vietnam   Diseases                       infections                              Jeremy Farrar
+
+                   National Institute of Hygiene                                         DMID: Polly Sager; NIHE:
+Asia     Vietnam   and Epidemiology (NIHE)       Influenza                               Phung Dac Cam

@@ -1,0 +1,15 @@
+Special Considerations
+
+CIPRA grant: Funding for NIAID projects in China is provided by the
+International Influenza Unit, Office of the Secretary, DHHS. These
+projects operate under the DHHS - China Ministry of Health MOU. US
+CDC also funds projects on influenza surveillance and response under
+this MOU. NIH/NIAID work focuses on basic research, utilizing the
+unique specimens and patient and animal populations with H5N1
+and/or H1N1 infection.
+
+Newly established TB clinical research project under NIAID-CNCBD
+Implementation Plan
+
+GWAS to look for candidate genes associated with TB susceptibility in
+the Chinese Han population.

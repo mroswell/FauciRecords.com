@@ -1,0 +1,48 @@
+RESEARCH
+
+Re:       Executive Summary: GS-5734 for the Treatment of Ebola Virus Disease
+
+GS-5734 is a phosphoramidate prodrug of a novel adenine nucleoside analog with broad
+spectrum antiviral activity against multiple human RNA viruses. The compound has been
+extensively characterized in collaborations with the US Army Medical Research Institute of
+Infectious Diseases (USAMRIID), the Centers for Disease Control and Prevention (CDC), and
+academic institutions, including the University of Alabama at Birmingham, Vanderbilt University,
+and the University of North Carolina at Chapel Hill.
+
+Based on robust therapeutic efficacy in a non-human primate model of Ebola virus disease
+(EVD), GS-5734 is currently being developed as a once-daily IV infusion product for the
+treatment of Ebola virus (EBOV) infection. GS-5734 has also shown activity against Marburg
+virus and coronaviruses, including Middle East respiratory syndrome (MERS) virus and severe
+acute respiratory syndrome (SARS) virus.
+
+Antiviral Activity and Mechanism of Action
+
+• GS-5734 is a potent in vitro inhibitor of EBOV in multiple relevant human target cells,
+  including primary macrophages (EC50 = 85 nM) and endothelial cells (EC50 = 65 nM). GS-
+  5734 has also shown potent inhibition of the EBOV strain isolated in 2014 during the West
+  Africa outbreak with an EC50 value of 10 nM in an infectious virus yield assay (Fig. 1).
+  Cytotoxicity screening of GS-5734 in various primary human cells resulted in CC50 values
+  ranging from 2.5 to > 20 μM.
+
+• Efficient intracellular conversion of GS-5734 to the corresponding nucleoside triphosphate
+  (NTP) metabolite has been demonstrated in multiple human cell types relevant for EBOV
+  replication. The in vitro intracellular half-life of the NTP metabolite (T1/2 = 11 hours) is
+  supportive of once daily dosing in humans.
+
+• The NTP metabolite is believed to directly target EBOV RNA polymerase based on the
+  selective inhibition of the RNA polymerases of related viruses such respiratory syncytial virus
+  (RSV).
+
+• GS-5734 is likely to exhibit a high barrier to resistance against EBOV based on results from
+  the in vitro selection experiments with RSV.
+
+• GS-5734 is active against other filoviruses causing outbreaks of lethal hemorrhagic fever
+  such as Marburg virus (EC50 = 50 nM). GS-5734 is also active against the MERS and SARS
+  viruses in primary human airway epithelial cells (EC50 < 100 nM).
+
+In Vivo Efficacy
+
+• The efficacy of GS-5734 has been demonstrated in EBOV-infected rhesus macaques, a
+  model with a 100% mortality rate that mimics the clinical symptoms and outcome of EVD in
+
+CONFIDENTIAL                                                                                   1

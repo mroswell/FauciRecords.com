@@ -1,0 +1,77 @@
+  Study / report title,
+   author, and year                                  Predominant finding on natural immunity
+      published
+                          700,000-person study from Israel two weeks ago found that those who had experienced prior
+                          infections were 27 times less likely to get a second symptomatic covid infection than those who
+                                    -
+
+                          were vaccinated. This affirmed a June Cleveland Clinic study of health-care workers (who are
+                          often exposed to the virus), in which none who had previously tested positive for
+                          the coronavirus got reinfected. The study authors concluded that “individuals who have had
+                          SARS-CoV-2 infection are unlikely to benefit from covid-19 vaccination.” And in May, a
+                          Washington University study found that even a mild covid infection resulted in long-lasting
+                          immunity.”
+                        “203 recovered SARS-CoV-2 infected patients in Denmark between April 3rd and July 9th 2020,
+14) SARS-CoV-2 elicits
+                        at least 14 days after COVID-19 symptom recovery… report broad serological profiles within the
+robust adaptive immune
+                        cohort, detecting antibody binding to other human coronaviruses… the viral surface spike
+responses regardless of
+disease severity,       protein was identified as the dominant target for both neutralizing antibodies and CD8+ T-cell
+Nielsen, 2021           responses. Overall, the majority of patients had robust adaptive immune responses, regardless
+                        of their disease severity.”
+                        “Analyze an updated individual-level database of the entire population of Israel to assess the
+15) Protection of
+                        protection efficacy of both prior infection and vaccination in preventing subsequent SARS-CoV-
+previous SARS-CoV-2
+                        2 infection, hospitalization with COVID-19, severe disease, and death due to COVID-
+infection is similar to
+                        19… vaccination was highly effective with overall estimated efficacy for documented infection
+that of BNT162b2
+                        of 92·8% (CI:[92·6, 93·0]); hospitalization 94·2% (CI:[93·6, 94·7]); severe illness 94·4% (CI:[93·6,
+vaccine protection: A
+                        95·0]); and death 93·7% (CI:[92·5, 94·7]). Similarly, the overall estimated level of protection
+three-month nationwide
+                        from prior SARS-CoV-2 infection for documented infection is 94·8% (CI: [94·4, 95·1]);
+experience from Israel,
+                        hospitalization 94·1% (CI: [91·9, 95·7]); and severe illness 96·4% (CI: [92·5, 98·3])…results
+Goldberg, 2021
+                        question the need to vaccinate previously-infected individuals.”
+                        “Employees were divided into three groups: (1) SARS-CoV-2 naïve and unvaccinated, (2)
+16) Incidence of Severe
+                        previous SARS-CoV-2 infection, and (3) vaccinated. Person-days were measured from the date
+Acute Respiratory
+                        of the employee first test and truncated at the end of the observation period. SARS-CoV-2
+Syndrome Coronavirus-2
+                        infection was defined as two positive SARS-CoV-2 PCR tests in a 30-day period… 4313, 254 and
+infection among
+                        739 employee records for groups 1, 2, and 3…previous SARS-CoV-2 infection and vaccination
+previously infected or
+                        for SARS-CoV-2 were associated with decreased risk for infection or re-infection with SARS-CoV-
+vaccinated employees,
+                        2 in a routinely screened workforce. The was no difference in the infection incidence between
+Kojima, 2021
+                        vaccinated individuals and individuals with previous infection.”
+17) Having SARS-CoV-2
+                        “Israelis who had an infection were more protected against the Delta coronavirus variant than
+once confers much
+                        those who had an already highly effective COVID-19 vaccine…the newly released data show
+greater immunity than a
+                        people who once had a SARS-CoV-2 infection were much less likely than never-infected,
+vaccine—but
+                        vaccinated people to get Delta, develop symptoms from it, or become hospitalized with serious
+vaccination remains
+                        COVID-19.”
+vital, Wadman, 2021
+                       “A systematic antigen-specific immune evaluation in 101 COVID-19 convalescents; SARS-CoV-2-
+18) One-year sustained specific IgG antibodies, and also NAb can persist among over 95% COVID-19 convalescents
+cellular and humoral   from 6 months to 12 months after disease onset. At least 19/71 (26%) of COVID-19
+immunities of COVID-19 convalescents (double positive in ELISA and MCLIA) had detectable circulating IgM antibody
+convalescents, Zhang,  against SARS-CoV-2 at 12m post-disease onset. Notably, the percentages of convalescents with
+2021                   positive SARS-CoV-2-specific T-cell responses (at least one of the SARS-CoV-2 antigen S1, S2, M
+                       and N protein) were 71/76 (93%) and 67/73 (92%) at 6m and 12m, respectively.”
+19) Functional SARS-      “Recovered individuals developed SARS-CoV-2-specific immunoglobulin (IgG) antibodies,
+CoV-2-Specific Immune     neutralizing plasma, and memory B and memory T cells that persisted for at least 3 months.
+Memory Persists after     Our data further reveal that SARS-CoV-2-specific IgG memory B cells increased over time.
+Mild COVID-19, Rodda,     Additionally, SARS-CoV-2-specific memory lymphocytes exhibited characteristics associated
+2021                      with potent antiviral function: memory T cells secreted cytokines and expanded upon antigen

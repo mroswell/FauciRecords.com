@@ -1,0 +1,27 @@
+Thanks for your help, Liz.
+
+Patrick
+
+Event Date:
+
+24 March 09
+
+-Dr. Stanley A Plotkin (Award recipient)
+
+-Ann Lurie
+
+-Africa Infectious Disease Village Clinics (Ann Lurie's organization)
+
+-Sharon Cooper-Kerr (invitor)
+
+Content-Type: application/octet-stream;
+name="NFID.PDF"
+Content-Description: NFID.PDF
+Content-Disposition: attachment;
+  filename="NFID.PDF"
+
+Content-Type: application/msword;
+  name="National Foundation for Infectious Diseases.doc"
+Content-Description: National Foundation for Infectious Diseases.doc
+Content-Disposition: attachment;
+   filename="National Foundation for Infectious Diseases.doc"

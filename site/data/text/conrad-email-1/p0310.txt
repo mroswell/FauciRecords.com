@@ -1,0 +1,58 @@
+                                                      Draft prepared by NIAID and OSP 12.29.11
+
+regularly review the emerging findings for DURC potential and, if the criteria are met, notify the
+program officer. The federal funding agency will work in collaboration with the institution on
+the development of a risk management plan that could include, for example, institutional review
+of proposed presentations, manuscripts, etc. Of note, tools to assist in the assessment of DURC
+potential are available at http://oba.od.nih.gov/biosecurity/biosecurity_documents.html.
+
+The limitations on this approach must be recognized. In reality for most projects, it is often not
+possible to determine before the fact what research might raise DURC concerns. This is because
+scientific experiments often yield unexpected results. Scientists are free, and indeed                 Commented [HHS8]: I think that investigators need to consider
+                                                                                                       whether their experiments might yield such findings-while there are
+encouraged, to develop their experimental plan according to their latest findings. Consequently        always unexpected results, investigators have an obligation to
+government agencies cannot be aware at the outset of every new experiment that their funded            consider this at the outset, and seek a DURC review before
+                                                                                                       undertaking such experiments, or at the time they recognize that
+scientists may end up performing. Similarly, the scientists themselves are often unable to             such experiments have occurred. This is an area where we’ll need to
+predict the DURC implications of their research since it is the very nature and strength of the        look at lessons learned as we go to push things more upstream.
+scientific process that unexpected results will occur. Under these circumstances, it is clear that     Department of Health and Human Services
+                                                                                                       2012-01-02 12:16:00
+there is no single and definitive point in the course of funding, performing, and communicating
+                                                                                                       Commented [HHS9]: I suspect the inability to predict is quite
+scientific research when DURC issues can be considered and resolved. Rather, the dual use              rare if they were conditioned to think about it.
+potential of research should be assessed throughout the research life cycle, from protocol             Department of Health and Human Services
+                                                                                                       2012-01-02 12:16:00
+inception to publication.
+
+                            Figure 1: Potential Control Points for
+                     Oversight of Dual Use Research Funded by the USG
+                        During the Life Sciences Research Process
+                                      Research Continuum
+                                                                       Communication      Sharing of
+  Project Concept     Funding         Institutional        Ongoing
+                                                                        of Research       Research
+    and Design        Process            Review            Research
+                                                                         Findings         Materials
+
+This includes, for example, “upstream” assessment at the point when decisions are being made           Commented [HHS10]: I think the continuum is excellent—and
+                                                                                                       wonder what kind of guidance could ultimately be developed for
+by USG agencies about whether to fund a body of work. If the research can be reasonably                institutions in the ongoing research sphere.
+anticipated to generate information, technologies, and/or products that may raise dual use             Department of Health and Human Services
+                                                                                                       2012-01-02 12:18:00
+concerns, then consideration needs to be given to whether the work should be conducted and,
+if so, under what conditions (e.g., grant, contract, classified, with potential restrictions on
+communication and/or sharing of research materials). And because it is not necessarily
+possible to predict research results and whether they will raise dual use concerns, periodic
+assessments need to occur along the way, such as when the investigator submits progress
+reports or notifies the funding agency that emerging results may be dual use of concern. There
+is a clear need for regular communication between investigator and program staff on this issue.
+
+Consultation with NSABB: While protocol-by-protocol review by the National Science Advisory
+Board for Biosecurity (NSABB) is not practical for routine oversight, there may be instances in
+which a research protocol raises major DURC issues that cannot be resolved by federal staff. In
+such instances, the NSABB could serve as a valuable resource for advice.
+As a general matter, the criteria for referral to NSABB include the following:
+      • Specialized expertise (e.g., national security) is needed to assess the potential risks
+          associated with the research;
+
+                                                                                                  4
