@@ -449,15 +449,15 @@ body.show-notes .notes-toggle .dot { background: var(--oxblood); box-shadow: 0 0
 
 /* ---- messages (threaded reader prototype) ---- */
 .msg-toggle { display: flex; gap: 8px; margin-top: 16px; }
-.thread { max-width: 540px; margin: 10px auto 0; padding: 0 20px 60px; }
-.thread__date { text-align: center; font-family: var(--font-mono); font-size: .64rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-faint); margin: 26px 0 12px; }
-.thread__time { text-align: center; font-family: var(--font-mono); font-size: .6rem; color: var(--ink-faint); margin: 14px 0 6px; }
+.thread { max-width: 500px; margin: 16px auto 0; background: #fff; border: 1px solid var(--paper-edge); border-radius: 20px; padding: 16px 14px 26px; box-shadow: var(--shadow-1); }
+.thread__date { text-align: center; font-family: var(--font-mono); font-size: .64rem; letter-spacing: .12em; text-transform: uppercase; color: #8a8a8e; margin: 22px 0 12px; }
+.thread__time { text-align: center; font-family: var(--font-mono); font-size: .6rem; color: #8a8a8e; margin: 14px 0 6px; }
 .msg { display: flex; margin: 2px 0; }
 .msg.is-newgroup { margin-top: 9px; }
 .msg--left { justify-content: flex-start; }
 .msg--right { justify-content: flex-end; }
 .msg__bubble { max-width: 76%; padding: 8px 13px; border-radius: 18px; font-size: .95rem; line-height: 1.35; word-wrap: break-word; }
-.msg--left .msg__bubble { background: #e7e4dd; color: var(--ink); }
+.msg--left .msg__bubble { background: #e9e9eb; color: #000; }
 .msg--right .msg__bubble { background: #2b7bed; color: #fff; }
 .msg--left.is-tail .msg__bubble { border-bottom-left-radius: 5px; }
 .msg--right.is-tail .msg__bubble { border-bottom-right-radius: 5px; }
