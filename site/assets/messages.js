@@ -75,7 +75,7 @@
       var d = m.ts.slice(0, 10), newGroup = false;
       if (d !== lastDate) {
         wrap.appendChild(el("div", "thread__date",
-          '<span class="thread__date-d">' + fmtDate(m.ts) + "</span> " + fmtTime(m.ts)));
+          '<span class="thread__date-d">' + fmtDate(m.ts) + "</span> at " + fmtTime(m.ts)));
         lastDate = d; lastFrom = null; newGroup = true;
       } else {
         var gap = lastTs ? minutesBetween(lastTs, m.ts) : 0;
