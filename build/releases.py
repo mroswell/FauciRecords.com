@@ -414,3 +414,21 @@ RELEASES = [
         "exhibits": [],
     },
 ]
+
+# --- Backfilled releases --------------------------------------------------------
+# Each release ported from the private manifest lives in its own module under
+# build/backfill/<slug>.py exposing a single RELEASE dict (same schema as above,
+# neutralized per build/NEUTRALIZATION_STYLE.md). They are auto-appended here so
+# porting work can proceed one file at a time without editing this list.
+import os as _os
+import importlib.util as _ilu
+
+_BACKFILL_DIR = _os.path.join(_os.path.dirname(__file__), "backfill")
+if _os.path.isdir(_BACKFILL_DIR):
+    for _f in sorted(_os.listdir(_BACKFILL_DIR)):
+        if _f.endswith(".py") and not _f.startswith("_"):
+            _spec = _ilu.spec_from_file_location("backfill_" + _f[:-3], _os.path.join(_BACKFILL_DIR, _f))
+            _mod = _ilu.module_from_spec(_spec)
+            _spec.loader.exec_module(_mod)
+            if hasattr(_mod, "RELEASE"):
+                RELEASES.append(_mod.RELEASE)
