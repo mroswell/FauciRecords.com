@@ -4273,6 +4273,231 @@
       "highlights": []
     },
     {
+      "slug": "2026-07-21_proximal-origin-slack-am",
+      "date": "2026-07-21",
+      "dateDisplay": "July 21, 2026",
+      "title": "Slack Messages Among the Proximal Origin Authors (Morning Release)",
+      "event": "COVID-19 origins investigation",
+      "summary": "Internal Slack messages among the authors of the March 2020 paper \"The Proximal Origin of SARS-CoV-2,\" released by the Committee. The 2020–2021 messages discuss the authors' confidence in the paper's conclusions and their reactions to the DARPA DEFUSE proposal. The messages are reproduced below; the full set is on paul.senate.gov.",
+      "sourceUrl": "https://www.paul.senate.gov/slack-drop-am/",
+      "sourcePdfUrl": null,
+      "kind": "continuous",
+      "section": "fauci",
+      "linkOnly": false,
+      "hasPageImages": false,
+      "intro": null,
+      "parts": [],
+      "exhibits": [],
+      "claims": [
+        {
+          "id": "slackam-c1",
+          "number": 1,
+          "headline": "In June 2020, two authors privately exchanged bat-vs-lab origin estimates ranging up to 30% lab.",
+          "body": "In June 2020 — months after the paper stated that a laboratory-based scenario was not \"plausible\" — Andersen and Holmes exchanged private confidence estimates for a bat versus lab origin. Andersen assessed 70/30 bat/lab; Holmes put it at 80/20, then 90/10. These private estimates differed from the paper's published conclusion.",
+          "facts": [
+            {
+              "text": "Andersen assessed 70/30 bat/lab; Holmes put it at 80/20, then 90/10 — months after the paper stated a lab origin was not plausible.",
+              "cites": [
+                "slackam-h1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "slackam-c2",
+          "number": 2,
+          "headline": "Andersen expressed reduced confidence in the paper's central claims.",
+          "body": "In June 2020, Andersen wrote: \"Our paper was pretty strong in saying 'there's no way', but I have less confidence in that statement at this stage.\" After German scientists built a reverse-genetics system for SARS-CoV-2 in under two weeks, Andersen wrote \"clearly it's not that hard.\" He also wrote that the paper had described bat-coronavirus culturing as occurring 'all of the world' but that \"that isn't true — it has exclusively been going on at WIV.\"",
+          "facts": [
+            {
+              "text": "Andersen: \"Our paper was pretty strong in saying 'there's no way', but I have less confidence in that statement at this stage.\"",
+              "cites": [
+                "slackam-h2"
+              ]
+            },
+            {
+              "text": "Andersen wrote \"clearly it's not that hard\" after a reverse-genetics system was built for SARS-CoV-2 in under two weeks.",
+              "cites": [
+                "slackam-h3"
+              ]
+            },
+            {
+              "text": "Andersen wrote that the paper's statement that bat-CoV culturing occurred 'all of the world' \"isn't true — it has exclusively been going on at WIV.\"",
+              "cites": [
+                "slackam-h4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "slackam-c3",
+          "number": 3,
+          "headline": "After the DARPA DEFUSE proposal surfaced, the authors revisited the lab-origin possibility.",
+          "body": "When the DEFUSE proposal surfaced in September 2021, the authors discussed its overlap with SARS-CoV-2's furin cleavage site. Andrew Rambaut wrote: \"it really isn't beyond plausibility that someone went ahead and tried some of this stuff. We just need to re-convince ourselves it is coincidence.\" Andersen replied: \"that's the problem. There's a big difference between 'the lab was working on bat CoVs' to 'the lab was modifying bat CoVs using features we see being unique to SC2.'\"",
+          "facts": [
+            {
+              "text": "Rambaut: \"it really isn't beyond plausibility that someone went ahead and tried some of this stuff. We just need to re-convince ourselves it is coincidence.\"",
+              "cites": [
+                "slackam-h5"
+              ]
+            },
+            {
+              "text": "Andersen: \"There's a big difference between 'the lab was working on bat CoVs' to 'the lab was modifying bat CoVs using features we see being unique to SC2.'\"",
+              "cites": [
+                "slackam-h5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "slackam-c4",
+          "number": 4,
+          "headline": "The authors discussed the discoverability of their communications and distancing from the DEFUSE team.",
+          "body": "As the authors reopened their analysis after the DEFUSE leak, they discussed whether their own communications were discoverable. Rambaut wrote \"And stay off email,\" then \"Or carefully curate some emails for the FOI records.\" He proposed a call to discuss strategy so that they would not \"get associated with\" the Baric/Daszak matter. Andersen added: \"I also need to get something back to Tony's team at NIH.\"",
+          "facts": [
+            {
+              "text": "Rambaut: \"And stay off email\" then \"Or carefully curate some emails for the FOI records.\"",
+              "cites": [
+                "slackam-h6"
+              ]
+            },
+            {
+              "text": "Rambaut proposed a strategy call about not being \"associated with\" the Baric/Daszak matter.",
+              "cites": [
+                "slackam-h7"
+              ]
+            },
+            {
+              "text": "Andersen: \"I also need to get something back to Tony's team at NIH.\"",
+              "cites": [
+                "slackam-h7"
+              ]
+            }
+          ]
+        }
+      ],
+      "highlights": [
+        {
+          "id": "slackam-h1",
+          "label": "Andersen 70/30, Holmes 80/20 then 90/10 bat/lab confidence estimates (June 2020)",
+          "pages": [
+            7,
+            7
+          ]
+        },
+        {
+          "id": "slackam-h2",
+          "label": "Andersen: \"I have less confidence in that statement at this stage\"",
+          "pages": [
+            3,
+            3
+          ]
+        },
+        {
+          "id": "slackam-h3",
+          "label": "Andersen: \"clearly it's not that hard\" (reverse-genetics system built in under two weeks)",
+          "pages": [
+            6,
+            6
+          ]
+        },
+        {
+          "id": "slackam-h4",
+          "label": "Andersen on bat-CoV culturing: \"it has exclusively been going on at WIV\"",
+          "pages": [
+            5,
+            5
+          ]
+        },
+        {
+          "id": "slackam-h5",
+          "label": "Rambaut and Andersen on the DEFUSE overlap with SARS-CoV-2 features",
+          "pages": [
+            9,
+            9
+          ]
+        },
+        {
+          "id": "slackam-h6",
+          "label": "Rambaut: \"And stay off email\" / \"carefully curate some emails for the FOI records\"",
+          "pages": [
+            11,
+            11
+          ]
+        },
+        {
+          "id": "slackam-h7",
+          "label": "Rambaut: strategy call about the Baric/Daszak matter; Andersen: \"get something back to Tony's team at NIH\"",
+          "pages": [
+            13,
+            13
+          ]
+        }
+      ],
+      "document": [
+        {
+          "page": 1,
+          "text": "e\nChairman Rand Paul, M.D.\nU.S. SENATE COMMITTEE ON HOMELAND SECURITY & GOVERNMENT AFFAIRS\nNEWLY RELEASED DOCUMENTS SHOW PROXIMAL ORIGIN AUTHORS PRIVATELY\nDOUBTED THEIR OWN PAPER AND GRAPPLED WITH DEFUSE PROPOSAL\nWhat is the Proximal Origin Paper?\n\nThe paper “The Proximal Origin of SARS-CoV-2” was published in Nature Medicine on March 17, 2020, seeking to clarify the origins of the ongoing pandemic. That paper, now one of the most cited academic papers in history, asserted that “any type of labbased scenario” wasn’t “plausible.”\n\nACKNOWLEDGED AUTHORS: Kristian Andersen, Andrew Rambaut, lan Lipkin, Eddie Holmes, Bob Garry\nUNACKNOWLEDGED AUTHORS: Anthony Fauci, Francis Collins, Jeremy Farrar\n\nThe Proximal Origin authors privately put the odds of a lab origin as high as 30%, months after telling the public it wasn’t plausible.\n\nIn June 2020, Andersen and Holmes closed a discussion by exchanging confidence intervals for a bat versus lab origin. Andersen assessed 70/30 bat/lab. Holmes put it at 80/20, then 90/10. These were private assessments, exchanged months after the paper told the public a lab origin was not plausible.\n\nKristian Andersen walked back the paper’s central conclusion and conceded the paper’s arguments were failing.\n\nIn June 2020, Andersen wrote: “Our paper was pretty strong in saying ‘there’s no way’, but | have less confidence in that statement at this stage.” The paper argued manipulation was implausible, but after German scientists built a reverse-genetics system for SARS-CoV-2 in under two weeks, Andersen wrote “clearly it’s not that hard.” He also admitted the paper misstated a fact about the bat-coronavirus culturing at the center of the origins question: “We describe this in the paper and say that this work is performed ‘all of the world’, but that isn’t true — it has exclusively been going on at WIV.”\n\nWhat is the DARPA DEFUSE Proposal?\n\nDEFUSE was a 2018 grant proposal, submitted by Peter Daszak of EcoHealth Alliance with Zhengli Shi of the Wuhan Institute of Virology and Ralph Baric of University of North Carolina, that proposed inserting furin cleavage sites into SARS-related bat coronaviruses. The furin cleavage site is a feature in SARS-CoV-2’s spike protein that enhances how efficiently the virus enters human cells, and its presence became one of the central reasons many scientists suspected the virus had been engineered. In September 2021, the DEFUSE proposal was made public after a whistleblower complaint was leaked.\n\nDEFUSE TEAM: Peter Daszak, Ralph Baric, Zhengli Shi, Linfa Wang, Tonie Rocke, Jerome Unidad\n\nThe leaked DARPA DEFUSE proposal triggered alarm among the Proximal Origin authors. When the proposal surfaced, its overlap with the defining characteristic of SARS-CoV-2 was not lost on the Proximal Origin authors. Andrew Rambaut wrote: “it really isn’t beyond plausibility that someone went ahead and tried some of this stuff. We just need to re-convince ourselves it is coincidence.” Andersen replied: “that’s the problem. There’s a big difference between ‘the lab was working on bat CoVs’ to ‘the lab was modifying bat CoVs using features we see being unique to SC2.”\n\nFaced with the DEFUSE problem, the authors quickly took actions to coverup the coverup. As they reopened their analysis, the authors discussed the discoverability of their own communications. Rambaut: “And stay off email,” then, moments later, “Or carefully curate some emails for the FOI records.” Rambaut also proposed a call to discuss “what our strategy should be so we don’t get associated with these fuckers,” referring to what he called “the Baric/Daszak shitshow.” Andersen agreed, adding: “I also need to get something back to Tony’s team at NIH.”"
+        },
+        {
+          "page": 2,
+          "text": "Released by Chairman Rand Paul                                   SLACK_000249\n[Robert Garry]\n\nI like weird = just ask @Kristian Andersen I'm a big ferret fan to, if we're considering non-bats.\n\n[2020-05-22 16:59:31]\n[Eddie Holmes]\nFerret-badger would be great.\n[2020-05-22 17:30:25]\n[Eddie Holmes]\n\nAccording to this, one of those Imperial College reports has an Altmetric of &gt;65,000. I find this very hard to believe, and it's not a paper. Perhaps it solves the mystery though? https://www.scienceopen.com/search#('order'~0 _'context'~('collection'~('id'~'d6ba10ea-809d-4f28-96b9-d2ed475ec319'_'kind'~0)_'kind'~11)_'v'~3_'kind'~77)\n\n[2020-05-22 17:43:48]\n[Robert Garry]\n\nGuess I missed the hoopla. I think this is an error as well - if you look at the distribution of twitterers is all in the US. If not, apparently, one of us needs to find a married blond socialist \"side-piece.\"\n\n[2020-05-22 17:44:31]\n[Robert Garry]\nThere is an obvious candidate BTW.\n[2020-05-22 18:18:41]\n[Robert Garry]\nIt's time for Ian to step up.\n[2020-05-22 18:23:17]\n[Eddie Holmes]\nYes, I think it's an error. Butt lesion has been very quiet lately.\n[2020-05-23 14:24:13]\n[Eddie Holmes]\nJust a had a thought: for the GVP to work they would have to sequence gazillions of viruses. Then, to work out which of these might infect humans, they would then have to test them all in a range of human cells. We previously pointed out the crazy enormity of this task. But, it's not just size: what they are effectively proposed are 100,000s of GoF experiments for viruses that could potentially infect humans. Even if we don't think the virus came out of a lab, surely this is now an unacceptable risk?\n\n[2020-05-23 14:31:01]\n[Robert Garry]\nThat's a very good point Eddie - needs to see the light of day.\n[2020-05-23 14:31:48]\n[Eddie Holmes]\n\nNot quite sure how to say it without encouraging the lab escape crowd for the current outbreak?\n\n[2020-05-23 14:32:39]\n[Kristian Andersen]\nExactly - that’s why I haven’t said anything :wink:\n[2020-05-23 14:34:19]\n[Eddie Holmes]\nYour ahead of me Kristian. I think more about how this can be done.\n[2020-05-23 14:37:02]\n[Kristian Andersen]"
+        },
+        {
+          "page": 3,
+          "text": "Released by Chairman Rand Paul                                SLACK_000283\n[Kristian Andersen]\n\nWhile I knew about the furin site insertion experiments, I did know realize this (that the insertion in SARS2 is exactly where they inserted it experimentally in SARS):\n\nhttps://twitter.com/Ayjchan/status/1266805310313967617?s=20\n[2020-06-11 13:35:58]\n[Kristian Andersen]\n\nGotta say - some smoking(ish) guns starting to appear that I’m not comfortable with and Alina here is touching on a lot of points we have discussed previously that were concerning (e.g., lack of selection - I should have looked into that a little closer earlier :wink: ). The furin site in SARS2 is exactly the same as it is in some of the HKU1 sequences.\n\nWhen I talked to Farzan way back in the day he mentioned that the one thing he’d be looking for was whether SARS2 would lose the furin site under different conditions - we now know this to be true (primarily in T/C, but there are examples in people too - intrahost).\n\n[2020-06-11 13:58:46]\n[Robert Garry]\n\n\"exactly where they inserted it experimentally in SARS\" Sure - but that site with the single R is a required cleavage site - if you're going to convert to a furin site then adding RRA at that exact position is the only thing that makes sense - or even RRAR to make it a super-optimal site like Nunberg did - what would not make sense is to stick a proline in and then to do the whole insertion out-of-frame.\n\n[2020-06-11 14:08:35]\n[Kristian Andersen]\n\nYeah, agreed - however, this exact site already exist in other CoVs (just not in exactly this site) - not in HKU1 as I said, but in that Feline CoV.\n\nThe part I’m really struggling with is that at the end of the day, we really don’t have any hard evidence one way or the other - and especially given some of the recent evidence, we also can’t rule out that somebody actually put it in there. That’s obviously not to say that somebody _*did*_, but we can’t rule it out. Our paper was pretty strong in saying “there’s no way”, but I have less confidence in that statement at this stage.\n\n[2020-06-11 14:33:23]\n[Eddie Holmes]\n\nWhat smoking guns Kristian? I don't quite see it. What recent evidence are you talking about? That Follis paper was literally the first one I looked at. Doesn't it's presence in HKU1 suggest that these events in nature a lot? Do we know what animal HKU1 comes from? I was reading Mike's paper to suggest that D614G was under selection to increase the infectivity of SARS-CoV-2, because it was directly related to the furin cleavage insertion, such that it not perfectly adapted to humans on emergence.\n\n[2020-06-11 14:33:34]\n[Eddie Holmes]\nWhat about Bill Gallaher's evidence?\n[2020-06-11 14:34:14]\n[Robert Garry]\n\nHKU1 actually does have an optimal furin site - some strains have a insert or deletion of SSS - yes some of these S have predicted O-glycans [shared file(s): HKU-1 Spike.pdf]\n\n[2020-06-11 14:38:27]\n[Robert Garry]\n\"animal HKU1 comes from\" Rodents maybe - probably\n[2020-06-11 14:44:30]\n[Eddie Holmes]"
+        },
+        {
+          "page": 4,
+          "text": "Released by Chairman Rand Paul                                 SLACK_000284\n\nMay be. Perhaps rodents are involved in SARS-CoV-2? I'm really struggling to understand why someone would \"put\" a furin site into a random bat virus they had not previously sequenced and published. Has the Baric group ever done such an experiment? Accidental lab escape is one thing, but why would deliberately do this to a bat virus? Then why would publish the sequence of a related bat virus that puts you in frame? There was no need to that if you were guilty.\n\n[2020-06-11 15:02:34]\n[Robert Garry]\n\n\"Then why would publish the sequence of a related bat virus that puts you in frame?\" To throw off M15 and Pompeo?\n\n[2020-06-11 15:13:08]\n[Kristian Andersen]\n\nPeople have put furin sites into CoVs previously - here’s one example from SARS: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7111780/\n\n[2020-06-11 15:13:50]\n[Kristian Andersen]\n\nThere’s a paper where they put it into a bat virus and shows it has much broader host range - I believe from Baric’s group. I’ll find it.\n\n[2020-06-11 15:15:01]\n[Eddie Holmes]\nAt S1/S2?\n[2020-06-11 15:15:46]\n[Kristian Andersen]\n\nYup - the paper above is _exactly_ where it was inserted in SARS2 - that’s the part I missed previously (I have been aware of these papers all the time).\n\n[2020-06-11 15:16:22]\n[Kristian Andersen]\n\n(BUT, the inserted site _is not_ the same as in the paper - that would have been a dead giveaway)\n\n[2020-06-11 15:16:32]\n[Eddie Holmes]\n\nWe're going round in circles...that's the Follis paper...the first paper we discussed and I sent you in early Feb.\n\n[2020-06-11 15:18:29]\n[Eddie Holmes]\n\nMy take is that furin cleavage sites are *everywhere* in natural viruses e.g. MERS. I'm revising a paper on avian avulaviruses and they have one. To me, there is a strong natural prior.\n\n[2020-06-11 15:18:52]\n[Kristian Andersen]\n\nYes - I have been aware of the Follis paper all along - I was _not_ aware that their insertion was exactly where it is in SARS2\n\n[2020-06-11 15:20:07]\n[Eddie Holmes]\n\nAlso, the Zhou et al. paper never call it a furin cleavage site insertion and I think the alignment in that paper is the optimal one. If so, it is not a simple 'shift' but rather a complex set of indel events.\n\n[2020-06-11 15:20:46]\n[Kristian Andersen]"
+        },
+        {
+          "page": 5,
+          "text": "Released by Chairman Rand Paul                                SLACK_000285\n\nHere’s the paper from Baric - not the insertion, but showing that cleavage broadens host range (https://pubmed.ncbi.nlm.nih.gov/31801868/) - which is what furin does. This is also not a new paper - I have been aware of this all along as well, so not a smoking gun, but there are several concerns here related to tissue culture\n\n[2020-06-11 15:21:34]\n[Kristian Andersen]\n\nI don’t think the Zhou et al. paper shows that this is multiple indels - to me it just looks like a region not aligning very well?\n\n[2020-06-11 15:22:17]\n[Kristian Andersen]\n\nLet me spend some time on a table with things that bothers me - because there are several.\n\n[2020-06-11 15:23:20]\n[Eddie Holmes]\nThat would be useful. Thanks.\n[2020-06-11 15:26:20]\n[Kristian Andersen]\nYeah, let me get it all down - including the silly stuff :wink:\n[2020-06-11 15:42:57]\n[Eddie Holmes]\n\nMake sure there is a column in your table that can be used for 'possible natural explanation'. For example, I don't see why adaptation in animals/culture would then produce a virus that would need not to adapt in humans themselves.\n\n[2020-06-11 16:18:10]\n[Eddie Holmes]\n\nI also think that focusing on these genetic details - which are not conclusive - is in danger of missing the bigger picture: that bats (and like other wildlife) carry a huge diversity of coronaviruses some of which are closely related to\n\nSARS-CoV-2; that coronaviruses link species boundaries all the time; that 4 other CoVs have emerged in humans in the last 20 years; that furin cleavage sites are common in viruses and come and go all the time; that people have been warning about emerging CoVs for years. This is not a blue sky event. It just seems to me that we are going over the same arguments we went through in Feb.\n\n[2020-06-11 16:42:42]\n[Kristian Andersen]\n\nI of course agree with all of this (and still believe this is a natural virus), but the issue is that some of the new evidence certainly is peculiar - plus some additional details that have come to light, e.g., acquisition of furin site in tissue culture in bovine CoV.\n\nNothing has changed in terms of prior risk of lab accident, but the issue is that we’re dealing with the fact that WIV has been doing culturing of bat CoVs for over a decade exactly to understand what it takes for these viruses to emerge in humans (in BSL-2). We describe this in the paper and say that this work is performed “all of the world”, but that isn’t true - it has exclusively been going on at WIV. The EgoHealth grant was also specifically funded for this type of work (and described the kind of experiments to be done in tissue culture). This research primarily involves collecting and culturing viruses from bats in Yunnan - which is where RaTG13 is from and it seems plausible that SARS2 is also from there (no roosting bats in Wuhan in winter). A lot of the GOF work on SARS-like CoVs is also from WIV, although there are also other labs that have been doing that (e.g., Baric).\n\nNone of this tells us anything new - but it means that given no data, I find both scenarios to be equally probable. Given the data we had seen at the time of our writing, I was highly skewed towards ‘natural’. But with some of this new data (plus stuff I didn’t know previously), I’m moving much more towards the middle (again).\n\nSuffice to say, since writing the paper I have explained to a ton of scientists (and policy makers) over and over again why this is a natural virus, and I have been pretty surprised to learn that most scientists I talk to believe there is a likely connection to the lab - people that are themselves doing GOF and culture-type of experiments, they know the"
+        },
+        {
+          "page": 6,
+          "text": "Released by Chairman Rand Paul                                  SLACK_000286 risks and don’t seem to think that a natural explanation is more likely than lab culture.\n\n[2020-06-11 17:01:47]\n[Eddie Holmes]\n\nFair points. But that work isn't exclusively done at the WIV because as you say yourself the Baric lab are doing it. I still don't quite see what the new data is. The bovine stuff? What else is there? To me, there is more evidence against lab escape than when we wrote the paper. I think the bats not roosting in winter argument is nothing because I reckon it went through an intermediate host anyway. Do you have a copy of the EgoHealth grant?\n\n[2020-06-11 17:07:00]\n[Kristian Andersen]\nAim3: https://projectreporter.nih.gov/project_info_description.cfm?aid=9819304&amp;icde=50404048&amp;ddpara\nm=&amp;ddvalue=&amp;ddsub=&amp;cr=1&amp;csb=FY&amp;cs=DESC&amp;pball=\n[2020-06-11 17:11:58]\n[Kristian Andersen]\n\n&gt; But that work isn’t exclusively done at the WIV because as you say yourself the Baric lab are doing it No, that work _is_ exclusively at WIV AFAIK. Baric’s lab is doing (did) gain of function research where they created reverse genetics systems to study the viruses. All of this is done in BSL-3, so much (much!) less risk of exposure. The work in Shi’s lab is different - here they are taking bat CoVs and culturing them under BSL-2 in cell lines from different animals - to e.g., understand which ones can infect human cells and what type of mutations that occur in T/C may make them permissive. They probably have more than 10 papers where they describe that type of work on all kinds of SARS-like CoVs.\n\n[2020-06-11 17:14:11]\n[Eddie Holmes]\nGot it, thanks. That helps.\n[2020-06-11 17:16:59]\n[Eddie Holmes]\n\nHave the Shi lab published all the viruses they use in these culture experiments? Do they find the same mutations that appear in SARS-CoV-2?\n\n[2020-06-11 17:21:19]\n[Kristian Andersen]\n\nIn our paper we argue against (a) manipulation and (b) tissue culture. Our main arguments were that manipulation is hard, but the German’s came out and created a reverse genetics system of SARS2 in less than two weeks, so clearly it’s not that hard. Our arguments against tissue culture mostly came down to the O-linked glycans and a ‘mucin-like’ domain. But by now it seems clear that these don’t actually form a mucin-like domain, but rather those glycans modulate the function of the furin site. All our arguments about natural viruses emerging, the RBD identical in pangolin CoVs, etc., all still stand.\n\nThe main new things that bothers me the most:\n\n1. Lack of selection (a lot of the selection is for replication in a particular host species, so yes, I would assume culture would lover selection during subsequent transmission in humans - however, immune selection will still occur).\n\n2. Gain of furin cleavage of bovine CoV in tissue culture.\n3. Loss of furin site in tissue culture meaning it’s active.\n\n4. The little details about the furin site - e.g., that it’s exactly in the spot where experiments had previously inserted it, the fact that the exact sequence exist in a cat CoV, Shi herself being sketchy with details and considering lab accident, etc. But all of this can go both ways\n\n[2020-06-11 17:21:58]\n[Kristian Andersen]\n\nUnclear to me if they published sequences of all these viruses - it’s a lot and names are changing over time (e.g., RaTG13 had a different name previously).\n\n[2020-06-11 17:23:02]"
+        },
+        {
+          "page": 7,
+          "text": "Released by Chairman Rand Paul                                  SLACK_000287\n[Kristian Andersen]\n\nAnd yes - of the six key mutations in the RBD, one of them occur in tissue culture for SARS (*but* it’s also present in the pangolin RBD).\n\n[2020-06-11 17:27:24]\n[Eddie Holmes]\n\nAre you saying they deliberately inserted the furin cleavage site? I see no evidence of them ever doing that before. (I don't think RaTG13 had a different name...I think there a partial sequence from another virus that is identical. Can we do a quick zoom?\n\n[2020-06-11 17:38:22]\n[Eddie Holmes]\n\nTo me, \"Loss of furin site in tissue culture meaning it’s active\" strongly argues AGAINST culturing as being the cause of the cleavage site insertion.\n\n[2020-06-11 17:44:39]\n[Kristian Andersen]\nJust making some dinner - let’s Zoom in ~30mins?\n[2020-06-11 17:47:04]\n[Eddie Holmes]\nLet's say 6:30 pm time. OK?\n[2020-06-11 18:29:24]\n[Eddie Holmes]\nhttps://uni-sydney.zoom.us/j/98148315438\n[2020-06-11 18:30:12]\n[Kristian Andersen]\nI’m on!\n[2020-06-11 20:14:23]\n[Kristian Andersen]\n:bat:/n\nEddie: 80/20\nKristian: 70/30\n[2020-06-11 20:34:35]\n[Eddie Holmes]\n90/10. I think.\n[2020-06-11 20:37:51]\n[Eddie Holmes]\n\nStrictly confidentially, I literally (2 mins ago) just got an email that says: \"Recently, we isolated a pangolin-Cov that is highly related with SARS-CoV-2 (https://www.nature.com/articles/s41586-020-2313-x). We further found that the infected pangolins showed similar CT scans with COVID-19 patients (please see the attachment, a and b are virus-positive pangolins, while c is virus-negative). Thus, we further did the transcriptome of their multiple tissue, and found they showed similar immune response as that of COVID-19 patients, that is, an inadequate interferon response, but excessive inflammatory response and an over-exuberant cytokine response.In addition, we found other interesting results\". I don't the viruses are any closer to the ones we have but the clinical/transcriptome results are interesting...if true (you can never tell) would you expect a clinically similar infection in an animal in nature if this had come out of a lab?\n\n[2020-06-11 20:38:25]\n[Eddie Holmes]\nI will of course agree to help to see what more I can discover."
+        },
+        {
+          "page": 8,
+          "text": "Released by Chairman Rand Paul SLACK_001212\nMHV changes its FCS all the time\n[Robert Garry]\nSee here - no making fun of my tree. [shared file(s): image.png]\n[Eddie Holmes]\n\nGot another FOIA from ae Ts will be declined again and probably end up in court again. This is what my Uni told me (apparently the Uni cyber security people have kindly collated all my emails for me): [Eddie Holmes]\n\nAnd for context, the application was another from [EEE Associated Press.\nThe final scope of the application is:\n\n_All University of Sydney email correspondence between personnel of the University’s Viral Evolution Lab and:_ _ Anthony Fauci (email address afauci@niaid.nih.gov, AF10r@nih.gov) __\n\n_ Kristian Anderson (email address\n= Marion Koopmans (email addres: ye\n_ Andrew Rambaut (email addres: )\n_ Jeremy Farrar (email address )\n_ Collins Francis (email address trancis.collins@nih.gov)_ containing the search terms \"Phytogenic\", \"coronavirus\", \"Wuhan\", and \"GISAID\" for the period 15 December 2019 to 15 June 2020.\n\n[Andrew Rambaut]\n\n| can confidently predict that the number of emails containing the words - “Phytogenic”, “coronavirus”, “Wuhan”, _and_ “GISAID” is zero.\n\n[Andrew Rambaut]\n\nIgnoring the spelling of ‘phytogenic’ this is amateur stuff - what useless keywords. [Eddie Holmes]\n\nApparently my Uni people corrected ‘phytogenic’ to 'phylogenetic'\n[Andrew Rambaut]\nWhen they say ‘and’ do they actually mean ‘or’?\n[Eddie Holmes]\nI guess or.\n[Andrew Rambaut]\n\nGoing back to this channel for this but this stuff about the DARPA proposal makes me even more angry about the DT letter (if it is indeed Baric) - he knew how suspicious a FCS would look back then. [Kristian Andersen]\n\nAnd his attacks on me for even suggesting we needed to take a look at this. He’s a two-faced bastard, that’s for sure."
+        },
+        {
+          "page": 9,
+          "text": "Released by Chairman Rand Paul                               SLACK_001213\n[2021-09-21 08:01:59]\n[Kristian Andersen]\n\nIMO we really _do_ need to take a close look at what’s described in this grant and look back at our (now expanded) alignments to see if anything pops up. E.g., Bob mentioned that there are differences in Laos bat vs SC2 when it comes to N-linked glycans, which isn’t particularly reassuring - that’s the kind of work described on page 11.\n\n[2021-09-21 08:05:12]\n[Andrew Rambaut]\nI agree - need to stay on top of this.\n[2021-09-21 08:05:42]\n[Kristian Andersen]\nYes - this can’t (shouldn’t) be dismissed out of hand.\n[2021-09-21 08:06:07]\n[Andrew Rambaut]\n\nIf there is anything suspicious - better that we say it and then address it. If there isn't then we can let it blow over.\n\n[2021-09-21 08:06:40]\n[Kristian Andersen]\nExactly. I suspect it’ll be the latter.\n[2021-09-21 08:08:52]\n[Andrew Rambaut]\n\nMe too. But it really isn't beyond plausibility that someone went ahead and tried some of this stuff. We just need to re-convince ourselves it is coincidence.\n\n[2021-09-21 08:10:14]\n[Kristian Andersen]\n\nCorrect - that’s the problem. There’s a big difference between “the lab was working on bat CoVs” to “the lab was modifying bat CoVs using features we see being unique to SC2\".\n\n[2021-09-21 08:10:33]\n[Andrew Rambaut]\n\nKey question is - would anyone chose to put the FCS we see in SC2 in and put it out of frame.\n\n[2021-09-21 08:11:21]\n[Kristian Andersen]\n\nWould be a very strange way to do it, but not impossible - depending on their cloning strategy.\n\n[2021-09-21 08:12:04]\n[Andrew Rambaut]\n\nIf you wanted to insert an FCS you would pick the AAs you wanted, pick the codons you wanted and then insert it.\n\n[2021-09-21 08:12:46]\n[Andrew Rambaut]\n\nThe alternative is that it was inserted in frame and then mutated to make it look out of frame\n\n[2021-09-21 08:14:19]\n[Kristian Andersen]\n\nAgain, it depends on cloning strategy - if the use restriction enzymes and there would be an easy way to insert an FCS with PCR utilizing REs already present in the sequence, then it could be a way to do it. Not the optimal way, for sure, but sometimes ease trumps perfection.\n\n[2021-09-21 08:16:32]"
+        },
+        {
+          "page": 10,
+          "text": "Released by Chairman Rand Paul                                  SLACK_001214\n[Andrew Rambaut]\n\nWould you pick CGG for example? Would you consider what codon to use for an R or just pick one arbitrarily.\n\n[2021-09-21 08:21:23]\n[Kristian Andersen]\n\nCGG would be an unusual choice IMO - not a ‘optimized’ R and sorta middle-of-the-pack as it comes to usage in human genomes. Very rare, of course, in viruses because it’s a CpG.\n\n[2021-09-21 08:24:03]\n[Andrew Rambaut]\nAnd you have 6 codons to chose from.\n[2021-09-21 08:25:24]\n[Kristian Andersen]\n\nCorrect. Key here too is that if you were to ‘optimize’ the FCS sequence (as is commonly done for these types of experiments) you would _not_ end up with the FCS sequence we see, including the CGG codons. But again, it doesn’t really tell us much.\n\n[2021-09-21 08:26:15]\n[Kristian Andersen]\n\nWhat I think we have to look _very_ closely at are all the specific sites they talk about in the grant and then compare across our alignments - is SC2 unique in those positions compared to, say, the BANAL viruses? Does it flip back to SARS1 at some of these positions, etc.\n\n[2021-09-21 08:26:48]\n[Andrew Rambaut]\nYup.\n[2021-09-21 08:27:39]\n[Kristian Andersen]\n\nI’ll get some of this started later today - it’s important to get the insights irrespective of what it’s going to end up showing.\n\n[2021-09-21 08:28:55]\n[Andrew Rambaut]\n\nWould there be any reason to pick the SARS2 backbone for doing these? Assuming they had the genome sequence way back at the start?\n\n[2021-09-21 08:30:30]\n[Kristian Andersen]\n\nWell, in the grant they specifically talk about *new* viruses - so a SC2 precursor could have been one of those “low risk” viruses they talk about and then they started fiddling with it.\n\n[2021-09-21 08:34:27]\n[Andrew Rambaut]\n\nThey would have selected it from candidates by genome sequencing it. I guess they would have seen an ACE-2 binding RBD and thought that is the one to try an FCS in?\n\n[2021-09-21 08:37:08]\n[Andrew Rambaut]\n\nOr they just were selecting viruses by seeing if they could get any to culture and then worry about genome sequencing?\n\n[2021-09-21 08:48:58]\n[Kristian Andersen]\nThe former - which is the approach they describe in the grant."
+        },
+        {
+          "page": 11,
+          "text": "Released by Chairman Rand Paul                            SLACK_001215\n[2021-09-21 08:49:44]\n[Kristian Andersen]\nCulture is very challenging so I don’t think that approach makes sense.\n[2021-09-21 09:00:15]\n[Kristian Andersen]\nHere’s what I suggest we do:\n\n• Make (spike) alignments with SC1, SARSr-CoVs, RaTG13(+close friends), Pangos, BANAL, SHC014, rs4237, SC2\n\n• Mark ‘key’ sites based on what’s in the grant - @Robert Garry, can you please help highlight the N-linked glycans based on Wuhan Hu-1 coordinates\n\n• Check to see if there’s anything odd between SC2, basal viruses, and SC1\n• Look at e.g., codon usage at those sites if anything stands out\n• Cross-check with how those sites have evolved during the pandemic\n[2021-09-21 09:01:22]\n[Andrew Rambaut]\nAnd stay off email\n[2021-09-21 09:02:00]\n[Andrew Rambaut]\nOr carefully curate some emails for the FOI records\n[2021-09-21 09:07:39]\n[Robert Garry]\nOK I'm on my bit...\n[2021-09-21 09:07:43]\n[Kristian Andersen]\nExactly - let’s dig around a little and then start an email chain.\nI’m in Zoom calls most of the day, but I’ll dive in in the afternoon.\n[2021-09-21 09:09:52]\n[Kristian Andersen]\nActually, let me get started - I just cleared my calendar for the next hour.\n[2021-09-21 09:34:20]\n[Robert Garry]\n\nIs this a good set for the SC1 related viruses - or others (some more civet ones)? [shared file(s): image.png]\n\n[2021-09-21 09:35:11]\n[Kristian Andersen]\nI’m getting (and annotating) the genomes now\n[2021-09-21 09:37:43]\n[Andrew Rambaut]\nOoh.. Can't wait.\n[2021-09-21 09:39:31]\n[Andrew Rambaut]\n\nProbably worth having the full genomes aligned even if we only focus on the close relatives in the spike\n\n[2021-09-21 09:41:18]\n[Kristian Andersen]"
+        },
+        {
+          "page": 12,
+          "text": "Released by Chairman Rand Paul                           SLACK_001216\n\nYup - I’m getting all the full length genomes first and then we can cut alignments out from there. Getting them annotated too - future Kristian will thank present Kristian.\n\n[2021-09-21 11:09:02]\n[Kristian Andersen]\n\nAlright, first attempt at an annotated alignment with relevant sequences. Am I missing anything? Any other sequences mentioned in the grant I should include?\n\n@Robert Garry, once I have the coordinates of the N-linked glycs I’ll include those in the alignment as well. Once we have all of those annotated, I’ll create Spike alignments, including AA and NT versions. [shared file(s): 2021.09.21_alignment-full.geneious]\n\n[2021-09-21 11:45:41]\n[Robert Garry]\nexcellent!\n[2021-09-21 13:59:31]\n[Eddie Holmes]\n\nWhat also annoys me is that Peter should have seen this coming and it is worse than he was suggesting a few days ago. He’s a jackass. We still have no evidence for SC2 in that lab and they must have sequenced it first. But it is very striking that a bat-derived CoV with an FCS turns up in a city that was on a grant proposing to muck around with FCSs in bat-derived CoVs.\n\n[2021-09-21 14:00:43]\n[Eddie Holmes]\nI might see if I can talk to Linfa about it.\n[2021-09-21 15:25:59]\n[Kristian Andersen]\n\nGetting Linfa’s take on this would be great - he’s on the grant too and he also hasn’t mentioned anything about this.\n\n[2021-09-21 15:27:37]\n[Eddie Holmes]\nI'll get onto it. I'm also going to have to chat to the intelligence folk.\n[2021-09-21 16:02:14]\n[Robert Garry]\n\nSome of the most valuable info is going to come from sorting out the parallels btwn SC1 and SC2. It's ironic that two KEY pieces surfaced in the past few weeks- the hubel civet viruses and the BANAL bat viruses. With SC1 and a little elbow grease you'll see the adaptions from bat to civet to human and then human to human. With SC2 we'll have all the same genomes except the intermediate host (and I think a good assumption that there is one). In both SC1 and SC2 you've got highly similar N-glycan changes in the NTD followed by very similar and specific RBD changes. It's possible the NTD changes opened the door for the RBD changes. Put the FCS aside - nobody did these previously undiagnosed NTD and RBD changes by design.\n\n[2021-09-21 16:05:51]\n[Kristian Andersen]\n\nYup, all important points Bob. As for the glycans - do you have the coordinates?\n\n[2021-09-21 16:06:11]\n[Kristian Andersen]\n\nI’m done with my Zoom calls so I’ll focus on this for the rest of the day/night.\n\n[2021-09-21 16:24:57]\n[Robert Garry]\nFor SC2 to laos bat 52 its N 30, 74 and 370."
+        },
+        {
+          "page": 13,
+          "text": "Released by Chairman Rand Paul                          SLACK_001217\n[2021-09-21 16:25:21]\n[Robert Garry]\nSC1 coming\n[2021-09-21 16:37:56]\n[Eddie Holmes]\nI'd love to know what a 'human specific furin cleavage site' is.\n[2021-09-21 16:48:28]\n[Kristian Andersen]\nIt’s not “PRRAR”, that’s for sure.\n[2021-09-21 16:48:58]\n[Kristian Andersen]\n\n@Robert Garry - I’m using NetNGlyc and since N-linked glycans are easy to predict I think I have what I need\n\n[2021-09-21 16:51:41]\n[Robert Garry]\nfor sc1 the ones I have my eye on are N 29, 73 and maybe 227\n[2021-09-21 16:52:49]\n[Robert Garry]\nvariable with close bat viruses like KY417150\n[2021-09-21 17:14:25]\n[Kristian Andersen]\n\n@Robert Garry what are the key N-linked sites for the DC-SIGN/L-SIGN stuff? I have my eye focused on residue 370 in SC2 (357 in SC1) since that is a FULLY conserved N-linked glycan across _all_ sarbecos, _except_ in SC2 because residue 372 changes from a fully conserved T to an A (via a single A&gt;G transition in the first codon position).\n\nIn the RBD there are three N-linked glycans in SC2/BANAL, so two are conserved, one is not.\n\n[2021-09-21 17:19:19]\n[Kristian Andersen]\nWe have _some_ information about what this particular residue does in SC2:\nhttps://pubmed.ncbi.nlm.nih.gov/34289344/\n[2021-09-21 18:24:13]\n[Eddie Holmes]\n\nMHV has RRAR. FCoV has PRRAR. Would they have used the FCS's from these (although different codons)? I note that these viruses been used by groups in Wuhan in a different context:\n\n[2021-09-21 18:24:44]\n[Eddie Holmes]\nshared file(s): JVI.00948-15.pdf\n[2021-09-22 14:05:51]\n[Andrew Rambaut]\n\nI think we that maybe we could have a chat tomorrow about the Baric/Daszak shitshow? I would just like to discuss what our strategy should be so we don’t get associated with these fuckers.\n\n[2021-09-22 14:11:56]\n[Kristian Andersen]\n\nYeah, I think that would be good - we can’t ignore this and I also need to get something back to Tony’s team at NIH."
+        },
+        {
+          "page": 14,
+          "text": "Released by Chairman Rand Paul                    SLACK_001218\n[2021-09-22 14:13:05]\n[Kristian Andersen]\n\nToo early Sydney time? [shared file(s): Screen Shot 2021-09-22 at 14.12.46.png]\n\n[2021-09-22 14:13:22]\n[Andrew Rambaut]\n\nI was just starting to have fun again looking at Laotian bat viruses…\n\n[2021-09-22 14:13:45]\n[Andrew Rambaut]\nI can do later if needed.\n[2021-09-22 14:15:02]\n[Kristian Andersen]\n\nYeah, me too - and I think those viruses are incredibly important.\n\nHow about tomorrow half an hour later?\n[2021-09-22 14:15:57]\n[Andrew Rambaut]\nGood for me. Will let Eddie say what suits him.\n[2021-09-22 14:35:58]\n[Kristian Andersen]\n\n@Eddie Holmes @Robert Garry - would tomorrow 7am/2pm/4pm/9:30pm work for you?\n\n[2021-09-22 14:39:17]\n[Eddie Holmes]\nYes, I can probably make 7 am. 10 pm Edinburgh I think?\n[2021-09-22 14:41:13]\n[Robert Garry]\njust let me know when central time\n[2021-09-22 14:41:38]\n[Kristian Andersen]\nYeah, 10pm Edinburgh - 4pm central :wink:\n[2021-09-22 14:41:46]\n[Kristian Andersen]\nI’ll email a Zoom invite.\n[2021-09-22 14:42:48]\n[Kristian Andersen]\nEmailed invites.\n[2021-09-22 14:51:14]\n[Robert Garry]\nall good\n[2021-09-22 14:54:24]\n[Eddie Holmes]\nGreat meeting title\n[2021-09-23 12:35:38]"
+        },
+        {
+          "page": 15,
+          "text": "Released by Chairman Rand Paul                                 SLACK_001219\n[Kristian Andersen]\n\nShould we invite Joel and/or Mike on the call we have in 1.5hrs? We had a quick chat about the grant on another call this morning and Mike has that upcoming Science debate.\n\n[2021-09-23 12:48:22]\n[Eddie Holmes]\nNo\n[2021-09-23 12:50:00]\n[Eddie Holmes]\nThey can be talked to separately.\n[2021-09-23 12:50:00]\n[Kristian Andersen]\nAll good\n[2021-09-23 13:10:48]\n[Robert Garry]\n\nThe Dean just called me to his office to fix somebody's crisis - I told him I had 20 minutes, but possible I'll be 5 minutes late. Please start without me.\n\n[2021-09-23 16:26:28]\n[Kristian Andersen]\n\nAlignments [shared file(s): 2021.09.21_alignment-spike-aa.geneious, 2021.09.21_alignment-spike.geneious]\n\n[2021-09-23 16:31:22]\n[Andrew Rambaut]\nhttps://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=112880\n[2021-09-23 16:32:08]\n[Andrew Rambaut]\nThis document:\n\nhttps://docs.house.gov/meetings/SY/SY21/20210714/112880/HHRG-117-SY21-Bio-RelmanD-20210714.pdf\n\nAuthors: David [shared file(s): image.png]\n[2021-09-23 16:32:19]\n[Andrew Rambaut]\nMacOs Version 11.4\n[2021-09-23 16:32:52]\n[Andrew Rambaut]\nFrom earlier this year - so probably not Relman then.\n[2021-09-23 16:35:13]\n[Andrew Rambaut]\n\nJesse’s CV https://brotmanbaty.org/wp-content/uploads/2019/12/BLOOM-JESSE-CV.pdf [shared file(s): BLOOM-JESSE-CV.pdf]\n\n[2021-09-23 16:35:29]\n[Andrew Rambaut]\nMust be at least 2018\n[2021-09-23 16:35:46]\n[Andrew Rambaut]"
+        }
+      ]
+    },
+    {
       "slug": "2026-06-05_nih-monkeypox-warnings",
       "date": "2026-06-05",
       "dateDisplay": "June 5, 2026",

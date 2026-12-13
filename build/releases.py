@@ -315,4 +315,102 @@ RELEASES = [
         ],
         "exhibits": [],
     },
+
+    # --- Jul 21, 2026 — Proximal Origin Slack messages, AM release (continuous)
+    # NEUTRALIZED from the private manifest (narrative headlines rewritten to
+    # attributed description; evidentiary quotes kept, profanity not amplified
+    # in headlines/labels).
+    {
+        "slug": "2026-07-21_proximal-origin-slack-am",
+        "date": "2026-07-21",
+        "date_display": "July 21, 2026",
+        "title": "Slack Messages Among the Proximal Origin Authors (Morning Release)",
+        "event": "COVID-19 origins investigation",
+        "summary": (
+            "Internal Slack messages among the authors of the March 2020 paper \"The Proximal Origin "
+            "of SARS-CoV-2,\" released by the Committee. The 2020–2021 messages discuss the authors' "
+            "confidence in the paper's conclusions and their reactions to the DARPA DEFUSE proposal. "
+            "The messages are reproduced below; the full set is on paul.senate.gov."
+        ),
+        "source_url": "https://www.paul.senate.gov/slack-drop-am/",
+        "source_pdf": "2026.07.21_Proximal-Origin-Slack-AM.pdf",
+        "source_pdf_url": None,
+        "kind": "continuous",
+        "section": "fauci",
+        "has_page_images": False,
+        "link_only": False,
+        "claims": [
+            {
+                "id": "slackam-c1", "number": 1,
+                "headline": "In June 2020, two authors privately exchanged bat-vs-lab origin estimates ranging up to 30% lab.",
+                "body": (
+                    "In June 2020 — months after the paper stated that a laboratory-based scenario was not "
+                    "\"plausible\" — Andersen and Holmes exchanged private confidence estimates for a bat versus "
+                    "lab origin. Andersen assessed 70/30 bat/lab; Holmes put it at 80/20, then 90/10. These private "
+                    "estimates differed from the paper's published conclusion."
+                ),
+                "facts": [
+                    {"text": "Andersen assessed 70/30 bat/lab; Holmes put it at 80/20, then 90/10 — months after the paper stated a lab origin was not plausible.", "cites": ["slackam-h1"]},
+                ],
+            },
+            {
+                "id": "slackam-c2", "number": 2,
+                "headline": "Andersen expressed reduced confidence in the paper's central claims.",
+                "body": (
+                    "In June 2020, Andersen wrote: \"Our paper was pretty strong in saying 'there's no way', but I "
+                    "have less confidence in that statement at this stage.\" After German scientists built a "
+                    "reverse-genetics system for SARS-CoV-2 in under two weeks, Andersen wrote \"clearly it's not "
+                    "that hard.\" He also wrote that the paper had described bat-coronavirus culturing as occurring "
+                    "'all of the world' but that \"that isn't true — it has exclusively been going on at WIV.\""
+                ),
+                "facts": [
+                    {"text": "Andersen: \"Our paper was pretty strong in saying 'there's no way', but I have less confidence in that statement at this stage.\"", "cites": ["slackam-h2"]},
+                    {"text": "Andersen wrote \"clearly it's not that hard\" after a reverse-genetics system was built for SARS-CoV-2 in under two weeks.", "cites": ["slackam-h3"]},
+                    {"text": "Andersen wrote that the paper's statement that bat-CoV culturing occurred 'all of the world' \"isn't true — it has exclusively been going on at WIV.\"", "cites": ["slackam-h4"]},
+                ],
+            },
+            {
+                "id": "slackam-c3", "number": 3,
+                "headline": "After the DARPA DEFUSE proposal surfaced, the authors revisited the lab-origin possibility.",
+                "body": (
+                    "When the DEFUSE proposal surfaced in September 2021, the authors discussed its overlap with "
+                    "SARS-CoV-2's furin cleavage site. Andrew Rambaut wrote: \"it really isn't beyond plausibility "
+                    "that someone went ahead and tried some of this stuff. We just need to re-convince ourselves it "
+                    "is coincidence.\" Andersen replied: \"that's the problem. There's a big difference between 'the "
+                    "lab was working on bat CoVs' to 'the lab was modifying bat CoVs using features we see being "
+                    "unique to SC2.'\""
+                ),
+                "facts": [
+                    {"text": "Rambaut: \"it really isn't beyond plausibility that someone went ahead and tried some of this stuff. We just need to re-convince ourselves it is coincidence.\"", "cites": ["slackam-h5"]},
+                    {"text": "Andersen: \"There's a big difference between 'the lab was working on bat CoVs' to 'the lab was modifying bat CoVs using features we see being unique to SC2.'\"", "cites": ["slackam-h5"]},
+                ],
+            },
+            {
+                "id": "slackam-c4", "number": 4,
+                "headline": "The authors discussed the discoverability of their communications and distancing from the DEFUSE team.",
+                "body": (
+                    "As the authors reopened their analysis after the DEFUSE leak, they discussed whether their own "
+                    "communications were discoverable. Rambaut wrote \"And stay off email,\" then \"Or carefully "
+                    "curate some emails for the FOI records.\" He proposed a call to discuss strategy so that they "
+                    "would not \"get associated with\" the Baric/Daszak matter. Andersen added: \"I also need to get "
+                    "something back to Tony's team at NIH.\""
+                ),
+                "facts": [
+                    {"text": "Rambaut: \"And stay off email\" then \"Or carefully curate some emails for the FOI records.\"", "cites": ["slackam-h6"]},
+                    {"text": "Rambaut proposed a strategy call about not being \"associated with\" the Baric/Daszak matter.", "cites": ["slackam-h7"]},
+                    {"text": "Andersen: \"I also need to get something back to Tony's team at NIH.\"", "cites": ["slackam-h7"]},
+                ],
+            },
+        ],
+        "highlights": [
+            {"id": "slackam-h1", "label": "Andersen 70/30, Holmes 80/20 then 90/10 bat/lab confidence estimates (June 2020)", "pages": [7, 7]},
+            {"id": "slackam-h2", "label": "Andersen: \"I have less confidence in that statement at this stage\"", "pages": [3, 3]},
+            {"id": "slackam-h3", "label": "Andersen: \"clearly it's not that hard\" (reverse-genetics system built in under two weeks)", "pages": [6, 6]},
+            {"id": "slackam-h4", "label": "Andersen on bat-CoV culturing: \"it has exclusively been going on at WIV\"", "pages": [5, 5]},
+            {"id": "slackam-h5", "label": "Rambaut and Andersen on the DEFUSE overlap with SARS-CoV-2 features", "pages": [9, 9]},
+            {"id": "slackam-h6", "label": "Rambaut: \"And stay off email\" / \"carefully curate some emails for the FOI records\"", "pages": [11, 11]},
+            {"id": "slackam-h7", "label": "Rambaut: strategy call about the Baric/Daszak matter; Andersen: \"get something back to Tony's team at NIH\"", "pages": [13, 13]},
+        ],
+        "exhibits": [],
+    },
 ]

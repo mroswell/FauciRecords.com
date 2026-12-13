@@ -50,6 +50,14 @@ for (const r of data.releases) {
       { title: ex.title, type: "Document", release: relLabel });
   }
 
+  // Continuous document full text (whole-document OCR).
+  if (Array.isArray(r.document) && r.document.length) {
+    const body = r.document.map((pg) => pg.text).join(" ");
+    await add(`release.html?id=${encodeURIComponent(r.slug)}`,
+      `${r.title} ${body}`,
+      { title: `${r.title} — document`, type: "Document", release: relLabel });
+  }
+
   // Deposition transcript (one record for the whole transcript).
   if (r.kind === "transcript" && Array.isArray(r.transcript)) {
     const body = r.transcript.map((pg) => {
