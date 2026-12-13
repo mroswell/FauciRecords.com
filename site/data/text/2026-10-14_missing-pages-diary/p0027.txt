@@ -1,0 +1,41 @@
+From a purely immunological standpoint, I do not believe that the CDC approach is well-
+founded. I believe that most immunologists will agree with me. I will provide a more detailed
+response later since I am tied up right now. Then, it might be a good idea for Rochelle and I to
+chat or even better for me and some of the NIH CMEs speak with Rochelle and some of the CDC
+SMEs. I will keep an entirely open mind on this. We just need to make sure that we keep
+these in good faith discussions among us.
+
+From: Kessler, David (HHS/IOS)
+Sent: Saturday, January 15, 2022 3:09 PM
+To: Walensky, Rochelle (CDC/OD)                     Murthy, Vivek (HHS/OASH)
+                            Fauci, Anthony (NIH/NIAID) [E] <afauci@niaid.nih.gov>
+Cc: Cha, Stephen (HHS/IOS)
+Subject: RE: Timing of vaccination post infection
+
+Does this make sense from a immunological perspective?
+
+From: Walensky, Rochelle (CDC/OD)
+Sent: Saturday, January 15, 2022 2:39 PM
+To: Murthy, Vivek (HHS/OASH)                              Fauci, Anthony (NIH/NIAID) [E]
+<afauci@niaid.nih.gov>; Kessler, David (HHS/IOS)
+Cc: Cha, Stephen (HHS/IOS)
+Subject: RE: Timing of vaccination post infection
+
+Good afternoon, all,
+
+Thank you for the feedback.
+
+Since our initial discussion last weekend, the CDC SMEs have evaluated available information and their
+scientific recommendation is to leave the guidance as is at this time.
+
+The rationale for this includes:
+
+    •   People with known current SARS-CoV-2 infection should defer vaccination at least until recovery
+        from the acute illness (if symptoms were present) has been achieved and criteria to discontinue
+        isolation have been met.
+    •   Current evidence demonstrates a robust immune response to vaccination after infection, but
+        information about whether and how the amount time since infection affects the immune
+        response to vaccination is lacking.
+    •   This recommendation for vaccination applies to people who experience SARS-CoV-2 infection
+        before receiving any vaccine dose and to those who experience SARS-CoV-2 infection after the
+        first dose of a COVID-19 vaccine, but before receipt of subsequent doses.

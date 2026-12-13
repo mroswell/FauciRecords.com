@@ -112,7 +112,8 @@ def _load_transcript(slug):
     return out
 
 
-FULL_DOC_MAX = 80     # releases <= this many pages show full document text
+FULL_DOC_MAX = 80     # releases with claims/passages <= this many pages show full text
+ARCHIVE_DOC_MAX = 200  # claim-less archive releases show full text up to this size
 EXCERPT_CAP = 6000    # max chars of OCR excerpt stored per cited passage
 
 
@@ -206,9 +207,14 @@ def _assemble_releases(aug29_exhibits):
         elif not r.get("link_only") and r["slug"] != AUG29_SLUG:
             pages_map = _load_pages_map(r["slug"])
             if pages_map:
-                has_doc = max(pages_map) <= FULL_DOC_MAX
-                item["passages"] = _passages(r, pages_map, with_excerpt=not has_doc)
-                if has_doc:
+                n = max(pages_map)
+                has_cites = bool(r.get("exhibits") or r.get("highlights"))
+                # Claim-less, passage-less archives show their document up to a
+                # larger cap (it's the only content); otherwise the smaller cap.
+                cap = FULL_DOC_MAX if (has_cites or claims) else ARCHIVE_DOC_MAX
+                show_doc = n <= cap
+                item["passages"] = _passages(r, pages_map, with_excerpt=not show_doc) if has_cites else []
+                if show_doc:
                     item["document"] = _document(pages_map)
         out.append(item)
     return out

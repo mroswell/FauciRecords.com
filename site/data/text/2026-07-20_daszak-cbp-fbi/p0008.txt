@@ -1,0 +1,33 @@
+                                            UNCLASSIFIED//LES
+
+         Disposition Reason
+         1. Remarks:          Referred to         .    FBI requested not to stop subject.   No further
+                              NTC action
+
+    Records
+#        Person Record Name                           Subtype         Record ID Code
+
+1.
+
+2.       PNR
+3.       PNR
+4.       TECS
+
+    Conveyances
+     1. MOT:            Air-Commercial
+
+       Est Departure:       01/12/2021 01:00:00 EST
+       Est Arrival:         01/12/2021 13:15:00 EST
+       Flight No:           704
+       Carrier:             QATAR AIRWAYS (QR)
+       From Port:           John F Kennedy International Airport (JFK)
+       To Port:             Hamad International Airport (DOH)
+       Itinerary Description: John F Kennedy International Airport(JFK)-Hamad International Airport(DOH)
+
+     2. MOT:            Air-Commercial
+
+       Est Departure:   02/04/2021 13:00:00 EST
+       Est Arrival:     02/04/2021 21:30:00 EST
+       Flight No:       945
+
+                                            UNCLASSIFIED//LES

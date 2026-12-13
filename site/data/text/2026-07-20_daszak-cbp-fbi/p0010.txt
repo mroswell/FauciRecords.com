@@ -1,0 +1,28 @@
+                                           UNCLASSIFIED//LES
+
+        Flight No:       UA 2
+        Carrier:         UNITED AIRLINES (UA)
+        From Port:       Singapore Changi Airport (SIN)
+        To Port:         San Francisco International Airport (SFO)
+        Itinerary        John F Kennedy International Airport(JFK)-Hamad International Airport(DOH);
+        Description:     Hamad International Airport(DOH)-Singapore Changi Airport(SIN); Singapore
+                         Changi Airport(SIN)-San Francisco International Airport(SFO); San Francisco
+                         International Airport(SFO)-Newark Liberty International Airport(EWR)
+
+     8. MOT:             Air-Commercial
+
+        Est Departure:   02/05/2021 13:45:00 EST
+        Est Arrival:     01/01/1970 19:23:00 EST
+        Flight No:       UA 1900
+        Carrier:         UNITED AIRLINES (UA)
+        From Port:       San Francisco International Airport (SFO)
+        To Port:         Newark Liberty International Airport (EWR)
+        Itinerary        John F Kennedy International Airport(JFK)-Hamad International Airport(DOH);
+        Description:     Hamad International Airport(DOH)-Singapore Changi Airport(SIN); Singapore
+                         Changi Airport(SIN)-San Francisco International Airport(SFO); San Francisco
+                         International Airport(SFO)-Newark Liberty International Airport(EWR)
+
+Activity Reason
+     GLOBAL TACTICAL OPERATIONS BRANCH
+
+                                           UNCLASSIFIED//LES
