@@ -57,6 +57,40 @@ def parse_date(s):
     return ("", s)
 
 
+def _noise(line):
+    """True if a line looks like OCR gibberish from a scanned image/photo."""
+    s = line.strip().lstrip(">").strip()
+    if len(s) < 3:
+        return False
+    letters = sum(c.isalpha() for c in s)
+    if letters / max(len(s), 1) < 0.55:
+        return True
+    toks = s.split()
+    if len(toks) >= 5:
+        tiny = sum(1 for t in toks if len(t.strip(".,-'\"|")) <= 2)
+        if tiny / len(toks) > 0.5:
+            return True
+    return False
+
+
+def clean_body(body):
+    """Drop OCR-noise lines (scanned photos/attachments), collapsing a run into
+    a single [image] marker so the message body stays readable."""
+    out, run = [], 0
+    for ln in body.split("\n"):
+        if _noise(ln):
+            run += 1
+            continue
+        if run >= 2:
+            out.append("[image]")
+        run = 0
+        out.append(ln)
+    if run >= 2:
+        out.append("[image]")
+    text = re.sub(r"(\n\s*\[image\]\s*){2,}", "\n[image]", "\n".join(out))
+    return re.sub(r"\n{3,}", "\n\n", text).strip()
+
+
 def load_pages(root, slug):
     """Return list of (page, text) from committed OCR, stamp-stripped."""
     out = []
@@ -102,7 +136,7 @@ def split_messages(pages):
                 if j - a > 12:
                     break
         body_lines = [ln for ln in lines[j:b] if not ORIG.search(ln)]
-        body = re.sub(r"\n{3,}", "\n\n", "\n".join(body_lines)).strip()
+        body = clean_body("\n".join(body_lines))
         iso, disp = parse_date(hdr.get("date") or hdr.get("sent"))
         yield {
             "from": clean_name(hdr.get("from")),
