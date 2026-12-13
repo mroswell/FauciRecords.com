@@ -42,14 +42,32 @@
       (extra || "");
   }
 
-  function renderList(q) {
+  var query = "";
+
+  // Build the inbox chrome (header + search box) ONCE, then only refresh rows —
+  // re-rendering the input on each keystroke was dropping/scrambling characters.
+  function renderInbox() {
     root.innerHTML = "";
     root.appendChild(el("div", null, header(
       '<div class="searchbox mail-search"><span class="icn">⌕</span>' +
-      '<input id="mail-q" type="search" autocomplete="off" placeholder="Search these emails…" value="' + esc(q || "") + '"></div>')));
-
+      '<input id="mail-q" type="search" autocomplete="off" placeholder="Search these emails…" value="' + esc(query) + '"></div>')));
     var list = el("div", "maillist");
-    var ql = (q || "").toLowerCase();
+    list.id = "maillist";
+    root.appendChild(list);
+    var input = document.getElementById("mail-q");
+    input.addEventListener("input", function () {
+      clearTimeout(input._t);
+      input._t = setTimeout(function () { renderRows(input.value); }, 140);
+    });
+    renderRows(query);
+  }
+
+  function renderRows(q) {
+    query = q || "";
+    var list = document.getElementById("maillist");
+    if (!list) return;
+    list.innerHTML = "";
+    var ql = query.toLowerCase();
     var shown = 0;
     data.threads.forEach(function (t, ti) {
       if (ql) {
@@ -62,7 +80,7 @@
       var last = t.messages[t.messages.length - 1];
       var row = el("a", "mailrow");
       row.href = "#t" + ti;
-      row.addEventListener("click", function (e) { e.preventDefault(); openThread(ti, q); });
+      row.addEventListener("click", function (e) { e.preventDefault(); openThread(ti); });
       row.innerHTML =
         '<span class="mailrow__people">' + esc(people) + (t.messages.length > 1 ? ' <span class="mailrow__n">' + t.messages.length + "</span>" : "") + "</span>" +
         '<span class="mailrow__main"><span class="mailrow__subj">' + esc(t.subject) + "</span>" +
@@ -70,18 +88,10 @@
         '<span class="mailrow__date">' + esc(fmtIso(t.lastDate)) + "</span>";
       list.appendChild(row);
     });
-    if (!shown) list.appendChild(el("p", "section__sub", "No messages match “" + esc(q) + "”."));
-    root.appendChild(list);
-
-    var input = document.getElementById("mail-q");
-    input.addEventListener("input", function () {
-      var v = input.value;
-      clearTimeout(input._t);
-      input._t = setTimeout(function () { renderList(v); document.getElementById("mail-q").focus(); }, 150);
-    });
+    if (!shown) list.appendChild(el("p", "section__sub", "No messages match “" + esc(query) + "”."));
   }
 
-  function openThread(ti, q) {
+  function openThread(ti) {
     var t = data.threads[ti];
     root.innerHTML = "";
     var back = el("div", "exhibit-head");
@@ -89,7 +99,7 @@
       '<h1 class="exhibit-title" style="font-size:1.6rem">' + esc(t.subject) + "</h1>" +
       '<p class="exhibit-summary">' + t.messages.length + " message" + (t.messages.length > 1 ? "s" : "") + "</p>";
     root.appendChild(back);
-    document.getElementById("mail-back").addEventListener("click", function (e) { e.preventDefault(); renderList(q); });
+    document.getElementById("mail-back").addEventListener("click", function (e) { e.preventDefault(); renderInbox(); });
 
     var wrap = el("div", "mailthread");
     t.messages.forEach(function (m) {
@@ -117,7 +127,7 @@
       .then(function (d) {
         data = d;
         document.title = data.title + " — The Fauci Records";
-        renderList("");
+        renderInbox();
       })
       .catch(function () {
         root.innerHTML = '<div class="exhibit-head"><a class="backlink" href="index.html">← All releases</a>' +
