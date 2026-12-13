@@ -39,15 +39,8 @@
       (data.note ? '<p class="exhibit-summary">' + esc(data.note) + "</p>" : "") +
       '<div class="exhibit-actions">' +
         '<a class="btn btn--ghost" href="' + esc(data.sourcePdfUrl) + '" target="_blank" rel="noopener">Original PDF ↗</a>' +
-      "</div>" +
-      '<div class="msg-toggle" role="tablist">' +
-        '<button class="btn btn--sm" data-view="reader" aria-pressed="true">Conversation</button>' +
-        '<button class="btn btn--sm btn--ghost" data-view="compare" aria-pressed="false">Compare OCR</button>' +
       "</div>";
     root.appendChild(h);
-    h.querySelectorAll(".msg-toggle button").forEach(function (b) {
-      b.addEventListener("click", function () { setView(b.getAttribute("data-view")); });
-    });
   }
 
   function bubble(m, isTail, isNewGroup) {
@@ -92,45 +85,6 @@
     return wrap;
   }
 
-  function renderCompare() {
-    var wrap = el("div", "compare");
-    var pages = [];
-    data.messages.forEach(function (m) { if (pages.indexOf(m.page) < 0) pages.push(m.page); });
-    var LIMIT = 10, truncated = pages.length > LIMIT;
-    pages = pages.slice(0, LIMIT);
-    if (truncated) wrap.appendChild(el("p", "section__sub", "OCR-quality sample — showing the first " + LIMIT + " pages."));
-    pages.forEach(function (p) {
-      var row = el("div", "compare__row");
-      var mine = data.messages.filter(function (m) { return m.page === p; })
-        .map(function (m) { return '<div class="cmp-msg"><b>' + esc(m.from) + ":</b> " + esc(m.text || "[photo]") + "</div>"; }).join("");
-      row.innerHTML =
-        '<div class="compare__col"><div class="compare__h mono">Page ' + p + " · scan</div>" +
-          '<a href="' + esc(scan(part, p)) + '" target="_blank" rel="noopener"><img class="compare__scan" loading="lazy" src="' + esc(scan(part, p)) + '" alt="Scan of page ' + p + '" onerror="this.style.display=\'none\'"></a></div>' +
-        '<div class="compare__col"><div class="compare__h mono">Raw Tesseract OCR</div><pre class="compare__raw" data-page="' + p + '">loading…</pre></div>' +
-        '<div class="compare__col"><div class="compare__h mono">Vision OCR → messages</div><div class="compare__msgs">' + mine + "</div></div>";
-      wrap.appendChild(row);
-    });
-    // fetch raw tesseract text per page
-    wrap.querySelectorAll(".compare__raw").forEach(function (pre) {
-      var p = pre.getAttribute("data-page");
-      fetch("data/text/" + part + "/p" + pad4(p) + ".txt")
-        .then(function (r) { return r.ok ? r.text() : "[not available]"; })
-        .then(function (t) { pre.textContent = t.trim() || "[blank]"; })
-        .catch(function () { pre.textContent = "[unavailable]"; });
-    });
-    return wrap;
-  }
-
-  var views = {};
-  function setView(name) {
-    Object.keys(views).forEach(function (k) { views[k].style.display = k === name ? "" : "none"; });
-    root.querySelectorAll(".msg-toggle button").forEach(function (b) {
-      var on = b.getAttribute("data-view") === name;
-      b.setAttribute("aria-pressed", on ? "true" : "false");
-      b.classList.toggle("btn--ghost", !on);
-    });
-  }
-
   document.addEventListener("DOMContentLoaded", function () {
     part = getParam("part") || "conrad-texts";
     root = document.getElementById("messages-root");
@@ -140,9 +94,7 @@
         data = d;
         document.title = data.title + " — The Fauci Records";
         renderHeader();
-        views.reader = renderReader(); root.appendChild(views.reader);
-        views.compare = renderCompare(); root.appendChild(views.compare);
-        setView("reader");
+        root.appendChild(renderReader());
       })
       .catch(function () {
         root.innerHTML = '<div class="exhibit-head"><a class="backlink" href="index.html">← All releases</a>' +
