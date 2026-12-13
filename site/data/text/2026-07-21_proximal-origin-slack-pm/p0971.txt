@@ -1,0 +1,56 @@
+                                   Released by Chairman Rand Paul                            SLACK_001185
+[Andrew Rambaut]
+Spreading out to the outlying areas (which includes WIV)
+
+[2021-07-02 09:17:27]
+[Kristian Andersen]
+There are two maps - the “pneumonia” one looks a little different [shared file(s): Screen Shot 2021-07-02 at 9.16.28
+AM.png]
+
+[2021-07-02 09:18:03]
+[Kristian Andersen]
+(which I think is the one I have been going with).
+
+[2021-07-02 09:18:38]
+[Kristian Andersen]
+Here’s a better map where (I think) the districts are shown - I think some of the borders in the WHO map actually
+correspond to rivers. [shared file(s): 20190322090211.png]
+
+[2021-07-02 09:22:59]
+[Andrew Rambaut]
+Yes - that is better - you sent all-cause above (fig 20) but we want fig 21.
+
+[2021-07-02 09:23:57]
+[Kristian Andersen]
+shared file(s): Map-of-the-administrative-divisions-of-Wuhan-city.png
+
+[2021-07-02 09:24:14]
+[Andrew Rambaut]
+Again - we could just reference the WHO report and say that "by week 3, all pneumonia related excess mortality was
+in districts to the north of the river"
+
+[2021-07-02 09:25:00]
+[Kristian Andersen]
+Yeah, that might be easier - if it gets too busy, I think that’s totally sufficient.
+
+[2021-07-02 09:26:39]
+[Andrew Rambaut]
+I think week 3 is only: Dongxihu, Hanyang, Jiang'an, Jianghan
+
+[2021-07-02 09:27:22]
+[Andrew Rambaut]
+By week 5 it is everywhere
+
+[2021-07-02 09:28:14]
+[Andrew Rambaut]
+Perhaps we can highlight those 4 districts in the map and say they were the first to spike in excess mortality
+
+[2021-07-02 09:29:13]
+[Kristian Andersen]
+Yeah, that’d be nice - and yes, I agree it’s those four (although I have it as Dongxihu not Dongzihu)
+
+[2021-07-02 09:29:56]
+[Andrew Rambaut]
+yes - mistyped...
+
+[2021-07-02 09:33:14]

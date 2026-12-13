@@ -1,0 +1,57 @@
+                                  Released by Chairman Rand Paul                                 SLACK_001271
+[2022-01-13 13:45:33]
+[Robert Garry]
+That would have been a good idea - she's a pretty big fan of the Zoonati BTW.
+
+[2022-01-13 13:46:07]
+[Eddie Holmes]
+Will do. I've not even opened the document yet.
+
+[2022-01-13 13:46:43]
+[Kristian Andersen]
+Gus is very interested in understanding the FULL editing history of PO… (and no - I’m not going to answer him…)
+[shared file(s): Screen Shot 2022-01-13 at 1.45.52 PM.png]
+
+[2022-01-13 13:47:14]
+[Kristian Andersen]
+To say that we submitted PO on Feb. 2 - I mean, come on man… Seriously.
+
+[2022-01-13 13:47:21]
+[Andrew Rambaut]
+Looking at the edits on virological - I think we may have posted it privately on the 16th, made a few more tweaks and
+then made it public on the 17th.
+
+[2022-01-13 13:47:51]
+[Andrew Rambaut]
+Which would fit with the internet archive.
+
+[2022-01-13 13:50:18]
+[Kristian Andersen]
+Yeah, I think you might be right that it went online Feb 17 UK time - I can see I started emailing it around at 7am on
+the 17th (MY birthday! Coincidence? I think not….!).
+
+The first one I emailed it to was…. drum roll…… Marc Lipsitch.
+
+[2022-01-13 13:52:47]
+[Kristian Andersen]
+Which is kinda weird actually… Why the heck would I say it was “highly plausible” on Feb 16, when clearly that
+wasn’t my thinking… Probably because our first version still quite seriously considered lab culture. [shared file(s):
+Screen Shot 2022-01-13 at 1.51.29 PM.png]
+
+[2022-01-13 14:03:13]
+[Kristian Andersen]
+Yup, that’s the reason - our first (non-peer reviewed) version is more toned down (it’s actually pretty good). It’s a little
+strange we mention this part though:
+
+_“In theory, it is possible that SARS-CoV-2 acquired the observed RBD mutations site during adaptation to passage
+in cell culture, as has been observed in studies with SARS-CoV5 as well as MERS-CoV”_
+
+We mention the Pangolin CoVs in the paper too, so clearly we must just have failed to connect the two - no, the RBD
+couldn’t have been the result of passage. That realization came with the peer review, so probably the main reason
+why we made our arguments stronger.
+
+Reading through the whole version history of this paper, we really did a good job - it truly is a prime example of how
+science (should) work. Proud of the Proximal Boyz :wink:
+
+[2022-01-13 14:37:14]
+[Kristian Andersen]

@@ -1,0 +1,57 @@
+                                 Released by Chairman Rand Paul                                 SLACK_000305
+[2020-06-30 08:01:43]
+[Andrew Rambaut]
+@Kristian Andersen So is the Scripps paper coming out this week as well?
+
+[2020-06-30 08:02:10]
+[Andrew Rambaut]
+Have you seen the updated Korber one?
+
+[2020-06-30 08:05:53]
+[Kristian Andersen]
+Here’s the final Cell one (confidential). I believe the Scripps one is under review, but not sure what stage it’s at.
+[shared file(s): Cell June25 Final Bette Korber paper.pdf]
+
+[2020-06-30 08:07:39]
+[Kristian Andersen]
+[I have not had time to read the Korber one]
+
+[2020-06-30 15:19:03]
+[Eddie Holmes]
+Absolutely clear that if WHO find nothing nefarious then the US and all the conspiracy theorists will be happy.
+
+[2020-07-01 13:57:29]
+[Kristian Andersen]
+From Bette’s paper “A two-sided Fisher’s exact test compares the counts in the pre-onset period to the counts after
+the two-week delay period and provides a p- value against the null hypothesis that the fraction of D614 vs G614
+sequences did not change”. Really? This got through peer review? @Eddie Holmes, I’m pretty darn sure you must
+have flagged this - that’s not how that test works. Or is she just using this as an inclusion criteria?
+
+[2020-07-01 14:01:27]
+[Andrew Rambaut]
+And counts are just numbers of sequences in gisaid?
+
+[2020-07-01 14:01:58]
+[Kristian Andersen]
+Yes. Solid stuff.
+
+[2020-07-01 14:12:03]
+[Eddie Holmes]
+I said the whole analysis was crap and needed to be redone. I never saw any response to this.
+
+[2020-07-01 14:17:18]
+[Eddie Holmes]
+I submitted my review on June 12th (I only reviewed the revision). Given the speed of all this - and they wanted to
+take a look in 48 hours - it was clear that Cell were going to take it whatever I said. I've not looked at the paper - I
+can't stand to - but I assume they've not made any of the revisions I suggested.
+
+[2020-07-01 14:17:43]
+[Kristian Andersen]
+Okay, finally managed to read the full (updated) paper. The analyses are fucking crap and the statistics a complete
+joke. I’m really surprised this is going through - no way it passed the Eddie smell test
+
+[2020-07-01 14:18:56]
+[Kristian Andersen]
+The only good thing is that they’re not pushing the “it’s transmitting better” narrative. I’m not saying that couldn’t be
+true, all I’m saying is that the data and analyses do not allow for that conclusion. I think Marc might be commenting
+on the paper for NYT… That could be fun.. :wink:

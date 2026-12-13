@@ -1,0 +1,59 @@
+                                     Released by Chairman Rand Paul                              SLACK_000746
+
+_Some_ level of cross-protection would support the notion that SC2 could become just another ccCoV, albeit slightly
+more severe - but less so than e.g., flu.
+
+Dunno.
+
+[2021-02-20 10:19:39]
+[Robert Garry]
+Couple of things that are hopeful in terms of whether some sort of "herd" immunity is going to get us out of this
+mess. 1. Galit's data on OC43 that she showed at last wks conference - prior exposure/existing immunity to OC43
+basically precluded severe disease. 2. new data showing that a vaccination [one dose] on top of a prior infection
+induces a "massive" and "broad" immune response. 3. exposure to B.1.351 does induce good neuts to .1.351 and 4.
+the African experience [good point about India], which I think reflects a near universal blanket immunity to
+"seasonal" CoVs including probably a beta or two we don't yet know about. BUT, I'm the optimistic one.
+
+[2021-02-20 10:25:39]
+[Robert Garry]
+I think a scenario of a yearly vaccination with constant updating [stabilized spike of course] is the most likely
+outcome - and yes it's not the flu so there will a a death toll, so not pretty. Monoclonals (in combo) - again being
+updated could blunt this. ASnd, some hope for a small molecule drug. Universal CoV vaccine - not so hopeful.
+
+[2021-02-20 10:27:00]
+[Andrew Rambaut]
+[thread - ID: 2021-02-20 09:38:56]
+
+@Kristian Andersen Yeah - these are not all likely hypotheses I just want to get everything on table.
+
+[2021-02-20 10:29:11]
+[Kristian Andersen]
+Yup, I agree on all of that - with annual updates and us constantly chasing after the virus (which will become easier
+over time), we’ll be fine. My concern is that most people seem to hope for this scenario on “autopilot”. Basically, we
+have our current vaccines, we’ll get them, and it’ll be a smooth cruise going forward. I’m not so sure.
+
+[2021-02-20 10:29:23]
+[Andrew Rambaut]
+I think I will lay some stuff out there in the B117 paper (which we need to get out quickly because Tulio is being
+annoying). But then I think a nice piece in Science or Nature to bring it all together?
+
+[2021-02-20 10:29:49]
+[Andrew Rambaut]
+Basically - a “what the fuck just happened” piece?
+
+[2021-02-20 10:30:06]
+[Kristian Andersen]
+I think bringing it all together would be really important and helpful to a lot of people - so I’m a yes on that plan.
+
+[2021-02-20 10:31:01]
+[Kristian Andersen]
+[thread - ID: 2021-02-20 10:31:01]
+
+Basically fleshing out a little more _many_ of the points already made in this thread. Maybe we can deploy some AI
+to scan through our text and write the paper for us…
+
+[2021-02-20 10:35:22]
+[Andrew Rambaut]
+Is that what you refer to your grad students as?
+
+[2021-02-20 10:37:04]

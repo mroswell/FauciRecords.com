@@ -1,0 +1,57 @@
+                                   Released by Chairman Rand Paul                          SLACK_001166
+(otherwise, why the heck would they include Table 1…)
+
+[2021-06-20 10:19:50]
+[Kristian Andersen]
+Also, it’s not that they mentioned the BioProject in their paper and then later pulled it - they added it there,
+presumably to later share the data, but then took it down for whatever (likely non-nefarious) reasons. Maybe the IP
+lawyers told them to. Maybe they thought, you know, maybe next time. Maybe they didn’t have full IRB approval to
+share the raw data - who knows.
+
+What I find deeply problematic here actually has to do with the SRA - apparently “deleting” data from the SRA
+doesn’t actually do that. That’s a HUGE issue for many other reasons
+
+[2021-06-20 10:39:19]
+[Kristian Andersen]
+Joel will join us for the call in 20 mins too
+
+[2021-06-20 13:22:25]
+[Robert Garry]
+@Kristian Andersen can we have a brief follow-up? Maybe a new zoom
+
+[2021-06-20 13:22:46]
+[Robert Garry]
+or a call
+
+[2021-06-20 13:24:06]
+[Robert Garry]
+I do think that yes - I see more shit heading towards the fan
+
+[2021-06-20 13:26:39]
+[Kristian Andersen]
+Yeah, let me grab some lunch and ping you with a Zoom in ~30mins if that works?
+
+As to JB’s last point about other things being deleted, I wonder where he got that from… [shared file(s): Screen Shot
+2021-06-20 at 13.20.21.png]
+
+[2021-06-20 13:27:37]
+[Robert Garry]
+4 central great - Jesus - he's full in DRASTIC...
+
+[2021-06-20 13:27:54]
+[Andrew Rambaut]
+Just a thought but perhaps Peter Bogner was pressing the Chinese to not deposit on NCBI?
+
+[2021-06-20 13:28:21]
+[Andrew Rambaut]
+He tried to get Duncan fired for doing that
+
+[2021-06-20 16:41:04]
+[Eddie Holmes]
+What happened? I’m out of town for a few days.
+
+[2021-06-20 16:41:59]
+[Kristian Andersen]
+JB being JB - King of DRASTIC.
+
+[2021-06-20 16:42:53]

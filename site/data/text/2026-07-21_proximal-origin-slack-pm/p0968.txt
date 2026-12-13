@@ -1,0 +1,57 @@
+                                     Released by Chairman Rand Paul                               SLACK_001182
+[2021-06-30 10:42:09]
+[Andrew Rambaut]
+I am thinking for the figure a simple two panel with the tree rooted between A and B and the map with the cases on
+it. We can link them up using colours.
+
+[2021-06-30 10:44:43]
+[Kristian Andersen]
+Sounds good about the figure - keep it simple. Possible to shade the excess deaths on the map too? Issue with
+cases is that people will say there was a sampling bias towards the market.
+
+[2021-06-30 10:46:04]
+[Kristian Andersen]
+[thread - ID: 2021-06-30 10:46:04]
+
+Excess deaths is simple data [shared file(s): Screen Shot 2021-06-23 at 09.59.57.png]
+
+[2021-06-30 13:32:44]
+[Andrew Rambaut]
+Should be able to do something with that.
+
+[2021-06-30 14:14:44]
+[Eddie Holmes]
+I’ve got 2 new authors - Tim Skern and Jemma - who have given proper comments on a PDF. That gave me some
+control.
+
+[2021-06-30 15:55:39]
+[Kristian Andersen]
+I assume no interest? [shared file(s): Author Invitation -- Bulletin of the Atomic Scientists ]
+
+[2021-06-30 16:03:24]
+[Eddie Holmes]
+I think our Nature paper fills that niche
+
+[2021-06-30 16:05:19]
+[Kristian Andersen]
+Yeah. Plus, I want to tell this guy to FUCK OFF!
+
+[2021-06-30 16:06:00]
+[Eddie Holmes]
+Permission granted
+
+[2021-07-01 00:13:21]
+[Andrew Rambaut]
+@Eddie Holmes Would you send a copy to Mike? He is expecting it but I just have my phone at the moment
+
+[2021-07-01 00:41:21]
+[Eddie Holmes]
+Will do shortly.
+
+[2021-07-02 08:29:54]
+[Andrew Rambaut]
+Do we have an editable version of the figures? Do you want me to try to integrate them and style them a bit?
+
+[2021-07-02 08:38:57]
+[Andrew Rambaut]
+[thread - ID: 2021-06-30 10:46:04]

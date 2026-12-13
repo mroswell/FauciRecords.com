@@ -1,0 +1,58 @@
+                                     Released by Chairman Rand Paul                    SLACK_001066
+[Eddie Holmes]
+Yup. It's going to be great.
+
+[2021-05-21 16:33:59]
+[Kristian Andersen]
+[thread - ID: 2021-05-21 16:33:59]
+
+Shi’s viruses - Eddie where’s RmYN05 and those guys from? [shared file(s): Screen Shot 2021-05-21 at 4.33.12
+PM.png]
+
+[2021-05-21 16:34:32]
+[Kristian Andersen]
+Rs7896 is the new one - clade sticking out near the bottom
+
+[2021-05-21 16:36:03]
+[Kristian Andersen]
+~98% identity to those RmYN05-like viruses. Interesting.
+
+[2021-05-21 16:36:28]
+[Eddie Holmes]
+YN = Yunnan
+
+[2021-05-21 16:37:41]
+[Eddie Holmes]
+Rm = Rhinolophus malayanus
+
+[2021-05-21 16:38:59]
+[Eddie Holmes]
+How does the ORF1ab tree look? I usually think that is more informative. The RpYN06 paper has just been
+accepted in Cell.
+
+[2021-05-21 16:39:11]
+[Kristian Andersen]
+shared file(s): 2021.05.21_nucleotide_genome RAxML Tree.nex, 2021.05.21_nucleotide_genome RAxML
+Tree.nex.pdf
+
+[2021-05-21 16:39:20]
+[Kristian Andersen]
+I have a sim plot - lemme share
+
+[2021-05-21 16:40:03]
+[Kristian Andersen]
+ORF1ab similar. Let me make a tree [shared file(s): simplot.pdf]
+
+[2021-05-21 16:40:10]
+[Kristian Andersen]
+(similar to the Rm ones)
+
+[2021-05-21 16:41:15]
+[Kristian Andersen]
+Black line is the new one
+
+[2021-05-21 16:41:26]
+[Andrew Rambaut]
+[thread - ID: 2021-05-21 16:33:59]
+
+@Kristian Andersen What’s this tree? Complete genomes?

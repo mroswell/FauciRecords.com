@@ -1,0 +1,60 @@
+                                     Released by Chairman Rand Paul                              SLACK_000585
+This one only has 484K but spans 4 months and 4 states: [shared file(s): image.png]
+
+[2021-01-09 08:14:12]
+[Andrew Rambaut]
+[thread - ID: 2021-01-09 08:11:00]
+
+@Robert Garry Perhaps it was around the Capitol on Tuesday
+
+[2021-01-09 08:17:22]
+[Robert Garry]
+[thread - ID: 2021-01-09 08:11:00]
+
+@Robert Garry That would be ironic if that likely super-spreader event spreads a new "super" variant.
+
+[2021-01-09 08:21:40]
+[Robert Garry]
+Eaak and Pooh are the ones that worry me the most. I think we're in for a wild ride
+
+[2021-01-09 08:36:13]
+[Andrew Rambaut]
+I am trying to decide if this is a ‘phase-change’ in the evolution of the virus (i.e., driven by standing immunity) or is it
+just that now there are simple enough cases that these combinations (of previously individual mutations) are starting
+to appear together and so the synergies are apparent.
+
+[2021-01-09 08:56:54]
+[Robert Garry]
+I would not rule out that some of the Pooh-related mutations are immune driven as well - some of the christmas card
+mutations near the FCS could well be epitopes.
+https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0238089
+
+[2021-01-09 09:14:41]
+[Robert Garry]
+I wouldn't rule-out a phase change. The UK and ZA variants feel like some nonlinear processes occurring. Epistasis
+is a real thing. Did Doug somehow open the floodgates enabling Nelly, Eeek and Pooh and multiple combinations?
+On the "up" side it seems to me that at least that a pattern of hotspots for mutations (Xmas card) are starting to
+emerge. New sampling of the combos as you document above does seem like an ongoing and perhaps accelerating
+process. Looking ahead I worry about the fertile ground of Africa which has been largely spared being more
+susceptible to a Phase II variant.
+
+[2021-01-09 10:11:17]
+[Kristian Andersen]
+&gt; I am trying to decide if this is a ‘phase-change’ in the evolution of the virus (i.e., driven by standing immunity)
+I have been wondering about this myself - definitely feels like it. The areas where we have seen these popping up
+have had a lot of COVID-19 going around, so a fair bit of standing immunity. I absolutely hope not though - it’s a
+pretty scary thought and I have no idea how driving vaccines into a raging pandemic will change that landscape.
+
+&gt; Pooh - love it :wink:. Bob, how does the RRRAR affect the predicted O-Glyc? Presumably knock out one of the
+predicted sites?
+And just to get back to a question we talked about a couple of days ago - (a) might E484K just be overall better at
+evading immunity or is it just that it (b) changes an important epitope? I have been thinking about this a lot… I had
+been leaning towards the former, but now I’m getting increasingly concerned it’s the latter. Mostly based on this
+paper: https://www.biorxiv.org/content/10.1101/2021.01.06.425392v2.full.pdf. Is it possible that the combo of Doug,
+Eeek, and Nelly simply leads to a virus that have such a high affinity for ACE2 that the spike-ACE2 interaction more
+effectively outcompetes spike-NAb binding? Not inconceivable - I mean, take a look at the difference in binding
+affinity here: [shared file(s): Screen Shot 2021-01-09 at 10.01.04 AM.png]
+
+[2021-01-09 10:12:10]
+[Kristian Andersen]
+We’re talking orders of magnitude difference in binding affinity - that’s not nothing….

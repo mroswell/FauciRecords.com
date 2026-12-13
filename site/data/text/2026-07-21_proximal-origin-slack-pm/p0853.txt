@@ -1,0 +1,58 @@
+                                     Released by Chairman Rand Paul                         SLACK_001067
+[2021-05-21 16:42:08]
+[Kristian Andersen]
+[thread - ID: 2021-05-21 16:33:59]
+
+@Kristian Andersen Yeah
+
+[2021-05-21 16:42:47]
+[Kristian Andersen]
+[thread - ID: 2021-05-21 16:33:59]
+
+@Kristian Andersen Here’s a nicely formatted/annotated alignment [shared file(s):
+2021.05.21_nucleotide_genome.geneious]
+
+[2021-05-21 16:43:26]
+[Eddie Holmes]
+Thanks!
+
+[2021-05-21 16:43:29]
+[Andrew Rambaut]
+Sorry - it is too late for simplots and recombination. Will take a look tomorrow
+
+[2021-05-21 16:43:47]
+[Kristian Andersen]
+No kidding. Good night!
+
+[2021-05-21 16:44:10]
+[Kristian Andersen]
+(I shared the full alignment in the thread - so you have that for tomorrow. All CDS annotated)
+
+[2021-05-21 16:44:45]
+[Eddie Holmes]
+Hope the bioRxiv post goes up soon :bomb:
+
+[2021-05-21 16:44:55]
+[Kristian Andersen]
+COME ON ALREADY!!
+
+[2021-05-21 16:47:09]
+[Andrew Rambaut]
+Post the good tweets here for reading over coffee…
+
+[2021-05-21 16:48:04]
+[Kristian Andersen]
+N/A
+
+[2021-05-21 16:48:29]
+[Kristian Andersen]
+Spike and ORF1ab trees - note these are midpoint rooted, because I have no idea how to root these guys. [shared
+file(s): 2021.05.21_nucleotide_Spike RAxML Tree.nex.pdf, 2021.05.21_nucleotide_Spike RAxML Tree.nex,
+2021.05.21_nucleotide_ORF1ab RAxML Tree.nex.pdf, 2021.05.21_nucleotide_ORF1ab RAxML Tree.nex]
+
+[2021-05-21 16:49:22]
+[Kristian Andersen]
+Paper is online - https://www.biorxiv.org/content/10.1101/2021.05.21.445091v1
+
+[2021-05-21 16:50:48]
+[Eddie Holmes]

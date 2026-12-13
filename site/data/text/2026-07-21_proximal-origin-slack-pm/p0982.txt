@@ -1,0 +1,56 @@
+                                  Released by Chairman Rand Paul                                  SLACK_001196
+[Robert Garry]
+I think this is the one [shared file(s): Wuhan combined v4.ai]
+
+[2021-07-15 07:08:51]
+[Andrew Rambaut]
+Are you happy with the locations in that version?
+
+[2021-07-15 07:22:18]
+[Andrew Rambaut]
+Here is a version with each set in layers. If we can use that to get the points right, then it will be easy to build the full
+figure [shared file(s): map.ai]
+
+[2021-07-15 07:37:18]
+[Andrew Rambaut]
+I haven't got perfect alignment but here is the map overlaid on the maps from the Annex. Definitely some tweaks we
+could make I think. [shared file(s): image.png]
+
+[2021-07-15 07:37:57]
+[Andrew Rambaut]
+Here is the Illustrator version of the above. [shared file(s): map.ai]
+
+[2021-07-15 07:39:22]
+[Andrew Rambaut]
+All the different panels from Fig 17 on page 156 are there. I also put in the other figure which shows which are
+market related.
+
+[2021-07-15 07:40:10]
+[Andrew Rambaut]
+Once we get this aligned, we can remake the full figure. We can also release this as our 'raw' data.
+
+[2021-07-15 07:49:33]
+[Robert Garry]
+Looks good and releasing this as raw data a good idea. A few need to be nudged, especially the lowest blue dot
+nearest to WIV and several of the green ones slightly. Also need to note that some dots outside of Wuhan proper
+are not shown.
+
+[2021-07-15 07:58:41]
+[Andrew Rambaut]
+I can't believe how bad those maps are - deliberately perhaps?
+
+[2021-07-15 07:58:49]
+[Andrew Rambaut]
+(I mean the ones in the report)
+
+[2021-07-15 08:00:45]
+[Robert Garry]
+Ours may not be perfect, but at least they are readable.
+
+[2021-07-15 08:00:50]
+[Andrew Rambaut]
+Is the market location from the WHO report map too? It and the first two cases may be a little bit off...
+
+[2021-07-15 08:00:54]
+[Andrew Rambaut]
+shared file(s): image.png

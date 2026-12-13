@@ -1,0 +1,56 @@
+                                  Released by Chairman Rand Paul                                SLACK_001184
+Yeah, I think if we have the borders of those neighborhoods, then they could just be filled in
+
+[2021-07-02 08:49:29]
+[Andrew Rambaut]
+I just mean trying to pick out those border on the little maps - some shapes that don't easily match
+
+[2021-07-02 08:50:47]
+[Kristian Andersen]
+Yeah, I’m wondering if there’s a vector of whatever map it is WHO used. Lemme dig a little..
+
+[2021-07-02 08:53:33]
+[Andrew Rambaut]
+https://els-jbs-prod-cdn.jbs.elsevierhealth.com/cms/attachment/5f763a8e-f8b4-4770-bab6-1f54fdcf8259/gr3.jpg
+[shared file(s): image.png]
+
+[2021-07-02 08:53:49]
+[Andrew Rambaut]
+This one seems to fit a bit better
+
+[2021-07-02 08:55:08]
+[Kristian Andersen]
+Somewhat - but still some inconsistency.
+
+[2021-07-02 08:58:09]
+[Kristian Andersen]
+Friggin’ impossible!
+
+[2021-07-02 08:59:38]
+[Andrew Rambaut]
+Leave it - not worth it for the marginal point it would make. If we wanted to we could just cite the fact.
+
+[2021-07-02 09:03:23]
+[Andrew Rambaut]
+Just say there was no excess deaths due to pneumonia or all-causes in JX in January?
+
+[2021-07-02 09:10:45]
+[Kristian Andersen]
+I think the key point is that those excess deaths first cluster North of the river and then moves South - like the cases
+(cases have a sampling bias, excess deaths do not).
+
+We have a postdoc at our center who’s from Wuhan - let me just try to ping him
+
+[2021-07-02 09:13:58]
+[Andrew Rambaut]
+Not sure they show that: [shared file(s): image.png]
+
+[2021-07-02 09:14:34]
+[Andrew Rambaut]
+Nothing in Week2, Week 3 has both sides of the river.
+
+[2021-07-02 09:14:45]
+[Andrew Rambaut]
+But it is all Central Districts
+
+[2021-07-02 09:15:07]

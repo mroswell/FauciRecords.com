@@ -1,0 +1,56 @@
+                                   Released by Chairman Rand Paul                           SLACK_001174
+Yes, probably DRASTIC. I’ll check full headers when I get home.
+
+[2021-06-21 21:53:21]
+[Kristian Andersen]
+E.g., here’s what an email from you to me looks like showing the full headers [shared file(s): Original Message.pdf]
+
+[2021-06-21 21:54:12]
+[Eddie Holmes]
+Great, thanks! I’ll check in a while and let you know.
+
+[2021-06-21 23:15:35]
+[Andrew Rambaut]
+Wow - just saw this. Can’t trust anything.
+
+[2021-06-21 23:16:27]
+[Andrew Rambaut]
+Post the full headers - let’s see what stuff we can see… go Drastic on them.
+
+[2021-06-21 23:16:45]
+[Eddie Holmes]
+Full header... [shared file(s): zlshi.pdf]
+
+[2021-06-21 23:19:34]
+[Andrew Rambaut]
+Hmm. Nothing.
+
+[2021-06-21 23:20:49]
+[Eddie Holmes]
+It says lshi               designates                    as permitted sender and that is from Hong Kong
+
+[2021-06-21 23:21:32]
+[Eddie Holmes]
+Tencent cloud computing
+
+[2021-06-21 23:22:32]
+[Andrew Rambaut]
+https://www.whois.com/whois/qq.com
+
+[2021-06-21 23:23:22]
+[Andrew Rambaut]
+This is fun… I see why they enjoy it… [shared file(s): image.png]
+
+[2021-06-21 23:28:24]
+[Andrew Rambaut]
+Sadly ‘qq’ is just an internet portal: https://en.wikipedia.org/wiki/Tencent_QQ
+
+[2021-06-21 23:29:05]
+[Andrew Rambaut]
+I.e., where you might go to create a private email address.
+
+[2021-06-21 23:29:05]
+[Eddie Holmes]
+So, no clues then.
+
+[2021-06-21 23:29:31]

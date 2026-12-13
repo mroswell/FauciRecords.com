@@ -1,0 +1,57 @@
+                                  Released by Chairman Rand Paul                              SLACK_000755
+[2021-02-22 12:33:28]
+[Robert Garry]
+Hilarious!
+
+[2021-02-22 12:35:34]
+[Robert Garry]
+An editor with a sense of humor...
+
+[2021-02-22 13:26:06]
+[Kristian Andersen]
+Haha, _we_ should sign him up.
+
+[2021-02-22 13:29:00]
+[Kristian Andersen]
+Speaking of which - here’s Charles’ paper on the “California” variant…. (I asked for our group to be taken off - I’m
+concerned about the robustness of some of the analyses/conclusions to say the least). [shared file(s):
+L452R-variant-manuscript-ver4.pdf]
+
+[2021-02-22 13:52:58]
+[Andrew Rambaut]
+I don’t believe that ‘variant’ is doing anything special.
+
+[2021-02-22 13:54:28]
+[Robert Garry]
+Agree - Good choice Kristian.
+
+[2021-02-22 13:56:52]
+[Kristian Andersen]
+I _think_ it might be slightly more transmissible, but I’m not even sure about that. For the rest, well :man-shrugging:.
+
+Doesn’t matter though - B.1.1.7 will knock it out within the next few weeks.
+
+[2021-02-22 13:57:29]
+[Andrew Rambaut]
+Go B.1.1.7!
+
+[2021-02-22 13:59:06]
+[Robert Garry]
+Absolutely!
+
+[2021-02-22 23:37:17]
+[Eddie Holmes]
+Can I just loop back to an earlier chat: @Andrew Rambaut in A.23.1 (Uganda I think) I assume you don't see Doug
+and Phil (the mutation in nsp12)? So, the elevated number of changes in this lineage is due to a different
+evolutionary pathway facilitated by another 'enabling' mutation like Doug (or Phil)? Do you see mutations that are
+structurally/functionally similar to Doug and Phil? I'm just wondering if this parallel evolutionary process provides
+some important clues?
+
+[2021-02-23 00:03:59]
+[Andrew Rambaut]
+It doesn’t have Doug but it does have his brother Q613H. No Phil (a minority of them have nsp12 mutations but
+haven’t dug into those yet). Does also have a bunch of NSP6 mutations in similar places to the deletion.
+
+[2021-02-23 00:05:01]
+[Andrew Rambaut]
+Also I have had some backtracking about the P323L coming up in monkeys - data looks dodgy apparently.

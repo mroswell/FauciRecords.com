@@ -1,0 +1,61 @@
+                                     Released by Chairman Rand Paul                              SLACK_000673
+[thread - ID: 2021-01-27 02:20:46]
+
+I can’t look at them: I get told 2nd hand. I bet Alina will be questioning research integrity.
+
+[2021-01-27 06:51:41]
+[Robert Garry]
+Behold: https://www.nbcnews.com/now/video/questions-rise-after-chinese-database-with-covid-research-removed-f
+or-security-reasons-100059205726 Like the B.1.351 serology, the WHO mission playing out worse than I thought it
+would.
+
+[2021-01-27 07:01:13]
+[Robert Garry]
+[thread - ID: 2021-01-27 02:18:27]
+
+@Andrew Rambaut https://twitter.com/BillyBostickson/status/1354338477492600832 Do they say IT'S FAke in
+capitol letters - no, but that is clearly the insinuation.
+
+[2021-01-27 07:02:45]
+[Andrew Rambaut]
+[thread - ID: 2021-01-27 02:18:27]
+
+@Andrew Rambaut “Trimmed, Corrected &amp; Pasteurised” - good gag.
+
+[2021-01-27 07:03:13]
+[Andrew Rambaut]
+[thread - ID: 2021-01-27 02:18:27]
+
+@Andrew Rambaut I like the ‘translation’ of the Cambodian too.
+
+[2021-01-27 07:09:47]
+[Robert Garry]
+[thread - ID: 2021-01-27 02:18:27]
+
+@Andrew Rambaut Actually I take it back. Daoyu aka Flavikins reborn after the twitter ban did say fake and
+fraudulent. [shared file(s): image.png]
+
+[2021-01-27 07:44:32]
+[Robert Garry]
+https://www.ncbi.nlm.nih.gov/nuccore/LC556375.1 THis I think is the Japan bat cov that was in the Nature
+newsarticle about cambobat cov. It's interesting like SC1 in the S1/2 junction but a 3 amino acid gap instead of 4
+relative to SC2. [shared file(s): image.png]
+
+[2021-01-27 07:46:26]
+[Robert Garry]
+Here's the alignment file. [shared file(s): clustalo-E20210127-153037-0863-50955906-p2m.clustal_num]
+
+[2021-01-27 07:48:14]
+[Robert Garry]
+and the fasta files [shared file(s): betacovs fasta whole spike.docx]
+
+[2021-01-27 07:51:56]
+[Robert Garry]
+The indel structures of the the new asian bats are very interesting.
+
+[2021-01-27 08:04:31]
+[Robert Garry]
+I have a feeling that the other new bat covs will also fit in nicely....
+
+[2021-01-27 08:12:48]
+[Robert Garry]

@@ -1,0 +1,58 @@
+                                     Released by Chairman Rand Paul                           SLACK_000502
+https://www.scmp.com/news/china/science/article/3112160/american-study-finds-signs-coronavirus-us-china-outbre
+ak
+
+[2020-12-01 19:36:36]
+[Eddie Holmes]
+shared file(s): ciaa1785.pdf
+
+[2020-12-01 19:51:49]
+[Kristian Andersen]
+Yeah, it’s just dumb - Trevor did a good job putting this one in the ground
+
+[2020-12-01 20:34:59]
+[Eddie Holmes]
+Oh, didn't see Trevor's tweets. Yes, unlikely.
+
+[2020-12-01 22:49:04]
+[Andrew Rambaut]
+[thread - ID: 2020-12-01 22:49:04]
+
+They have 1-2% prevalence in multiple states in Dec - don’t these people ever stop to think what the implications of
+their results are?
+
+[2020-12-02 00:25:24]
+[Eddie Holmes]
+https://www.globaltimes.cn/content/1208661.shtml
+
+[2020-12-02 00:27:54]
+[Eddie Holmes]
+[thread - ID: 2020-12-01 22:49:04]
+
+@Andrew Rambaut CID is a decent journal as well.
+
+[2020-12-02 01:15:00]
+[Andrew Rambaut]
+Do preprints on this server automatically get withdrawn if the journal rejects the paper?
+
+[2020-12-02 01:33:19]
+[Eddie Holmes]
+Not that I know of.
+
+[2020-12-02 01:33:55]
+[Andrew Rambaut]
+Perhaps it doesn't fit the narrative of out of Europe
+
+[2020-12-02 01:35:09]
+[Eddie Holmes]
+I'm waiting for 'out of the US' following that CID paper.
+
+[2020-12-02 05:24:37]
+[Robert Garry]
+Yes - Trevor gets the critique right - it's cross-reactivity. The CDC authors get an solid F for this conclusion: "These
+findings suggest that SARS-CoV-2 may have been introduced into the United States prior to January 19, 2020."
+Frankly, they should withdraw this paper because it is so misleading. Yes - not clear how this escaped per review at
+CID. It's VERY important to sort out the cross-reactivity between SARSr-CoV and other CoVs, including MERS
+BTW. This was an opportunity for CDC to take their data in that direction and they blew it - big time. There is no Zika
+antibody ELISA that is 100% (or even 95%) specific due to cross-rxty to other flaviviuses. That's OK. All assays,
+including PCR assays, are susceptible to false positives/negative. I'm pretty sure the CDC authors know better but

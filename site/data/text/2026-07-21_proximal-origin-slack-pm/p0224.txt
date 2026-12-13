@@ -1,0 +1,38 @@
+Released by Chairman Rand Paul SLACK_000438
+
+I'm looking at writing a story on how they've recently updated the RaTG13 genome in the NCBI gene bank:
+https://www.ncbi.nim.nih.gov/nuccore/MN996532
+and Pete Doherty recommended you as a good person to contact about this.
+| saw some people claiming on Twitter that this is evidence that the virus was not naturally occurring and that it was
+manufactured in a lab. | don't know enough about reading genomes to parse this update, but | was wondering if you
+could have a look and let me know if there's any significance you can see (apparently there's been a couple of base
+pair changes).
+| don't expect you to read through the whole thing! I'd just like your take on anything that jumps out at you or if you
+have a possible explanation as to why the gene bank was updated. | think it would be good to address this by an
+expert before rumours start picking up.
+Thank you.
+Thomas Crow
+
+Science Writer_
+ui
+LinkedIn
+[Eddie Holmes]
+I've no interest in the story, but | see they updated RaTG13 on GenBank. Anything significant?
+[Eddie Holmes]
+Bloody good timing. Not.
+[Eddie Holmes]
+Only appears to be a few base changes by the look of it.
+[Kristian Andersen]
+They're writing about an article about a sequence being updated on Genbank? Fuck me.
+There is NO significance to this and it’s not worth commenting on - ANYBODY who does this type of work knows
+that sequences get updated every now and again, especially when the sequences are (a) important and (b) had a
+few low-coverage regions that might have had assembly errors. This changes nothing - and as you say, only a
+handful of completely insignificant changes.
+This is 100% business as usual - move on.
+[Kristian Andersen]
+FWIW, the new sequences 100% match the consensus sequence | generated and shared on Virological, which
+might have been a better assembly than their own. It’s possible that they just downloaded my bam files (which |
+made available on Google Cloud) and then they called the consensus from those.
+Again, all totally standard.
+[Eddie Holmes]
+Yes, that's what | just told him. The tinfoil hats have got their diapers in a twist over it.

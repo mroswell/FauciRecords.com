@@ -1,0 +1,59 @@
+                                     Released by Chairman Rand Paul                         SLACK_000336
+[Kristian Andersen]
+Holy crap, yeah that’s pretty big news…
+
+[2020-07-30 08:12:40]
+[Robert Garry]
+Also the concern that, "the Perspective would quickly become outdated" has not come to pass obviously...
+
+[2020-07-30 08:16:59]
+[Robert Garry]
+I wonder if Trump will change his Twitter pic? [shared file(s): image.png]
+
+[2020-07-30 08:45:00]
+[Kristian Andersen]
+From Kathy Leung - those are some narrow confidence intervals… :thinking_face: [shared file(s): Screen Shot
+2020-07-30 at 7.41.01 AM.png]
+
+[2020-07-30 08:45:19]
+[Kristian Andersen]
+@Andrew Rambaut - any news from your BEAST runs on this question?
+
+[2020-07-30 09:40:10]
+[Andrew Rambaut]
+Just posted a preprint
+
+[2020-07-30 09:42:49]
+[Kristian Andersen]
+Online yet?
+
+[2020-07-30 09:43:03]
+[Andrew Rambaut]
+Not yet
+
+[2020-07-30 09:44:58]
+[Kristian Andersen]
+[thread - ID: 2020-07-30 09:44:58]
+
+… if only I could see the queue :wink:. I’ll be looking for it on my end
+
+[2020-07-30 14:31:39]
+[Eddie Holmes]
+[thread - ID: 2020-07-30 14:31:39]
+
+You can't do those plots independently for each country. The increase of G in Australia simply relfects the increasing
+number of imports with this mutation.
+
+[2020-07-30 14:33:14]
+[Eddie Holmes]
+Nothing from Jeremy. I therefore suspect he won't email anyone.
+
+[2020-07-30 14:37:20]
+[Andrew Rambaut]
+[thread - ID: 2020-07-30 14:31:39]
+
+@Eddie Holmes Exactly - that is the whole problem with using counts of genomes. We have estimated the growth
+rate for 50-odd independent introductions into the UK. But it isn’t a clean result.
+
+[2020-07-30 14:38:25]
+[Eddie Holmes]

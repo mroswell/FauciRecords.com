@@ -1,0 +1,60 @@
+                                     Released by Chairman Rand Paul                           SLACK_000637
+[2021-01-19 01:26:35]
+[Andrew Rambaut]
+[thread - ID: 2021-01-19 01:25:04]
+
+I know. And no one at GISAID, CCDC, WHO made any announcement until the 12th. Plus they hounded Zhang for
+it?
+
+[2021-01-19 01:26:58]
+[Eddie Holmes]
+I think he is bullshitting.
+
+[2021-01-19 01:27:13]
+[Andrew Rambaut]
+I posted a follow up to your post at 12pm on the 12th saying some genomes were up on GISAID.
+
+[2021-01-19 01:29:06]
+[Eddie Holmes]
+Correct. I'm sure I remember looking on GISAID initially and not seeing anything and then looking again and they
+were there. That HK press release is very informative. I'm sorry, but I just don't believe him.
+
+[2021-01-19 02:20:32]
+[Eddie Holmes]
+Very good to the minute timeline on FluTrackers - see pages 10-12: https://flutrackers.com/forum/forum/-2019-ncov-
+new-coronavirus/china-2019-ncov/82183[…]news-thread-weeks-1-4-december-30-2019-january-25-2020/page10
+
+[2021-01-19 03:30:46]
+[Robert Garry]
+[thread - ID: 2021-01-19 03:30:46]
+
+The post about the PangoGD HV indel is VERY interesting [smart guy that Tommy] - not sure whether the vero cell
+passage sequence was posted or not [????}. This is VERY similar to SC2 backfilling indel region 4 after Vero
+possage (Karthik et al). There are different "evolutionary/selective" pressures in these indels when you take them
+out of humans/animals and put them in cell culture. Tommy should make his post ASAP - it's quite important and
+anticipate/backs up what we're saying. Meanwhile @Andrew Rambaut there's a bit in the Ruff draft that's almost
+done regarding our friend Yuri of blast alignment fame - can you check for appropriateness?
+
+[2021-01-19 03:32:46]
+[Robert Garry]
+Yes indeed the stench of BS from the GSAID guy is vomit-inducing.
+
+[2021-01-19 03:36:36]
+[Eddie Holmes]
+I’m not sure I’ve seen the vero cell sequences either. I’ll ask Tommy what his plans for it are.
+
+[2021-01-19 03:41:31]
+[Andrew Rambaut]
+[thread - ID: 2021-01-19 03:30:46]
+
+@Robert Garry I will take a look at the ruff today.
+
+[2021-01-19 03:54:04]
+[Robert Garry]
+[thread - ID: 2021-01-19 03:30:46]
+
+@Robert Garry Great thanks! - few housekeeping tasks with seq Ids and refs but otherwise pretty clean.
+
+[2021-01-19 04:43:01]
+[Robert Garry]
+The Vero cell pango is indeed posted - interesting it backfills BOTH indel 3 and 6! [shared file(s): image.png]

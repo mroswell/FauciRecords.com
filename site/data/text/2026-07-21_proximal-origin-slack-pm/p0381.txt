@@ -1,0 +1,58 @@
+                                Released by Chairman Rand Paul                               SLACK_000595
+
+del11288-11296 (3675-3677 SGF)
+synC12778T
+synC13860T
+E5662D
+
+spike
+L18F
+T20N
+P26S
+D138Y
+R190S
+K417T
+E484K
+N501Y
+H655Y
+T1027I
+
+ORF3a:
+C174G
+
+ORF8:
+E92K
+
+N:
+P80R
+synA28881T
+synG28882C```
+
+[2021-01-11 15:06:36]
+[Kristian Andersen]
+Bloody hell
+
+[2021-01-11 15:07:41]
+[Eddie Holmes]
+WTF.
+
+[2021-01-11 15:08:06]
+[Andrew Rambaut]
+Just bonkers
+
+[2021-01-11 15:08:17]
+[Kristian Andersen]
+Where did they do the AZN trials again?
+
+[2021-01-11 15:08:57]
+[Andrew Rambaut]
+Johnson and Johnson in Brazil as well - didn’t they suspend it because of mystery illness?
+
+[2021-01-11 15:09:04]
+[Kristian Andersen]
+Yup
+
+[2021-01-11 15:09:05]
+[Eddie Holmes]
+I'm really not sure I believe the chronic theory any more...once may be, but three times? Chronic infections are a tiny
+fraction of the overall population.

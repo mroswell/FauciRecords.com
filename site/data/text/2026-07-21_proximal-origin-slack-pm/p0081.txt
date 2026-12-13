@@ -1,0 +1,57 @@
+                                   Released by Chairman Rand Paul                                 SLACK_000295
+[2020-06-18 06:57:57]
+[Kristian Andersen]
+Jesse’s work is incredible. I had a quick look last night and it shows that there’s still room for improvement in terms
+of better binding. Binding isn’t everything though, so I wouldn’t conclude it’s “not as evolved” as previously thought -
+the binding is still very very strong (but.... so is the pangolin CoV, of course!).
+
+[2020-06-18 07:20:06]
+[Kristian Andersen]
+@Andrew Rambaut have you had a look at the Beijing genomes? I haven’t had a chance yet, but that looks like
+more diversity than expected? I have a hard time believing it has been circulating undetected for quite a while in
+Beijing, so could it be a virus than went human &gt; animal &gt; human? Clearly not a separate introduction, but it’s
+again linked to a wet market so I’m wondering if it can bounce back and forth (surely this is possible based on e.g.
+the Dutch mink farms).
+
+[2020-06-18 07:29:44]
+[Andrew Rambaut]
+Just building a tree now. Initial tree of one sequence shows it is from Denmark: [shared file(s): image.png]
+
+[2020-06-18 07:51:53]
+[Kristian Andersen]
+Clearly this is from the UK! Denmark is innocent.
+
+[2020-06-18 07:52:23]
+[Andrew Rambaut]
+It was in a hotdog
+
+[2020-06-18 07:52:39]
+[Kristian Andersen]
+I’ll take a sandwich over a fish
+
+[2020-06-18 07:53:05]
+[Andrew Rambaut]
+I actually think that list is quite amusing. I wonder which of those Beijing is going to blaim?
+
+[2020-06-18 07:54:22]
+[Kristian Andersen]
+Well, salmon exports from Faroe Islands to China went from 100% to 0% over the weekend. Faroe Islands =
+Denmark + your proof. There you go. Faroe Islands.
+
+[2020-06-18 07:55:01]
+[Kristian Andersen]
+(I’d personally blame Texas though - clearly ancestral on the tree).
+
+[2020-06-18 08:59:03]
+[Andrew Rambaut]
+Curiously all of the others in the Beijing group are from late March or early April.
+
+[2020-06-18 09:04:22]
+[Kristian Andersen]
+Oh. So only one sequence from this current outbreak?
+
+[2020-06-18 09:13:36]
+[Andrew Rambaut]
+Very rough BEAST tree - the actual clustering is arbitrary and largely dictated by dates.] [shared file(s): image.png]
+
+[2020-06-18 09:14:16]

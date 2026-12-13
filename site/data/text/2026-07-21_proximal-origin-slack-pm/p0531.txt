@@ -1,0 +1,60 @@
+                                     Released by Chairman Rand Paul                           SLACK_000745
+@Kristian Andersen I generally agree - I am 100% convinced that B.1.1.7 is different from everything in its origin
+story but has converged on the same peak.
+
+[2021-02-20 09:23:53]
+[Andrew Rambaut]
+[thread - ID: 2021-02-20 09:23:53]
+
+I guess the first question to demonstrate is that has there been a shift in the adaptive landscape (rather than just a
+lot more unusual stuff happening because there are shed loads of cases - although that too). Possible reasons for a
+wide-spread shift in the population level landscapes are 1) NPI, 2) deployment of anti-viral treatments, 3) increasing
+seroprevalence 4) ? anything else?
+
+Then there is the possibility of a shift in within host landscapes - more chronic infections, possibly in
+immuno-compromised, possibly treated. Here it is a numbers game - more infections mean more of these and more
+chance some of them hit this population-fit fitness peak and then transmit onwards.
+
+[2021-02-20 09:38:56]
+[Kristian Andersen]
+[thread - ID: 2021-02-20 09:38:56]
+
+Yeah, these are good - I think very likely #1 (broadly defined) and #3 - not sure about #2.
+
+[2021-02-20 09:43:01]
+[Robert Garry]
+? anything else? Perhaps something about the demographics shifted too - no data just an impression that a lot more
+young adults started to get infected in the second wave. That may be because US sucked at testing early on and
+young adults were getting infected just not counted. Young adults also more likely not to adhere to NPI. In terms of
+the "numbers game" the fact that SubSaharan Africa remains largely devoid of massive outbreaks til you get down
+to South Africa tells me they are different (which makes the Uganda variant all the more important) - my bias based
+on some serology that we are ~sitting on~ trying to get out tells me differences in exposure to seasonal
+coronaviruses (known and perhaps unknown) could be driving the difference btwn Africa nd the rest of the world.
+
+[2021-02-20 09:47:11]
+[Kristian Andersen]
+Worth adding to the same speculations - what might we expect the future to look like? I have little doubt that the
+virus will escape our vaccines relatively quickly, meaning we will still continue to see cases - there’s no herd
+immunity here.
+
+That scenario may seem like doom, however, it’s possible that via vaccination and (re)infections there will be
+enough immunity to protect against severe disease. I think most virologists believe this is the likely outcome - i.e.,
+SC2 becomes the common cold.
+
+However, I am very concerned this is wishful thinking. SC2 does not appear to be another ccCoV to me. It can infect
+a huge range of animals and a huge range of tissues. It can infect not just the upper airways (like ccCoVs), but also
+lungs, hearts, and other major organs (in fact, pretty much all of them). Some of the reinfections have been severe
+and have organ involvement (I believe?). To my knowledge, that has never been described with ccCoVs, unless
+patients have been immunocompromised. So while I’m sure _some_ immunity will _almost_ always be better than
+none, I am not convinced that this will simply fade into the background like ccCoVs, as I think many scientists
+believe. It’s a very attractive scenario creating a huge confirmation bias. But do we honestly and seriously believe
+that once most people have gotten that one shot - or been infected - this will become just another ccCoV?
+
+I certainly hope so, but I have a hard time convincing myself the data support such a scenario being the most likely
+outcome.
+
+[2021-02-20 09:49:16]
+[Kristian Andersen]
+&gt; trying to get out tells me differences in exposure to seasonal coronaviruses (known and perhaps unknown)
+could be driving the difference btwn Africa nd the rest of the world
+India too. That place is the most mysterious of all to me.

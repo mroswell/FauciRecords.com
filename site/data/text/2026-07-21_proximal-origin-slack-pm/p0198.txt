@@ -1,0 +1,57 @@
+                                  Released by Chairman Rand Paul                             SLACK_000412
+E.g., I know people found plenty of evidence of Lassa in GTEx individuals from the Broad… Obviously there was no
+outbreak of Lassa in Boston - just the Broad doing its thing.
+
+[2020-10-01 19:59:20]
+[Kristian Andersen]
+Yeah, I’m pretty sure these are contaminants - you can see the reads via the raw SRA:
+
+https://trace.ncbi.nlm.nih.gov/Traces/sra/?run=SRR11092059
+https://trace.ncbi.nlm.nih.gov/Traces/sra/?run=SRR11092060
+https://trace.ncbi.nlm.nih.gov/Traces/sra/?run=SRR11092061
+https://trace.ncbi.nlm.nih.gov/Traces/sra/?run=SRR11092062
+
+Many other viruses in there too
+
+[2020-10-01 20:00:12]
+[Eddie Holmes]
+I'm now your friend again @Kristian Andersen...I obviously unfollowed by mistake. :older_man:
+
+[2020-10-01 20:00:49]
+[Kristian Andersen]
+Of course… It’s okay Eddie - I want to unfollow myself as well :wink:
+
+[2020-10-01 20:00:58]
+[Kristian Andersen]
+Have a look at this one: https://trace.ncbi.nlm.nih.gov/Traces/sra/?run=SRR11092059&amp;krona=on
+
+[2020-10-01 20:01:21]
+[Eddie Holmes]
+Let's hope that Hope was spreading things around on Trump's chopper.
+
+[2020-10-01 20:01:35]
+[Kristian Andersen]
+LOTS of viruses in there - obviously contaminants. I’m surprised the tinfoil hats haven’t picked up on it yet. YET.
+
+[2020-10-01 20:02:16]
+[Robert Garry]
+Yeah - reminds me of the rotavirus in the BASV metagenomic data. Not going to stop the Alina' and Yan's of the
+world from building a mountain, Yeah they picked it up the DRASTIC crowd.
+
+[2020-10-01 20:03:28]
+[Kristian Andersen]
+Yup.
+
+[2020-10-01 20:04:44]
+[Eddie Holmes]
+What other viruses are you seeing in there?
+
+[2020-10-01 20:05:25]
+[Kristian Andersen]
+Lots… If you click on the Krona plot above then “virus” in the bottom right
+
+[2020-10-01 20:05:29]
+[Eddie Holmes]
+Oh, now I see....
+
+[2020-10-01 20:06:07]

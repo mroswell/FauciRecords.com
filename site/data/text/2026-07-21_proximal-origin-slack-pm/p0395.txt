@@ -1,0 +1,59 @@
+                                     Released by Chairman Rand Paul                           SLACK_000609
+[2021-01-13 07:39:58]
+[Robert Garry]
+Ok - !channel this is getting a bit freaky. At @Andrew Rambaut prompt I did the alignment with RmYN02. More on
+this later but it is very consistent with short insertions occurring between SC1 and SC2 - in fact some the overall
+"deletions" are larger in RmYN02. There is only one exception to the rule. Relative to SC1, SC2 and RatG13
+RmYN02 has a four amino acid insertion at or around D215. @Kristian Andersen will note that insertions in SC2 are
+quite rare. There are however a couple of natural 4 amino acids insertions in SC2 isolates before and after D215.
+And just to round out the freakiness After passage in Vero we observed an 4 amino acid insert at - you guessed it -
+D215 Of course D215G is one of the B.1.351 defining variants. Here's the alignment: [shared file(s): image.png]
+
+[2021-01-13 07:43:29]
+[Robert Garry]
+It does look like - despite the supervillain's best efforts - SC2 keeps clawing its way back to something approaching
+its bat ancestor.
+
+[2021-01-13 08:21:46]
+[Kristian Andersen]
+This is interesting Bob. I do wonder if these are “transmission” adaptations - I believe N501Y is also often fixed after
+passage and we see it intrahost.
+
+As for insertions - yes, those _do_ tend to be four amino acids when we see them in SC2 - typically after culture.
+Why it’s four, and not one, two, or three, I don’t understand - probably has to do with the recombination machinery
+preferring 12bp lenght.
+
+[2021-01-13 08:35:43]
+[Kristian Andersen]
+[thread - ID: 2021-01-13 08:35:43]
+
+@Andrew Rambaut - do you have a good sense of where AZN ran some of their earlier trials? Just to go back to our
+early crackpot theory, the emergence of these lineages also now out of Brazil makes me wonder a little… E.g.,
+https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)32661-1/fulltext
+
+[2021-01-13 17:39:28]
+[Eddie Holmes]
+https://wexnermedical.osu.edu/mediaroom/pressreleaselisting/new-sars-cov2-variant#:~:text=COLUMBUS%2C%20
+Ohio%20%E[…]ent%20in%20the%20United%20States
+
+[2021-01-13 17:41:20]
+[Eddie Holmes]
+Bollocks?
+
+[2021-01-13 17:41:25]
+[Kristian Andersen]
+Imagine that - every time theres a mutation in the SARS-CoV-2 genome we need a press conference…
+
+[2021-01-13 17:47:04]
+[Eddie Holmes]
+And there's nothing at the preprint link either. Useless.
+
+[2021-01-13 23:39:26]
+[Andrew Rambaut]
+[thread - ID: 2021-01-13 08:35:43]
+
+@Kristian Andersen https://clinicaltrials.gov/ct2/show/NCT04444674
+
+Locations
+South Africa
+PHRU Kliptown

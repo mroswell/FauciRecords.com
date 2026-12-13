@@ -1,0 +1,56 @@
+                                  Released by Chairman Rand Paul                        SLACK_000414
+[2020-10-01 20:19:25]
+[Kristian Andersen]
+https://trace.ncbi.nlm.nih.gov/Traces/sra/?run=SRR10971381&amp;krona=on
+
+[2020-10-01 20:19:39]
+[Kristian Andersen]
+[nothing to see - so boring :wink: ]
+
+[2020-10-01 20:20:13]
+[Robert Garry]
+Oh my - good thing we went to two-factor encryption.
+
+[2020-10-01 20:21:08]
+[Eddie Holmes]
+Which one is that Kristian?
+
+[2020-10-01 20:21:16]
+[Kristian Andersen]
+That’s yours
+
+[2020-10-01 20:21:29]
+[Eddie Holmes]
+Thought so. We hid it well.
+
+[2020-10-01 20:21:36]
+[Kristian Andersen]
+Yup
+
+[2020-10-01 20:21:56]
+[Eddie Holmes]
+Did you see before? [shared file(s): WeChat Image_20200103182929.jpg]
+
+[2020-10-01 20:21:58]
+[Kristian Andersen]
+This must be amplicon/enriched sequencing, right? Not metagenomic?
+
+[2020-10-01 20:22:40]
+[Kristian Andersen]
+What’s that Eddie?
+
+[2020-10-01 20:22:48]
+[Eddie Holmes]
+No. Shotgun with rRNA depletion.
+
+[2020-10-01 20:23:53]
+[Eddie Holmes]
+That's the original sequencing report from mid-late December where the commercial company first found reads for
+'SARS'.
+
+[2020-10-01 20:24:36]
+[Eddie Holmes]
+59 reads and spent everyone into major panic.
+
+[2020-10-01 20:26:22]
+[Kristian Andersen]

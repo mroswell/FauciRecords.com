@@ -1,0 +1,56 @@
+                                  Released by Chairman Rand Paul                                SLACK_001183
+I would like to do something with this but the resolution is too bad to extract the data even though it is just binary. I
+can't see the exact districts in the centre. We need to get the raw data or better quality figures.
+
+[2021-07-02 08:43:31]
+[Andrew Rambaut]
+Actually looking more carefully - I don't think it is much use to us
+
+[2021-07-02 08:43:40]
+[Kristian Andersen]
+We unfortunately don’t have either raw data or higher quality figures :disappointed:. I asked Marion, but she said
+there’s no way to get the data since all of that is on the Chinese side. The excess deaths plot is just a fill within some
+neighborhood borders, so maybe we can find a vector of their maps?
+
+[2021-07-02 08:43:49]
+[Andrew Rambaut]
+It is all in week 3 or later
+
+[2021-07-02 08:44:15]
+[Andrew Rambaut]
+The December stuff I guess the numbers are too small to be detectible
+
+[2021-07-02 08:44:28]
+[Andrew Rambaut]
+Shows it didn't start in August though
+
+[2021-07-02 08:44:38]
+[Kristian Andersen]
+Yeah, everything is happening over three weeks in January, so those would be the ones that I think would be helpful
+
+[2021-07-02 08:44:58]
+[Kristian Andersen]
+Having cases in December and then excess deaths in January would fit the bill
+
+[2021-07-02 08:45:21]
+[Andrew Rambaut]
+But the spatial pattern by January would mean much I think
+
+[2021-07-02 08:45:45]
+[Kristian Andersen]
+It’s mostly that spatial pattern we refer to - because it starts North
+
+[2021-07-02 08:46:20]
+[Andrew Rambaut]
+I guess we might just be able to work out the Districts: [shared file(s): image.png]
+
+[2021-07-02 08:47:12]
+[Andrew Rambaut]
+https://www.nature.com/articles/s41467-020-19802-w/figures/2 [shared file(s): image.png]
+
+[2021-07-02 08:47:36]
+[Andrew Rambaut]
+Maybe
+
+[2021-07-02 08:48:21]
+[Kristian Andersen]
