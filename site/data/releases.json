@@ -5238,6 +5238,230 @@
       ]
     },
     {
+      "slug": "2026-07-31_bill-gates-q-clearance",
+      "date": "2026-07-31",
+      "dateDisplay": "July 31, 2026",
+      "title": "Records on Bill Gates's DOE Security Clearance and NIH Correspondence",
+      "event": "HSGAC investigation into NIH ties to the Gates Foundation",
+      "summary": "Records released by the Committee concerning Bill Gates and the Bill & Melinda Gates Foundation, including a Department of Energy letter on a security clearance held by Gates, correspondence between Gates and Anthony Fauci, internal NIH email on the foundation's funding of NIH components, and a DARPA briefing agenda for the foundation. The source pages are reproduced below; the claims are stated as framed in the Committee's release.",
+      "sourceUrl": "https://www.paul.senate.gov/2026-07-31gates/",
+      "sourcePdfUrl": null,
+      "kind": "exhibits",
+      "section": "fauci",
+      "linkOnly": false,
+      "hasPageImages": false,
+      "intro": null,
+      "parts": [],
+      "exhibits": [],
+      "claims": [
+        {
+          "id": "gates-c1",
+          "number": 1,
+          "headline": "DOE confirmed Bill Gates held a Department of Energy \"Q\" security clearance from 2014 to 2021.",
+          "body": "Responding to Chairman Paul's June 23, 2026 letter, the Department of Energy confirmed that Bill Gates held a DOE \"Q\" security clearance for roughly seven years, spanning the COVID-19 pandemic. DOE wrote that Gates's \"DOE Q security clearance was reciprocally granted on June 11, 2014, and subsequently terminated on December 6, 2021.\" According to DOE, a \"Q\" security clearance permits access to Top Secret Restricted Data of the U.S. Government.",
+          "facts": [
+            {
+              "text": "DOE confirmed Gates's Q security clearance was reciprocally granted on June 11, 2014, and terminated on December 6, 2021.",
+              "cites": [
+                "gates-h1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gates-c2",
+          "number": 2,
+          "headline": "Emails show Fauci reviewed and edited materials for Gates, with help from David Morens.",
+          "body": "The released correspondence shows Anthony Fauci reviewing and editing materials for Bill Gates, at times with the help of David Morens. In April 2020, Gates sent Fauci a memo titled \"Pandemic I: The First Modern Pandemic\" and requested his feedback on how Gates was thinking about the COVID pandemic. In January 2022, Gates asked Fauci to review his book \"How to Prevent the Next Pandemic\" before it was sent to the publisher. Fauci returned tracked changes and wrote: \"I gave the manuscript in close confidence to a trusted colleague who destroyed it after reading it. His name is Dr. David Morens.\"",
+          "facts": [
+            {
+              "text": "Gates sent Fauci his \"Pandemic I: The First Modern Pandemic\" memo in April 2020 for feedback.",
+              "cites": [
+                "gates-h2"
+              ]
+            },
+            {
+              "text": "Fauci returned edits on Gates's book manuscript and wrote that he had given it to David Morens, who \"destroyed it after reading it.\"",
+              "cites": [
+                "gates-h3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gates-c3",
+          "number": 3,
+          "headline": "An internal NIH review found the Gates Foundation had funded various NIH components.",
+          "body": "On Friday, May 25, 2018, Francis Collins emailed Fauci and senior staff: \"For reasons I can't currently explain, I need answers to the following: 1) are we giving any grants to BMGF (I assume no) 2) what are our current collaborative projects with BMGF?\" He asked for the answers by Saturday afternoon. NIH's internal review reported that the foundation had never applied for an NIH grant, but that \"BMGF has funded various components of NIH.\" That Sunday, Collins wrote again. Describing an Oval Office meeting he had been called to with no stated agenda, he reported that Gates had been promoting a universal flu vaccine directly to the President, and asked: \"Is this coordinated in some way, or is Bill going rogue?\"",
+          "facts": [
+            {
+              "text": "NIH's internal review reported that \"BMGF has funded various components of NIH.\"",
+              "cites": [
+                "gates-h4"
+              ]
+            },
+            {
+              "text": "Collins asked whether Gates's promotion of a universal flu vaccine to the President was \"coordinated in some way, or is Bill going rogue?\"",
+              "cites": [
+                "gates-h5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gates-c4",
+          "number": 4,
+          "headline": "DARPA briefed the Gates Foundation on four military biological-threat programs.",
+          "body": "On May 3, 2022, DARPA's Biological Technologies Office convened a ninety-minute session at agency headquarters for the foundation's Bioinovation Accelerator, covering four programs: INTERCEPT, PREEMPT, Friend or Foe, and ReVector. According to the agenda, PREEMPT's stated aim is \"targeting viruses in animals before they emerge in humans,\" and its projects include bat sampling across four countries and a transmissible Lassa vaccine \"with internal off switch,\" listed for potential deployment in Sierra Leone, Guinea, and other West African countries.",
+          "facts": [
+            {
+              "text": "DARPA's Biological Technologies Office briefed the Gates Foundation's Bioinovation Accelerator on INTERCEPT, PREEMPT, Friend or Foe, and ReVector on May 3, 2022.",
+              "cites": [
+                "gates-h6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gates-c5",
+          "number": 5,
+          "headline": "On resigning, Collins wrote to Melinda French Gates about bringing NIH and the foundation closer together.",
+          "body": "On October 8, 2021, days after announcing his resignation as NIH Director, Francis Collins wrote to Melinda French Gates: \"It has been a privilege to work with the Bill and Melinda Gates Foundation over these 12 years, and I am glad to have had the chance to bring our global health efforts even closer together than ever.\"",
+          "facts": [
+            {
+              "text": "Collins wrote to Melinda French Gates that he was \"glad to have had the chance to bring our global health efforts even closer together than ever.\"",
+              "cites": [
+                "gates-h7"
+              ]
+            }
+          ]
+        }
+      ],
+      "highlights": [
+        {
+          "id": "gates-h1",
+          "label": "DOE letter confirming Gates Q clearance (June 11, 2014 – December 6, 2021)",
+          "pages": [
+            3,
+            3
+          ]
+        },
+        {
+          "id": "gates-h2",
+          "label": "Gates emails Fauci \"Pandemic I: The First Modern Pandemic\" memo, April 2020",
+          "pages": [
+            4,
+            4
+          ]
+        },
+        {
+          "id": "gates-h3",
+          "label": "Fauci's reply to Gates returning edits and stating Morens destroyed the manuscript",
+          "pages": [
+            874,
+            874
+          ]
+        },
+        {
+          "id": "gates-h4",
+          "label": "NIH internal review: \"BMGF has funded various components of NIH\" (May 25, 2018 email chain)",
+          "pages": [
+            170,
+            170
+          ]
+        },
+        {
+          "id": "gates-h5",
+          "label": "Collins asks \"Is this coordinated in some way, or is Bill going rogue?\" (May 27, 2018)",
+          "pages": [
+            185,
+            185
+          ]
+        },
+        {
+          "id": "gates-h6",
+          "label": "DARPA BTO agenda email for May 3, 2022 BMGF briefing on INTERCEPT, PREEMPT, Friend or Foe, ReVector",
+          "pages": [
+            1366,
+            1366
+          ]
+        },
+        {
+          "id": "gates-h7",
+          "label": "Collins email to Melinda French Gates: \"bring our global health efforts even closer together\" (October 8, 2021)",
+          "pages": [
+            468,
+            468
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "id": "gates-h1",
+          "label": "DOE letter confirming Gates Q clearance (June 11, 2014 – December 6, 2021)",
+          "pages": [
+            3,
+            3
+          ],
+          "excerpt": "PSL\nWises =\nin 4 CUI\n4 NG: Department of Energy\nQs mE Washington, DC 20585\nJune 30, 2026\nThe Honorable Rand Paul\nChairman, Senate Committee on Homeland\nSecurity and Governmental Affairs\nWashington, DC 20510\nDear Mr. Chairman:\n\nThe United States Department of Energy (DOE) has received your request for information regarding the DOE “Q” access authorization security clearance for Mr. William Henry Gates, Ill. Your inquiry was referred to the Office of Environment, Health, Safety and Security for a response.\n\nThe DOE Office of Headquarters Security Vetting a: the office responsible for processing Mr. Gates’ security clearance. Mr. Gates’ DOE Q security clearance was reciprocally granted on June 11, 2014, and subsequently terminated on December 6, 2021.\n\nThis information is subject to the Privacy Act of 1974 and is being provided pursuant to the exception in 5 U.S.C. § 552a(b)(9). DOE requests that this information be maintained in confidence and not for public release.\n\nIf you have any questions, you may contact me at ee:\n\n—_ for Senate Affairs, Office of Congressional and Intergovernmental Affairs, at Sincerely,\n\n|| —\n171951 -0400\nDirector\nOffice of Departmental] Vetting and Assistance\nOffice of Environment, Health, Safety\nand Security"
+        },
+        {
+          "id": "gates-h2",
+          "label": "Gates emails Fauci \"Pandemic I: The First Modern Pandemic\" memo, April 2020",
+          "pages": [
+            4,
+            4
+          ],
+          "excerpt": "From: Bill Gates       @gatesventures.com>\nTo: \"afauci@niaid.nih.gov\" <afauci@niaid.nih.gov>\nCc: Trevor Mundel                  @gatesfoundation.org>\nSubject: Pandemic Innovation memo\nDate: Wed, 22 Apr 2020 23:46:37 -0400\nImportance: Normal\nAttachments: Pandemic_I_-_The_First_Modern_Pandemic.pdf\nTony,\n\nThe attached memo sets out how I’m thinking about the COVID pandemic in its various aspects.\n\nI plan on sharing it in its full length with some key audiences (like WHO, policymakers) and might do a shorter version for the broader public.\n\nIt’s been great getting your feedback over the last few weeks, so if you think changes or additions are needed, please let me know.\n\nBill"
+        },
+        {
+          "id": "gates-h3",
+          "label": "Fauci's reply to Gates returning edits and stating Morens destroyed the manuscript",
+          "pages": [
+            874,
+            874
+          ],
+          "excerpt": "From: \"/O=EXCHANGELABS/OU=EXCHANGE ADMINISTRATIVE GROUP\n(FYDIBOHF23SPDLT)/CN=RECIPIENTS/CN=DF38103D75134F658AE2D356F0396B94\n-AFAUCI\"           @niaid.nih.gov>\nTo: \"Bill Gates\"      @gatesventures.com>\nCc: \"Larry Cohen\"               @gatesventures.com>, \"Ian Saunders\"\n@gatesventures.com>, \"Josh Daniel\"             @gatesventures.com>\nSubject: RE: My new book “How to Prevent the Next Pandemic”\nDate: Sat, 08 Jan 2022 13:21:47 -0500\nImportance: Normal\nAttachments: Gates_document_with_Fauci_comments_and_edits_on_Chapter_9.docx;\nBG_book_comments_from_David_Morens_01_06_2022.docx\nBill:\n\nThanks for sending this. I have done 3 thing: 1) I skimmed the book in its entirety; 2) I very carefully read Chapter 9 very carefully and provided tracked edits and several comments; and 3) I gave the manuscript in close confidence to a trusted colleague who destroyed it after reading it. His name is Dr. David Morens and he has read the entire book and have provided comments on every chapter. His comments are a bit granular and you might not be able to address them in the limited time frame; however, I am providing them in the attached document for your interest and use if you wish. Regarding the book (especially chapter 9), I agree completely with Dr. Morens. This is really well-done and easily understandable with crisp and clear messages for the general public. Chapter 9 is very well done and my comments are in the attached document. I am sorry that I did not have time to read the entire book carefully (except for Chapter 9), but I have another Senate HELP hearing on Tuesday and I need to prepare over the weekend. I hope our comments are helpful. Thank you for giving me the opportunity to read the manuscript. Again, well done!\n\nWarm regards,\nTony\nAnthony S. Fauci, MD\nDirector\nNational Institute of Allergy and Infectious Diseases\nBuilding 31, Room 7A-03\n31 Center Drive, MSC 2520\nNational Institutes of Health\nBethesda, MD 20892-2520\nPhone:\nFAX:\nE-mail:        @niaid.nih.gov\n\nThe information in this e-mail and any of its attachments is confidential and may contain sensitive information. It should not be used by anyone who is not the original intended recipient. If you have received this e-mail in error please inform the sender and delete it from your mailbox or any other storage devices. The National Institute of Allergy and Infectious Diseases (NIAID) shall not accept liability for any statements made that are the sender's own and not expressly made on behalf of the NIAID by one of its representatives.\n\nFrom: Bill Gates    @gatesventures.com>\nSent: Monday, January 3, 2022 11:57 PM"
+        },
+        {
+          "id": "gates-h4",
+          "label": "NIH internal review: \"BMGF has funded various components of NIH\" (May 25, 2018 email chain)",
+          "pages": [
+            170,
+            170
+          ],
+          "excerpt": "(NIH/OD) [E]\" <M nih.gov>, \"Johnson, Martin S. (NIH/NIAID) [E]\" <FO niaid.nih.gov>, \"McGowan, John J. (NIH/NIAID) [E]\" <M niaid.nih.gov>, \"Schwetz, Tara (NIH/NIAID) [E]\" EEE cov\n\nSubject: Re: Need info on BMGF — Urgent\nLarry:\n\nBMGF is co-funding with NIAID the Cabotegravir PrEP study. | do not know how much they are in for. Also, Bob Seder of the VRC heavily advises and consults for the BMGF; however, no $ is involved . Everything else that you have listed is correct.\n\nTony\n\nOn May 25, 2018, at 6:29 PM, Tabak, Lawrence (NIH/OD) [E] <EN© nih.gov> wrote: Dropping FC off.\n\nCould you all please do a quick check to make sure | haven’t included anything that is wrong. | would like to get this to FC either late tonight or first thing in the AM before | get on a plane.\n\nWith thanks to Mike and Nicole, here is what we have found thus far:\n\n1. We found nothing in which the BMGF is the primary recipient of NIH funds — they are not in our organization list meaning they have never been an applicant for grant money from NIH. | don’t know anything about contracts. 2. The first attachment displays projects with co-funding- NIH $ are displayed — that is NOT going to BMGF, it is going to the listed investigator\n\n3. BMGF has funded various components of NIH (through the Grand Challenges Program, although that may not be the only program) - | have only listed funding from 2018-2015; there are earlier grants NIAID:\n\nhttps://www.gatesfoundation.org/How-We-Work/Quick-Links/Grants-Database/Grants/2018/02/OPP1162695 https://www.gatesfoundation.org/How-We-Work/Quick-Links/Grants-Database/Grants/2017/11/OPP1178956 https://www.gatesfoundation.org/How-We-Work/Quick-Links/Grants-Database/Grants/2017/02/OPP1159915 https://www.gatesfoundation.org/How-We-Work/Quick-Links/Grants-Database/Grants/2015/11/OPP1139518 FIC:\n\nhttps://www.gatesfoundation.org/How-We-Work/Quick-Links/Grants-Database/Grants/2017/07/OPP1169078 https://www.gatesfoundation.org/How-We-Work/Quick-Links/Grants-Database/Grants/2015/09/OPP1129994 NHLBI:\n\nhttps://www.gatesfoundation.org/How-We-Work/Quick-Links/Grants-Database/Grants/2015/08/OPP1131279 NICHD:\n\nhttps://www.gatesfoundation.org/How-We-Work/Quick-Links/Grants-Database/Grants/2015/05/OPP1129091 larry\n\nOn 5/25/18, 4:55 PM, \"Collins, Francis (NIH/OD) [E]\" <M od.nih.gov> wrote:\nFor reasons | can’t currently explain, | need answers to the following:\n1) are we giving any grants to BMGF (I assume no)"
+        },
+        {
+          "id": "gates-h5",
+          "label": "Collins asks \"Is this coordinated in some way, or is Bill going rogue?\" (May 27, 2018)",
+          "pages": [
+            185,
+            185
+          ],
+          "excerpt": "> We now have $104 million in our budget devoted to the development of a universal influenza vaccine. We have a plan that can accommodate between $150 million and $200 million per year for the next 5 years and so $1 billion over 5 years is a good number. I will call to confirm.\n\n> Best regards,\n> Tony\n=\n> -----Original Message-----\n> From: Collins, Francis (NIH/OD) [E]\n> Sent: Sunday, May 27, 2018 8:52 AM\n> To: Fauci, Anthony (NIH/NIAID) [E] @niaid.nih.gov>\n> Ce: Tabak, Lawrence (NIH/OD) [E] @nih.gov>; Wolinetz, Carrie (NIH/OD) [E]\n> Subject: POTUS meeting\n>\n> Hi Tony,\n>\n\n> Another strange chapter. Sec. Azar and I are supposed to meet with the POTUS in the Oval on Tuesday at 1:30 PM, but there is no information about the agenda. Apparently POTUS asked for this meeting to be set up, but no one in the WH seems to know why.\n\n>\n\n> Alex is trying to guess what this might be about; one possibility might be the universal flu vaccine, since Bill Gates recently spoke to the POTUS about that. See https://www.statnews.com/2018/04/30/bill-gates-vaccine-trump-meeting/ for the report on this conversation. (By the way, I'm surprised that Bill seems to be promoting this idea of the universal flu vaccine as if the US government hasn't been properly focused on it -- surely he knows about all the work that NIH has been doing, and about the current strategic plan? And how could his promised $12M add much to the much larger investment NIAID is making? Is this coordinated in some way, or is Bill going rogue?)\n\n>\n\n> Alex indicated that Gates had apparently told the POTUS that $5-6 billion was really needed to prepare for a worldwide flu pandemic. I'm not sure where that number comes from. The specific question that Alex thought might come up on Tuesday is what the funding trajectory is that's really needed if the preparation of the universal flu vaccine was to be considered the highest priority for the nation.\n\n_\n> What's the answer to that?\n>\n> Glad to speak by phone if that would make this easier. fF\n>\n> Francis\n>\n\n> P.S. Can I borrow your 3D printed model of the hemagglutinin protein, in case that turns out to be relevant? >\n\n> -----Original Message-----\n> From: Collins, Francis (NIH/OD) [E]\n> Sent: Friday, May 25, 2018 5:02 PM\n\n> To: Glass, Roger (NIH/FIC) [E] <M oO mail. nih.gov>; Eiss, Robert (NIH/FIC) [E] Ho mail.nih.gov>; Fauci, Anthony (NIH/NIAID) [E] <{jf@niaid.nih.gov>\n\n> Cc: Tabak, Lawrence (NIH/OD) [E] <HE @)nib.gov>: Wolinetz, Carrie (NIH/OD) [E] <HERE @0'ih.gov>; Laver, Michael (NIH/OD) [E] <@nih.gov>\n\n> Subject: Re: Need info on BMGF — Urgent\n%\n> Just spoke with Larry, he has the full scoop\n>\n> Sent from my iPhone\n>\n\n>> On May 25, 2018, at 4:55 PM, Collins, Francis (NIH/OD) [E] <{@od.nih.gov> wrote: >\n\n>> For reasons I can’t currently explain, I need answers to the following:\n>> 1) are we giving any grants to BMGF (I assume no)"
+        },
+        {
+          "id": "gates-h6",
+          "label": "DARPA BTO agenda email for May 3, 2022 BMGF briefing on INTERCEPT, PREEMPT, Friend or Foe, ReVector",
+          "pages": [
+            1366,
+            1366
+          ],
+          "excerpt": "Release Chai Rand Paul\nTo: Dugan, Kerrie dar ae A sed by Cl darpa.mil]\nCc: Schorr, Timothy (contr-bto @darpa.mil]; van Opstal, Edward (contr-bto darpa.mil];\nWillis, Samira (contr-bto)| larpa.mil]; Martin, Charles (contr-bto) arpa.ml\nFrom: Ripp, Angela (contr-bto\nSent: Mon 9/2/2022 12:50:56 PM\nSubject: BMGF Briefs\nReceived: Mon 5/2/2022 12:50:59 PM\nPREEMPT Overview for Bioinnovation Accelerator BMGF-Distro A JORDAN_pptx\n05032022 FoF DISTAR.pptx\n2022-05 BMGF INTERCEPT Briefing.pptx\nReVector -BMGF wo VT.pptx\nBMGEF Accelerator Intro Overview Pre-read May 2022.pdf\nsmime.p7s\nHi Kerri and Kristen,\n\nHere are the briefings for tomorrow's BMGF meeting if you'd like to take a look at them prior. Tim will be in the room loggedin/projecting the decks in 11-300 for the briefers and Chuck will escort them up to the room. We are still on schedule for the following agenda:\n\n3:30-4:00pm BMGF Overview (Kerri, Kirsten, Cathy dialing-in)\n4:00-4:05pm Briefers arrive to 11-300/Intros (Clare, Tiffany, Linda)\n4:05-4:15pm INTERCEPT Overview — Dr. Clare Rowland\n4:15-4:25pm PREEMPT Overview — Dr. Kristen Jordan\n4:25-4:35pm Friend or Foe Overview — Dr. Tiffany Prest\n4:35-4:45pm ReVector Overview — Dr. Linda Chrisey\n4:45-5:00pm Q&A/Wrap-up\nAngela\nAngela Ripp\nBiological Technologies Office\nDefense Advanced Research Projects Agency\nContractor, Strategic Analysis\nBEE © c2rp2.mil"
+        },
+        {
+          "id": "gates-h7",
+          "label": "Collins email to Melinda French Gates: \"bring our global health efforts even closer together\" (October 8, 2021)",
+          "pages": [
+            468,
+            468
+          ],
+          "excerpt": "From: \"Collins, Francis (NIH/OD) [E]\"         @od.nih.gov>\nTo: \"'Melinda French'\"          @mfgates.com>\nBcc: \"Diane Baker\"             @gmail.com>\nSubject: RE: With admiration\nDate: Fri, 08 Oct 2021 04:25:51 -0400\nImportance: Normal\nDear Melinda,\n\nThanks for your message and your kind words. It has been a privilege to work with the Bill and Melinda Gates Foundation over these 12 years, and I am glad to have had the chance to bring our global health efforts even closer together than ever. I will continue to seek ways to help with this mission, even after stepping down as Director.\n\nWith warm personal regards, Francis\nFrom: Melinda French              @mfgates.com>\nSent: Thursday, October 7, 2021 4:56 PM\nTo: Collins, Francis (NIH/OD) [E]       @od.nih.gov>\nCc: NIH Executive Secretariat             @nih.gov>\nSubject: With admiration\nFrancis,\n\nI saw the news of your stepping down from the helm of the NIH and wanted to send a note of gratitude for all you’ve done as Director.\n\nI know you’ve been a tremendous colleague and valued partner to the foundation. I’ve admired and appreciated your leadership both over the course of our collaboration and during the extraordinarily challenging moments the pandemic has brought.\n\nYour ability to take on vastly varied challenges and to lead across division has done so much for the world and for the inclusivity of your field. What a bar you’ve set for whoever comes next, and what a distance you’ve carried the baton they’ll pick up.\n\nThank you, for your partnership and your leadership,\n- Melinda French Gates"
+        }
+      ]
+    },
+    {
       "slug": "reading-room-omnibus",
       "date": "2026-07-28",
       "dateDisplay": "July 28, 2026",
@@ -7053,6 +7277,184 @@
         {
           "page": 41,
           "text": "UNCLASSIFIED//LES _"
+        }
+      ]
+    },
+    {
+      "slug": "2026-07-17_nih-hid-public-comments",
+      "date": "2026-07-17",
+      "dateDisplay": "July 17, 2026",
+      "title": "NIH Removal of Public Comments Mentioning Wuhan and Ivermectin",
+      "event": "COVID-19 origins investigation",
+      "summary": "Records released by the Committee describing how NIH moderated public comments on its Facebook and Instagram pages, including comments that referenced the Wuhan Institute of Virology and ivermectin. The documents cover NIH's use of keyword filters and manual review, internal and Justice Department discussion of content-filtering practices, and the First Amendment questions raised by a related lawsuit. Claims are presented as stated in the Committee's release; the full set is on paul.senate.gov.",
+      "sourceUrl": "https://www.paul.senate.gov/readingroom/",
+      "sourcePdfUrl": null,
+      "kind": "exhibits",
+      "section": "fauci",
+      "linkOnly": false,
+      "hasPageImages": false,
+      "intro": null,
+      "parts": [],
+      "exhibits": [],
+      "claims": [
+        {
+          "id": "nihhid-c1",
+          "number": 1,
+          "headline": "NIH removed comments referencing the WIV and ivermectin",
+          "body": "An NIH official acknowledged that comments referencing the Wuhan Institute of Virology (WIV) and ivermectin had been removed as \"off topic\" beneath an NIH post concerning its initiative to end structural racism. The official wrote that NIH had \"examples of other instances where we have hidden comments that were off topic,\" specifically citing comments about \"the Wuhan Institute of Virology and Ivermectin that were hidden for being off topic.\"",
+          "facts": [
+            {
+              "text": "An NIH official stated that comments referencing the WIV and ivermectin were removed as \"off topic.\"",
+              "cites": [
+                "nihhid-h1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nihhid-c2",
+          "number": 2,
+          "headline": "The agency's comment moderation reached COVID-related topics",
+          "body": "NIH identified and collected comments about Dr. Fauci and alleged vaccine misinformation, including comments reading \"ARREST ANTHONY FAUCI!!!!\" and \"#firefauci,\" as part of an example set it assembled of \"inappropriate\" and \"off topic\" content on its pages.",
+          "facts": [
+            {
+              "text": "NIH collected examples of comments including \"ARREST ANTHONY FAUCI!!!!\" and \"#firefauci\" as \"inappropriate\" and \"off topic\" content.",
+              "cites": [
+                "nihhid-h2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nihhid-c3",
+          "number": 3,
+          "headline": "NIH used both automated filters and manual review to moderate public comments",
+          "body": "The records describe NIH's reliance on keyword filters and state that agency personnel also manually removed comments before the litigation began. NIH paused that manual process after the lawsuit was filed but drafted language stating that it \"intends to resume manual comment moderation following a resolution of the parties summary judgment motions, if consistent with the Court's order resolving those motions.\"",
+          "facts": [
+            {
+              "text": "NIH paused manual moderation after the lawsuit but drafted language stating it intended to resume after the summary-judgment ruling.",
+              "cites": [
+                "nihhid-h3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nihhid-c4",
+          "number": 4,
+          "headline": "Officials discussed adding new content-filtering keywords",
+          "body": "According to the records, NIH and Justice Department attorneys considered the agency's ability to add new keyword filters that they described as \"neutral.\" Their communications noted that such filters could \"prevent discussion about a broad topic, such as animal testing generally or COVID vaccinations generally.\"",
+          "facts": [
+            {
+              "text": "DOJ and NIH communications noted that new keyword filters they described as \"neutral\" could prevent discussion of \"COVID vaccinations generally.\"",
+              "cites": [
+                "nihhid-h4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nihhid-c5",
+          "number": 5,
+          "headline": "Government attorneys discussed the First Amendment implications",
+          "body": "Government attorneys noted that a court could determine NIH's Facebook and Instagram pages were public forums and prohibit content-based restrictions. Internal documents state that if the court \"concludes that the NIH social media pages are public forums, and that no 'content-based restrictions' are allowed,\" NIH would lose discretion to filter speech. The records indicate the internal discussions addressed NIH's ability to remove comments it considered unrelated to its posts.",
+          "facts": [
+            {
+              "text": "DOJ noted that a public-forum designation could prohibit content-based restrictions on NIH's Facebook and Instagram pages.",
+              "cites": [
+                "nihhid-h5"
+              ]
+            }
+          ]
+        }
+      ],
+      "highlights": [
+        {
+          "id": "nihhid-h1",
+          "label": "NIH official describes WIV and ivermectin comments removed as off topic",
+          "pages": [
+            6,
+            6
+          ]
+        },
+        {
+          "id": "nihhid-h2",
+          "label": "NIH example set of inappropriate/off-topic comments including Fauci references",
+          "pages": [
+            50,
+            50
+          ]
+        },
+        {
+          "id": "nihhid-h3",
+          "label": "NIH drafted language stating intent to resume manual moderation after summary judgment",
+          "pages": [
+            72,
+            72
+          ]
+        },
+        {
+          "id": "nihhid-h4",
+          "label": "DOJ/NIH communications on keyword filters that could prevent COVID vaccination discussion",
+          "pages": [
+            5,
+            5
+          ]
+        },
+        {
+          "id": "nihhid-h5",
+          "label": "DOJ note that a public-forum ruling could prohibit content-based restrictions",
+          "pages": [
+            3,
+            3
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "id": "nihhid-h1",
+          "label": "NIH official describes WIV and ivermectin comments removed as off topic",
+          "pages": [
+            6,
+            6
+          ],
+          "excerpt": "Question- What date did NIH remove the Instagram filters #stopanimaltesting, #stoptesting, and #stoptestingonanimals? We have not done that yet, but can be done immediately.\n\n2. To follow-up on the inquiry about pro-animal testing comments, the DOJ would like to make the argument that the NIH doesn’t have a policy of targeting anti-animal testing posts. Posts defending animal testing, as much as posts critical of animal testing, would not be permitted if they are off-topic, inflammatory, etc. I know you said you don’t have any examples of hiding pro-animal testing comments, but again, if we can include examples of where the filters caught some of those posts, whether separate posts or posts in response to an anti-animal testing post, that would help. If there are any issues where there might have been more debate that you could browse through to double check, such as maybe the beagle uproar, that would be helpful.\n\nWe’ll continue to look, but this is not a scenario that happens because people aren’t really posting pro-animal testing. However we do have examples of other instances where we have hidden comments that were off topic. For example we posted about NIH’s ending structural racism effort, and there were comments about Wuhan Institute of Virology and Ivermectin that were hidden for being off topic.\n\nThank you,\nSarah J. Imhoff, JD, MHSA\nSenior Attorney\nOffice of the General Counsel\nPublic Health Division, NIH Branch\n(direct)\n@nih.gov\n\nThis e-mail message is intended for the exclusive use of the recipient(s) named above. It may contain information that is protected, privileged, or confidential, and it should not be disseminated, distributed, or copied to persons not authorized to receive such information. If you are not the intended recipient, any dissemination, distribution, or copying is strictly prohibited. If you think you have received this e-mail message in error, please notify the sender immediately.\n\nFrom: Imhoff, Sarah (NIH/OD) [E]\nSent: Monday, December 6, 2021 7:07 PM\nTo: Kern, Anna (NIH/OD) [E] <          @nih.gov>\nCc: Spruill, Crystal (NIH/OD) [C] <          l@nih.gov>; Prince, Scott (NIH/OD) [E] <         @nih.gov>; Lankford,\nDavid (NIH/OD) [E] <           @od31tm1.od.nih.gov>; Myles, Renate (NIH/OD) [E] <       @mail.nih.gov>; Fine, Amanda\n(NIH/OD) [E] <              @nih.gov>; Polimeni, Lydia (NIH/OD) [E] <             @nih.gov>\nSubject: RE: PETA Lawsuit Update and Requests for Information\nImportance: High\nHi Anna and team,\n\nThank you so much! This is extremely helpful. I will work with DOJ on incorporating this information into the facts. Please see my responses below in red.\n\nAfter all your work, I already have a request for follow-up. The draft stipulation of facts we received from the Plaintiffs included a number of examples of specific comments that were hidden from NIH’s Facebook and Instagram. They attribute these hidden comments to NIH’s Facebook and Instagram filter lists. Interestingly, we have discovered that the HHS Facebook comments plaintiffs mention were likely filtered through Facebook’s own spam filter, as HHS does not filter “monkey” from its Facebook comments (as a reminder, Plaintiffs only claimed HHS’ Facebook blocked the word monkey and only gave a few examples). Due to this, DOJ is currently discussing removing HHS from the lawsuit with Plaintiffs, so then the only defendant would be NIH. Therefore, we’d like to confirm that these hidden comments were actually based on NIH’s own filters and not some other mechanism.\n\nI have attached a document of all of the examples Plaintiffs included. Could you please investigate the following:"
+        },
+        {
+          "id": "nihhid-h2",
+          "label": "NIH example set of inappropriate/off-topic comments including Fauci references",
+          "pages": [
+            50,
+            50
+          ],
+          "excerpt": "Office of the General Counsel\nPublic Health Division, NIH Branch\n(direct)\n@nih.gov\n\nThis e-mail message is intended for the exclusive use of the recipient(s) named above. It may contain information that is protected, privileged, or confidential, and it should not be disseminated, distributed, or copied to persons not authorized to receive such information. If you are not the intended recipient, any dissemination, distribution, or copying is strictly prohibited. If you think you have received this e-mail message in error, please notify the sender immediately.\n\nFrom: Kern, Anna (NIH/OD) [E] <            @nih.gov>\nSent: Wednesday, January 19, 2022 10:00 AM\nTo: Imhoff, Sarah (NIH/OD) [E] <             @nih.gov>\nCc: Spruill, Crystal (NIH/OD) [C] <            @nih.gov>; Prince, Scott (NIH/OD) [E] <          @nih.gov>; Lankford,\nDavid (NIH/OD) [E] <           @od31tm1.od.nih.gov>; Myles, Renate (NIH/OD) [E] <        @mail.nih.gov>; Polimeni, Lydia\n(NIH/OD) [E] <                @nih.gov>; Fine, Amanda (NIH/OD) [E] <              @nih.gov>; Haley Spencer\n<            @palladianpartners.com>\nSubject: RE: PETA Lawsuit Update and Requests for Information\nHi Sarah,\nPlease see the answers to your questions below:\n\n1. Were the twitter posts on the 10/3/14 discussion on brain health linked below posted directly on NIH’s Twitter account main page? Or was there a separate “chat” where these were posted? Plaintiffs want to know if anyone that went to the NIH’s twitter account during that time would have seen those posts.\n\nYou cannot post to someone’s page on Twitter in the same way you can on Facebook. On Twitter, you can either reply to someone’s tweet (aka tweet thread) or tweet under an established hashtag. The hashtag is a way to filter and organize tweets across Twitter by creating a feed with only those tweets using the same hashtag. It’s a way to create a conversation on the platform. The hashtag for the chat was established by the NIH so that all chat participants could see the conversation around brain health.\n\nPETA posted both to NIH tweets and used the hashtag in this scenario. Participants would be looking at the tweets appearing on the hashtag (i.e. the conversation) and would have seen PETA’s posts, and those following the tweet thread would have also seen PETA’s posts. This means there would be no way to follow the information on the Twitter chat without being disrupted by the posts and being forced to work around them to get the relevant health information.\n\n2. Are you aware of complaints we’ve received against other types of posts, unrelated to animal testing? E.g., posts concerning Dr. Fauci, or posts concerning vaccine misinformation? I know I’ve asked this before, but Plaintiffs specifically want to know if the complaints NIH receives are really focused on PETA, or if NIH received complaints about inflammatory posts on a variety of subjects. I think Plaintiffs want to make the argument that NIH is targeted animal rights posts over other inflammatory posts when they are equally inappropriate. Since Plaintiffs want this answer as part of our fact stipulation negotiations, I think we have to provide it.\n\nYes – we’ve received complaints about other inappropriate and/or off topic content that is not related to animal testing. Please see the screenshots and links to posts below.\n\nhttps://www.facebook.com/43331696829/posts/10159317371801830/?d=n\nhttps://www.facebook.com/43331696829/posts/10159342469336830/?d=n\nhttps://www.facebook.com/100064843296393/posts/239873164850792/?d=n\nhttps://www.facebook.com/100064843296393/posts/251454613692647/?d=n\nhttps://www.facebook.com/100064843296393/posts/255266059978169/?d=n\nhttps://www.facebook.com/100064843296393/posts/255956623242446/?d=n"
+        },
+        {
+          "id": "nihhid-h3",
+          "label": "NIH drafted language stating intent to resume manual moderation after summary judgment",
+          "pages": [
+            72,
+            72
+          ],
+          "excerpt": "Once Plaintiffs’ complaint was filed, NIH paused its efforts to manually hide comments consistent with its comment moderation guidelines. Prior to this litigation, NIH did engage in manual comment hiding— however, due to resource constraints of the COVID-19 pandemic, these efforts were limited—although it principally relied upon its keyword filters to ensure compliance with its comment moderation guidelines. If NIH had the resources to manually moderate its social media accounts on a more consistent basis, it would have done so. NIH intends to resume manual comment moderation following a resolution of the parties summary judgment motions, if consistent with the Court’s order resolving those motions.\n\nFrom: Kern, Anna (NIH/OD) [E]\nSent: Tuesday, January 25, 2022 11:53 AM\nTo: Imhoff, Sarah (NIH/OD) [E] <             @nih.gov>\nCc: Spruill, Crystal (NIH/OD) [C] <            @nih.gov>; Prince, Scott (NIH/OD) [E] <         @nih.gov>; Lankford,\nDavid (NIH/OD) [E] <           @od31tm1.od.nih.gov>; Myles, Renate (NIH/OD) [E] <        @mail.nih.gov>; Polimeni,\nLydia (NIH/OD) [E] <                @nih.gov>; Fine, Amanda (NIH/OD) [E] <             @nih.gov>; Haley Spencer\n<            @palladianpartners.com>\nSubject: RE: PETA Lawsuit Update and Requests for Information\nHi Sarah,\nJust confirming receipt and that we are working on these responses. Thanks!\nAnna\nFrom: Imhoff, Sarah (NIH/OD) [E] <              @nih.gov>\nSent: Monday, January 24, 2022 5:09 PM\nTo: Kern, Anna (NIH/OD) [E] <          @nih.gov>\nCc: Spruill, Crystal (NIH/OD) [C] <            @nih.gov>; Prince, Scott (NIH/OD) [E] <          @nih.gov>; Lankford,\nDavid (NIH/OD) [E] <           @od31tm1.od.nih.gov>; Myles, Renate (NIH/OD) [E] <        @mail.nih.gov>; Polimeni, Lydia\n(NIH/OD) [E] <                @nih.gov>; Fine, Amanda (NIH/OD) [E] <              @nih.gov>; Haley Spencer\n<            @palladianpartners.com>\nSubject: RE: PETA Lawsuit Update and Requests for Information\nHi Anna,\n\nThanks so much! We are getting close to finalizing the fact stipulation. Hopefully by Friday but possibly next week if necessary. I have one needed clarification about Twitter, and would like your team to review some language about manual moderation to see if you have any feedback or edits.\n\nWe initially did not want to include any detail about manual moderation, but this seems to be a sticking point for Plaintiffs. We think they want to focus on non-animal rights comments that violate NIH’s comment guidelines and argue that NIH is only targeting animal rights comments, and will use the presence of these other extreme comments as their argument. The DOJ and I are starting to be ok with including a statement about manual moderation because we can easily explain why these other off topic comments exist- we can say that we didn’t catch them because of lack of resources, and that we may hide those comments and look into adopting new filters to catch similar comments for in the future if the court’s decision permits.\n\nIf you could get back to me on the below by Wednesday COB if possible that would be great, or Thursday morning I think would be ok too. Thank you!\n\n1. Re: PETA on the NIH Twitter chat—can users see that whole Twitter chat? Plaintiffs claimed they may want context for the complaints, but asserted they couldn’t necessarily view the whole chat. Is that true?"
+        },
+        {
+          "id": "nihhid-h4",
+          "label": "DOJ/NIH communications on keyword filters that could prevent COVID vaccination discussion",
+          "pages": [
+            5,
+            5
+          ],
+          "excerpt": "From: Imhoff, Sarah (NIH/OD) [E] <             @nih.gov>\nSent: Wednesday, December 8, 2021 6:32 PM\nTo: Kern, Anna (NIH/OD) [E] <          @nih.gov>\nCc: Spruill, Crystal (NIH/OD) [C] <          l@nih.gov>; Prince, Scott (NIH/OD) [E] <         @nih.gov>; Lankford,\nDavid (NIH/OD) [E] <           @od31tm1.od.nih.gov>; Myles, Renate (NIH/OD) [E] <       @mail.nih.gov>; Fine, Amanda\n(NIH/OD) [E] <              @nih.gov>; Polimeni, Lydia (NIH/OD) [E] <             @nih.gov>\nSubject: RE: PETA Lawsuit Update and Requests for Information\nHi,\n\nI want to clarify my answer below to #1. I just heard from DOJ that they’d prefer holding on adding any new keywords to the filter list for right now. It would be easier to just litigate with the universe we have, rather than change the facts at a later stage. However, our fact stipulation will expressly reserve the right for NIH to add content neutral keyword filters to capture posts that violate the comment guidelines in the future.\n\nPlease let me know if you have any further questions about this point.\nThank you,\nSarah J. Imhoff, JD, MHSA\nSenior Attorney\nOffice of the General Counsel\nPublic Health Division, NIH Branch\n(direct)\n@nih.gov\n\nThis e-mail message is intended for the exclusive use of the recipient(s) named above. It may contain information that is protected, privileged, or confidential, and it should not be disseminated, distributed, or copied to persons not authorized to receive such information. If you are not the intended recipient, any dissemination, distribution, or copying is strictly prohibited. If you think you have received this e-mail message in error, please notify the sender immediately.\n\nFrom: Imhoff, Sarah (NIH/OD) [E]\nSent: Monday, December 6, 2021 9:52 PM\nTo: Kern, Anna (NIH/OD) [E] <          @nih.gov>\nCc: Spruill, Crystal (NIH/OD) [C] <          @nih.gov>; Prince, Scott (NIH/OD) [E] <         @nih.gov>; Lankford,\nDavid (NIH/OD) [E] <           @od31tm1.od.nih.gov>; Myles, Renate (NIH/OD) [E] <      @mail.nih.gov>; Fine, Amanda\n(NIH/OD) [E] <              @nih.gov>; Polimeni, Lydia (NIH/OD) [E] <            @nih.gov>\nSubject: RE: PETA Lawsuit Update and Requests for Information\nHi team,\n\nI also reviewed the document you sent over and have a few follow-up responses/questions:\n\n1. For the Instagram filters #stopanimaltesting, #stoptesting, and #stoptestingonanimals, NIH chose option #1- . Remove the above filters and use a different neutral keyword hashtag to achieve the same effect to help stop the barrage of comments from PETA, such as #testing or #animals, if this would work. You asked “Can we add filters in the future as long as they’re neutral?” Answer- As things currently stand with our litigation strategy, NIH can add neutral filters now and in the future. If the court issues an injunction based on a ruling that NIH’s social media pages are designated public forums, it is possible NIH would not be able to include neutral filters to prevent discussion about a broad topic, such as animal testing generally or COVID vaccinations generally."
+        },
+        {
+          "id": "nihhid-h5",
+          "label": "DOJ note that a public-forum ruling could prohibit content-based restrictions",
+          "pages": [
+            3,
+            3
+          ],
+          "excerpt": "Hi everyone,\n\nI apologize for the confusion- my comments about the effect of losing the lawsuit – specifically the last two sentences of my prior email- need to be modified after further discussion with DOJ (yes at 11pm). I struck these sentences out below.\n\nThe effect of NIH losing the lawsuit depends on how the Judge ultimately chooses to frame the injunction. It is more likely than not that the injunction would specifically target (i) the animal-testing filters and/or (ii) all efforts to target animal testing comments. Of course, there’s always a chance that a Judge can issue a broad injunction that, say, concludes that the NIH social media pages are public forums, and that no “content-based restrictions” are allowed, i.e. moderating any comments based on subject matter.\n\nI hope this helps clarify that there are multiple options of how a judge could rule if NIH loses. Happy to discuss further on the call.\n\nThanks again,\nSarah J. Imhoff, JD, MHSA\nSenior Attorney\nOffice of the General Counsel\nPublic Health Division, NIH Branch\n(direct)\n@nih.gov\n\nThis e-mail message is intended for the exclusive use of the recipient(s) named above. It may contain information that is protected, privileged, or confidential, and it should not be disseminated, distributed, or copied to persons not authorized to receive such information. If you are not the intended recipient, any dissemination, distribution, or copying is strictly prohibited. If you think you have received this e-mail message in error, please notify the sender immediately.\n\nFrom: Imhoff, Sarah (NIH/OD) [E]\nSent: Wednesday, December 8, 2021 10:57 PM\nTo: Fine, Amanda (NIH/OD) [E] <              @nih.gov>; Kern, Anna (NIH/OD) [E] <                       @nih.gov>\nCc: Spruill, Crystal (NIH/OD) [C] <           @nih.gov>; Prince, Scott (NIH/OD) [E] <                        @nih.gov>; Lankford,\nDavid (NIH/OD) [E] <           @od31tm1.od.nih.gov>; Myles, Renate (NIH/OD) [E] <                      @mail.nih.gov>; Polimeni,\nLydia (NIH/OD) [E] <                @nih.gov>\nSubject: RE: PETA Lawsuit Update and Requests for Information\nHi Amanda,\n\nThank you very much. I’m not sure we can get through everything in 30 minutes, but we can try. Lets tentatively set from 12:30-1pm.\n\nAs to your comment that you haven’t stopped the Instagram filters #stopanimaltesting, #stoptesting, and #stoptestingonanimals yet, can you please double check to confirm these are still on the list? I just checked NIH’s most recent Instagram posts from my own personal Instagram account and I see #stoptestingonanimals and #stopanimaltesting comments. If this is still on the filter list, then this adds confusion as to why these comments are not hidden. For example, I see a #stoptestingonanimals on the December 3rd post about the POTUS briefing and on the December 3rd post about the placenta image. I also see a #stopanimaltesting on the November 19th post on Marsha’s Alzheimer’s Caregiver story.\n\nEssentially, your statement about the lawsuit is accurate, but only for moderating off topic animal testing comments. The lawsuit is about the animal-related keyword filters. To not fight the lawsuit, NIH would have to stop all animal-related"
         }
       ]
     },
