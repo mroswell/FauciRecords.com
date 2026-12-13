@@ -1,0 +1,45 @@
+Released by Chairman Rand Paul
+November last year, the authors clarify that RATG13 sequence is the full virus sequence collected from bat
+sample 4991.
+However, the newly uncovered thesis by Ping, raises new questions on the raw data in regards to the RATG13
+sequence and its relationship to the 4991 sample. In the thesis the full sequence of bat sample 4991 is shown to
+be 75,4% identical in the spike gene compared to SARs-CoV Tor2.
+Table 3.2 Comparison of ORF amino acid identities between bat SARSr-CoVs and human
+SARS-CoV Tor2.
+CoV ORFla S ORF3 E M ORF6 ORF7 ORF8 WN
+LY Ral 1/Yunnan 95.8 892 90.8 98.6 97.7 952 942 154 978
+WIV16/Yunnan 98.0 %8 97.0 1000 98.1 92.0 950 16.1 99.5
+WIV1/Yunnan 97.9 92.1 96.7 1000 98.1 93.6 950 169 99.7
+Rs4084/Y unnan 97.9 898 97.0 986 98.1 968 959 85.9 99.5
+Anlong-103/Guizhou 98.1 7994 89.7 100.0 986 96.8 95.0 31.8 983
+Rp3/Guangxi 96.5 %.5 83.5 100.0 972 92.0 950 154 97.8
+HKU3-7/Guangdong 94.0 73.1 82.8 986 972 920 934 154 98.1
+HKU3-I/Hong Kong 94.1 7.9 81.7 100.0 986 936 942 147 964
+Rfl/Hubei 94.0 76.6 86.1 96.0 97.7 93.6 918 239 95.4
+Jiyuan-84/Henan 94.0 76.8 868 96.0 97.7 92.0 942 253 96.2
+Rp/Shaanxi 95.4 79.0 824 973 968 92.0 926 154 97.8
+HeB2013/Hebei 94.1 768 87.2 960 97.7 93.6 934 25.3 96.2
+JL2012/Jilin 93.2 46 86.1 973 972 873 90.1 NA 95.7
+Ra499]_ Yunnan 80.0 5.4 73.8 94.7 99 666 836 126 90.5
+Rs5725_ Yunnan 98.2 48 97.0 100.0 100.0 1000 959 31.1 NC
+Rs8561_Guangdong 80.4 5.2 70.5 94.7 896 682 836 126 92.8
+Rsi41456 Guangxi 96.1 7.6 83.5 98.6 986 888 942 163 98.1
+BM48-3 1/Bulgaria 80.8 4.7 69.0 92.1 885 492 565 NP 87.2
+NA, not available; NP, not present; NC, not complete.
+This indicates that bat sample 4991 is not fully identical to RATG13 across the genome, as the RATG13 Spike
+is shown to be 76.59 percent identical to SARS-CoV Tor2 in the spike gene, thereby deviating by 1.1 percent.
+DISCLAIMER: This e-mail is confidential and should not be used by anyone who is not the original intended
+recipient. If you have received this e-mail in error please inform the sender and delete it from your mailbox or
+any other storage mechanism. Springer Nature Limited does not accept liability for any statements made which
+are clearly the sender's own and not expressly made on behalf of Springer Nature Ltd or one of their agents.
+Please note that Springer Nature Limited and their agents and affiliates do not accept any responsibility for
+viruses or malware that may be contained in this e-mail or its attachments and it is your responsibility to scan
+the e-mail and attachments (if any).
+Springer Nature Limited. Registered office: The Campus, 4 Crinan Street, London, N1 9X W. Registered
+Number: 00785998 England.
+Disclaimer
+This communication, together with any attachment, may contain confidential and/or proprietary information (including without limitation copyright material
+and/or other intellectual property) and is intended only for the person(s) and/or entity(ies) to whom it is addressed. If you are not the intended recipient of
+this communication, or if you received it in error, you should not disseminate, distribute or copy this communication and you are asked to kindly delete it and
+promptly notify us. Any copying, use, disclosure or distribution of any part of this communication or taking any action in reliance on the contents of this
+communication, unless duly authorized by or on behalf of EcoHealth Alliance, is strictly prohibited and may be unlawful.

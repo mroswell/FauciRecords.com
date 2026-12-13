@@ -1,0 +1,30 @@
+                                Released by Chairman Rand Paul
+
+
+
+
+In vivo base editing by a single intravenous vector injection for
+treatment of hemoglobinopathies
+Chang Li, … , Evangelia Yannaki, André Lieber
+JCI Insight. 2022. https://doi.org/10.1172/jci.insight.162939.
+
+ Research   In-Press Preview Hematology        Stem cells
+
+Individuals with beta-thalassemia or Sickle Cell Disease and hereditary persistence of fetal hemoglobin (HPFH)
+possessing 30% HbF appear to be symptom-free. Here, we used a non-integrating HDAd5/35++ vector expressing a
+highly efficient and accurate version of an adenine base editor (ABE8e) to install, in vivo, a -113A>G HPFH mutation in
+the gamma-globin promoters in “healthy” CD46/β-YAC mice carrying the human β-globin locus. Our in vivo hematopoietic
+stem cell (HSC) editing/selection strategy involves only subcutaneous and intravenous injections and does not require
+myeloablation and HSC transplantation. In vivo HSC base editing in CD46/β-YAC mice resulted in >60% -113A>G
+conversion with 30% γ-globin of human beta globin expressed in 70% of erythrocytes. Importantly, no off-target editing at
+sites predicted by CIRCLE-Seq or in silico was detected. Furthermore, no critical alterations in the transcriptome of in vivo
+edited mice were found by RNA-seq. In vitro, in HSCs from beta-thalassemia and Sickle Cell Disease patients,
+transduction with the base editor vector mediated efficient -113 A>G conversion and reactivation of γ-globin expression
+with subsequent phenotypic correction of erythroid cells. Because our in vivo base editing strategy is safe and technically
+simple, it has the potential for clinical application in developing countries where hemoglobinopathies are prevalent.
+
+
+
+
+Find the latest version:
+https://jci.me/162939/pdf

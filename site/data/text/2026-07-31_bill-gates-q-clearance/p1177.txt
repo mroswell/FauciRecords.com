@@ -1,0 +1,54 @@
+                                             Released by Chairman Rand Paul
+
+
+
+PA N D E M I C I - T H E F I R S T M O D E R N PA N D E M I C
+
+
+
+
+Testing becomes extremely important as a country considers opening up. You want to have so much testing going
+on that you see hot spots and are able to intervene by changing policy before the numbers get large. You don’t want
+to wait until the hospitals start to fill up and the number of deaths goes up.
+
+Basically, there are two critical cases: anyone who is symptomatic, and anyone who has been in contact with
+someone who tested positive. Ideally both groups would be sent a test they can do at home without going into a
+medical center. Tests would still be available in medical centers, but the simplest is to have the majority done at
+home. To make this work, a government would have to have a website that you go to and enter your circumstances,
+including your symptoms. You would get a priority ranking, and all of the test providers would be required to make
+sure they are providing quick results to the highest priority levels. Depending on how accurately symptoms predict
+infections, how many people test positive, and how many contacts a person typically has, you can figure out how
+much capacity is needed to handle these critical cases. For now, most countries will use all of their testing capacity
+for these cases.
+
+There will be a temptation for companies to buy testing machines for their employees or customers. A hotel or
+cruise ship operator would like to be able to test everyone even if they don’t have symptoms. They will want to get
+PCR machines that give quick results or the rapid diagnostic test. These companies will be able to bid very high
+prices—well above what the public health system would bid—so governments will have to determine when there
+is enough capacity to allow this.
+
+One assumption is that people who need to get tested will isolate themselves and quarantine those in their
+household. Some governments police this carefully, whereas others simply assume people will follow the
+recommendation. Another issue is whether a government provides a place for someone to isolate themselves
+if they can’t do it at their home. This is particularly important if you have older people in close quarters at
+your house.
+
+
+C O N TA C T T R A C I N G
+
+I mentioned in the testing section that one of the key priorities for testing is anyone who has been in close contact
+with someone who has tested positive. If you can get a list of these people quickly and make sure they are prioritized
+for a test like the PCR test (which is sensitive enough to detect a recent infection), then these people can isolate
+themselves before they infect other people. This is the ideal way of stopping the spread of the virus.
+
+Some countries, including China and South Korea, required patients to turn over information about where they
+have been in the last 14 days by looking at GPS information on their phone or their spending records. It is unlikely
+that Western countries will require this. There are applications you can download that will help you remember
+where you have been; if you ever test positive, then you can voluntarily review the history or choose to share it with
+whoever interviews you about your contacts.
+
+A number of digital approaches are being proposed where phones detect what other phones are near them.
+(It would involve using Bluetooth plus sending a sound out that humans can’t hear but that verifies that the two
+
+
+                                                                                                                      10

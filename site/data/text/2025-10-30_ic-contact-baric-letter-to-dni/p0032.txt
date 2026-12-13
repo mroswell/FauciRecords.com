@@ -1,0 +1,31 @@
+2019-nHCoV S Glycoprotein RBD Interface Residues
+WUCV S-RBD ACE2 Interface Residues*
+
+sanscv TPR Tv YY CPN VPN Yt rT) e Ty Use
+CUHK-W1 Pe ev ee ee ae.
+G03 pecto ach oe bad s bee sess:
+HC/Sz/61/03 ey Tein ae [¢ | y |} bACE2
+wvis tt frei vty Mme [wiv tw iv [r| ns [eli cacee
+Rs3367 PANN on [ey
+eee. bees mACE2
+Te ae
+
+5/14 PDF2386— | TN Pit o | vy] k Mm ri] v |G) y |
+
+Conserved &,
+
+Sites SE ea 11-12/14 Contact
+Ts fwly | o Mer | vio | y yee Sites
+rE ee ES
+HKU3 v
+Rm1 | Ps [ayes || use
+fe Py| hACE2
+Rea ZZ ka bACE2
+273, Cd Y _s nv HA cACE2
+
+*Conservations based on BLOSUM62 Matrix eee eas
+| No |
+14 Contact Interface Residues that interact with ACE2 Receptor /mMACE2 |
+Variation across the contact interface residues can alter orthologue ACE2 Usage
+Change Intermediate Host?
+Sas

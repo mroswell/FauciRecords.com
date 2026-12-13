@@ -1,0 +1,44 @@
+Released by Chairman Rand Paul
+Professor, Fred Hutchinson Cancer Research Center
+Investigator, Howard Hughes Medical Institute
+From: 41EAN owh.iov.cn>
+Date: Saturday, March 12, 2022 at 7:01 PM
+To: Bloom PhD, Jesse D Po tredhutch or >
+Co: AAee EB own iov.cn>, Jaa) HRS eT 2 al ce i@ecohealthalliance.org>, Peter Daszak
+ecohealthalliance.org>
+Subject: Re: Re: RaTG13 sequence?
+Sorry, | missed the email address of Peter.
+The TG13 sequence was not complete at its first publication, the missing parts are the 5' and 3' end. We are confident
+about our sequencing and you can find all the original data in the GenBank, including from NGS and PCR amplification
+sequencing. We submitted the original data later than the full-length genome, it's not because we wanted to hide
+something as someone speculated. | feel extremely sad to see those speculation regarding TG13. After COVIS-19, we
+have tried to work on the ACE2 utilization of TG13 with pseudovirus and binding assay and we have the same results with
+the published ones and yours. Recently, we have tried to work on recombinant virus based on WIV1 backbone, we couldn't
+rescue the WIV1-TG13-spike neither. That's mean the TG13 has a low binding affinity to human ACE2, that's the truth, the
+only truth!
+Best regards,
+Zhengli,
+-—-—- FRAT
+AtEX:"Bloom PhD, Jesse D" Re onutap
+ACIK AY |) :2022-03-13 10:35:05 (HHA)
+WEA: "AQ ERR" wh.iov.cn>
+fbi: "HAs" wh.iov.cn>, "al fiS" EE own.iov.cn>, "25 \q), a" f@ecohealthalliance.org>
++l: Re: RaTG13 sequence?
+Hi Zhengli,
+| think you accidentally sent your message to me rather than to Peter Daszak. Anyway, here is a PDF of the article with the
+recent interview where he says RaTG13 isn’t sequenced correctly. Maybe he just means the termini of the RaTG13 genome that
+you updated with recent RACE sequencing?
+If you have any insight, let me know as people are definitely asking a lot about this after reading his interview.
+Thanks,
+Jesse
+Jesse Bloom
+Professor, Fred Hutchinson Cancer Research Center
+Investigator, Howard Hughes Medical Institute
+From: 4 ESN own iov.cn>
+Date: Saturday, March 12, 2022 at 6:05 PM
+To:
+Cc: Bloom PhD, Jesse D fo treahutch.org>, tage i own.iov.cn>, Jay ARS ER own. iov.cn>, 2 a) eR
+f@ecohealthalliance.org>
+Subject: Fw: RaTG13 sequence?
+Hi, Peter,
+| got the email below. I'm not able to read the article. What do you mean regarding the sequencing issue?

@@ -1,0 +1,22 @@
+Origins
+¢ Earlier Open Market Origin
+— Index case was not identified
+— most recent common ancestor (27 genomes)—pinpoints early Oct as the likely start
+of the outbreak (Kristian Andersen, an evolutionary biologist at the Scripps Research
+Institute)
+* People in rural areas, who live or work in near proximity of bat
+hibernacula
+— infected and traveled to Wuhan (visitors, etc.)
+— Transmit the disease to local residents, localized spread........noticed (MD)
+— Serological evidence of rural exposure settings (Virol Sin. 2018 Feb;33(1):104-107.)
+* Accidental Release
+— Institute of Virology (Wuhan) Studies SARS-group 2B bat Coronaviruses
+— Sequenced 1,000s of SARS-like group 2B bat coronaviruses
+— Cultured multiple group 2B bat coronaviruses (pre-epidemic strains)
+* Do this work under BSL2 conditions; despite virus use of hACE2 receptor growth in
+primary human airway epithelial cells
+* J Virol 2016 Jul 15; 90(14): 6573-6582
+— They have reported a bat virus that is similar to 2019-nHCovV, which contains big
+deletions in RBD, not sure when
+— They had not specifically reported on any virus like 2019-nHCoV (RNAseq data?)
+a

@@ -1,0 +1,209 @@
+                        A                                                      Released by Chairman Rand Paul
+                                                                                               B
+                                                                     Cas-OFFinder                                                                                                      Cas-OFFinder
+
+
+                                                             76 OTSs in mouse genome                                                                                             89 OTSs in human genome
+
+                                                                   NGS for top 5 OTS                                                                                             NGS for top 5 OTS
+                                                                    (gDNA, week 16)                                                                                       (gDNA from Thal cells, day 18 ED)
+
+
+                                                                                                                                                                                                         non-transduced
+                            80                                                                                                                  80
+                                                                                                non-transduced                                                                                           HDAd-EF1α.ABE8e
+
+
+
+
+                                                                                                                  % of reads containing
+                                                                                                                                                60
+% of reads containing
+
+
+
+
+                            60
+
+
+
+
+                                                                                                                    A>G conversions
+                                                                                                HDAd-EF1α.ABE8e                                 40
+  A>G conversions
+
+
+
+
+                            40
+                            20                                                                                                                  20
+
+                        0.20                                                                                                              0.20
+                        0.15                                                                                                              0.15
+                        0.10                                                                                                              0.10
+                        0.05                                                                                                              0.05
+                        0.00                                                                                                              0.00
+                                          A5
+                                          A8
+                                         A19
+
+
+
+                                                                      A18
+
+                                                                             A4
+                                                                             A7
+                                                                            A18
+
+                                                                                      A4
+                                                                                      A5
+                                                                                      A7
+                                                                                     A18
+
+                                                                                                   A4
+                                                                                                   A8
+                                                                                                  A1 9
+                                         A10
+                                           1
+
+
+                                                                        1
+
+
+
+
+                                                                              0
+
+
+
+
+                                                                                       0
+
+
+
+
+                                                                                                    3
+
+
+
+
+                                                                                                                                                                           A5
+                                                                                                                                                                           A8
+                                                                                                                                                                          A19
+
+                                                                                                                                                                                      A5
+                                                                                                                                                                                      A8
+                                                                                                                                                                                     A19
+
+                                                                                                                                                                                              A5
+                                                                                                                                                                                              A8
+                                                                                                                                                                                             A19
+
+                                                                                                                                                                                                         A5
+                                                                                                                                                                                                        A19
+
+
+                                                                                                                                                                                                                  A5
+                                                                                                                                                                                                                 A18
+                                                                                                                                                                            1
+
+
+
+
+                                                                                                                                                                                       1
+
+
+
+
+                                                                                                                                                                                               1
+
+
+
+                                                                                                                                                                                                        A11
+                                                                                                                                                                                                          2
+
+
+
+                                                                                                                                                                                                                   1
+                                          A
+
+
+
+                                                                       A
+
+
+
+
+                                                                             A
+
+
+
+
+                                                                                      A
+
+
+
+
+                                                                                                   A
+
+
+
+
+                                                                                                                                                                           A
+
+
+
+
+                                                                                                                                                                                      A
+
+
+
+
+                                                                                                                                                                                              A
+
+
+
+                                                                                                                                                                                                         A
+
+
+
+
+                                                                                                                                                                                                                  A
+                                                                                                   mOTS4’                                                                            hOTS2      hOTS3   hOTS4    hOTS5
+                                                            mOTS1’   mOTS2’ mOTS3’     mOTS4’                                                                              hOTS1
+
+
+
+
+                                                                                                                                           % of reads containing indels    1.5
+                             % of reads containing indels
+
+
+
+
+                                                             1.5
+                                                                                                                                                                           1.0
+                                                             1.0
+                                                                                                                                                                           0.5
+                                                             0.5
+                                                                                                                                                                          0.20
+                                                            0.20
+                                                                                                                                                                          0.15
+                                                            0.15
+                                                                                                                                                                          0.10
+                                                            0.10
+                                                                                                                                                                          0.05
+                                                            0.05
+                                                                                                                                                                          0.00
+                                                            0.00
+                                                                                                                                                                                 1 2 3 4 5
+                                                                  1' 2' 3' 4' 5'                                                                                               TS TS TS TS TS
+                                                                TS TS TS TS TS                                                                                              h hO hO hO hO
+                                                                                                                                                                             O
+                                                               O O O O O
+                                                              m m m m m
+
+
+
+
+     Fig.10

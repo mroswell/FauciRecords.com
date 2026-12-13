@@ -1,0 +1,15 @@
+Common Features
+Pre-epidemic Group 2B SARS-like CoV
+¢ Origins: BATS
+¢ Use hACE2 Receptor for docking and entry
+— Use other ACE2 receptor orthologues for entry into different
+species
+° Grow efficiently in primary human airway epithelial
+cells, and small airway epithelial cells
+¢ Cause Acute Respiratory Disease Syndrome (ARDS) in
+humans and/or Animals
+— End stage lung disease with ~30% mortality rates
+_ © Cause an Age-Related Disease Phenotype
+— Characterized by Increased Virus Growth and Mortality in
+| immune senescent populations
+| "=e

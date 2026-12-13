@@ -1,0 +1,15 @@
+Baric Laboratory: 2019 nHCoV
+¢ 2019-nHCoV replicates and causes lethal disease by
+day 7 in C57BlI/6 hACE2 mice
+— Z. Shi-Institute of Virology, Wuhan China
+— Test variety of vaccines NIH VRC/CEPI, protective
+immunity in vivo
+— Test therapeutic hmABs and drugs
+¢ Chimeric SARS-like bat CoV SHC014 encoding the
+2019-nHCoV S glycoprotein spike
+— Building mouse adapted versions-mutations in RBD than
+enhance mACE2 interaction
+¢ 2019-nHCoV Reverse genetic Platform and
+recombinant viruses
+— Building mouse adapted versions-mutations in RBD than
+enhance mACE2 interaction

@@ -1,0 +1,11 @@
+Common Features
+Pre-epidemic Group 2B SARS-like CoV
+* Origins: BATS
+¢ Use hACE2 Receptor for docking and entry
+— Use other ACE2 receptor orthologues for entry into different
+species
+¢ Grow efficiently in primary human airway epithelial
+cells, and small airway epithelial cells
+|
+|
+—

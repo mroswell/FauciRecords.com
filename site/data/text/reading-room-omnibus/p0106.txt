@@ -1,0 +1,22 @@
+Released by Chairman Rand Paul
+Best regards,
+Zhengli,
+----- RAAB
+AtEAX:"Bloom PhD, Jesse D" ea
+AGIA AY [A] :2022-03-12 01:53:51 (FE HAN)
+Wee: ' wh.iov.cn" wh.iov.cn>, WE own.iov.cn" owt iov.cn>
+Hl: RaTG13 sequence?
+Hi Zhengli and Peng,
+| was just reading a new interview with Peter Daszak (https://theintercept.com/2022/03/1 1/covid-nih-ecohealth-peter-daszak-
+interview/). In it, he says there are parts of the RaTG13 genome that “aren’t correctly sequenced.”
+| was curious if you knew what he meant, in particular which parts are incorrect if the RaTG13 genome indeed isn’t correctly
+sequenced as Peter is saying.
+| was especially wondering if the errors might be in the spike? We’ve been using the RBDs in experiments, and finding it
+doesn't bind any bat ACE2s we have tested particularly well (see Figure 1b of https://www.nature.com/articles/s41586-022-
+04464-z_reference.pdf).
+| was wondering if this could be affected by whatever sequencing problems Peter is referring to?
+Thanks,
+Jesse
+Jesse Bloom
+Professor, Fred Hutchinson Cancer Research Center
+Investigator, Howard Hughes Medical Institute

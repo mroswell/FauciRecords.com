@@ -1,0 +1,37 @@
+Released by Chairman Rand Paul
+UNITED STATES GOVERNMENT INTERAGENCY aitit ‘ caine
+AGREEMENT (IAA) til 'e °
+Agreement Between Federal Agencies Fiscal Service
+Order Requirements and Funding Information (Order) Section LEAD. TRANSFORM. DELIVER.
+JAANumber AAI18027 001 00000 Servicing Agency's Agreement
+“GTaC#  Order# ~— Amendment #/Mod# Tracking Number (Optional)
+PRIMARY ORGANIZATION /OFFICE INFORMATION
+24, RequestingAgency | Servicing Agency
+Name Science and Technology Directorate
+Responsible Organization / Office
+Address [MD] Washington, D.C.
+ORDER REQUIREMENTS INFORMATION
+25. Order Action (Check One)
+New
+[J Modification (Mod) - List affected Order blocks being changed and explain the changes being made.
+For Example: for a performance period mod, state the new performance period for this Order in Block 27.
+Fill out the Funding Modification Summary by Line (Block 26) if the mod involves adding, deleting, or
+changing Funding for an Order Line.
+ia Cancellation - Provide a brief explanation for Order cancellation and fill in the Performance Period End
+ate for the effective cancellation date.
+26. Funding Modification Line # Line # Line # Total of Ai Other Total
+Summary by Line Lines (attach
+funding details)
+Original Line Funding | s2.5as9049| | | 52, 454,590.49 |
+Cumulative Funding
+Changes From Prior Mods
+addition (+) or reduction (-
+Funding ChangeforThisMod | =| gS
+TOTAL Modified Obligation. | $2,454.59049| | soon | $000 gp asa sana |.
+$0.00. TotalAdvanceAmount(-) | 0.00
+Net Modified Amount Due | $2,454.590.49
+27. Performance Period Start Date 08/15/2018 ‘End Date 08/14/2019
+For a performance period mod, insert MM-DD-YYYY MM-DD-YYYY
+the start and end dates that reflect the
+new performance period.
+FS Form 7600B (04-12) Department of the Treasury | Bureau of the Fiscai Service September 2016 - page 1 of 5

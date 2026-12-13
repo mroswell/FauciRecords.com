@@ -1,0 +1,27 @@
+UPDATE ON NEWLY DISCOVERED CORONAVIRUS
+FT sanscov | MERS COV | 2019nCo-V(SARI)
+
+Virion Structure Enveloped RNA virus Enveloped RNA virus Enveloped RNA virus
+Outbreak period 2003-2004 2012-present 2019-present
+Initial site of isolation Guangdong province, China Saudi Arabia Wuhan, China
+No. of countries/cases 29 27 18
+No. of cases (mortality) 8,096 (9.6%) 2,494 (~34%) ~5,934 (N=136)*
+No. of cases U.S. 8 2 (2014) 5 (WA, IL, CA, AZ)
+Reservoir (intermediate Bats (palm civet) Bats (dromedary camels) Bats (likely a zoonosis)
+host)
+Incubation period 2-7 days (range, 2-21) 2-7 (range, 2-14 days) 2-14 days (CDC, based on MERS)
+Infectivity, rho 1.8-3.0 0.3-1.3 Unknown, 2.5-3.8*
+Super spreaders Yes Yes (uncommon) Yes (1 case infected 14 HCW)
+Asymptomatic/mild No Rare Perhaps/Yes
+Spread
+Attack Rate 10.3% to 60% 4 to 20% ?, 80+% (one study)
+Transmission (including Droplet/Direct, Droplet/Direct, Droplet/Direct,
+to HCP) Airborne/Indirect? Airborne/Indirect? Airborne/Indirect?
+
+| Treatment (PEP) Supportive (none) Supportive (none) Supportive (none)*
+Infection Prevention* Airborne, contact, face Airborne, contact, face Airborne, contact, face shield
+
+shield shield
+*likely higher than SARS-CoV
+Ro>3.0 basically need to reduce reproductive rate by >75% to stop epidemic
+Seas

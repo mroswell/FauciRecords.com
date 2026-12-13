@@ -1,0 +1,38 @@
+Released by Chairman Rand Paul
+EcoHealth Alliance develops science-based solutions to prevent pandemics and promote conservation
+From: 4GiEFAN own iov.cn>
+Sent: Saturday, April 30,2022 8:45 AM
+To: Peter Daszak ecohealthalliance.org>; 4 )4), <f@ecohealthalliance.org>
+Ce: Jal Re wh.iov.cn>
+Subject: Fw: RE: RE: Matters Arising regarding your Nature paper
+Dear Peter,
+I hope you are doing well.
+I forward a recent email from Clare Thomas. This is one of emails from Clare asked by some scientists regarding the RaTG13 sequence.
+I believe Jessie Bloom is the leading scientist among them. We prepared a draft to explain to Clare what Jessie Bloom has done for us.
+Can you please help us to edit and snapshot some of his comments on Chinese Scientist on his Twitter?
+Best regards,
+Zhengli,
+----- ABE -——--
+AEX :"Clare Thomas" RE oO nature.com>
+AcIK AY [A):2022-04-29 17:38:47 (EHAR)
+WEA: WR owh.iov.cn" wh.iov.cn>
+= @: RE: RE: Matters Arising regarding your Nature paper
+Dear Zhengli,
+| hope you’re well. We’ve been contacted again by several scientists regarding some of the methodological details that you clarified
+at the end of last year. Some of these scientists are asking the same questions as the correspondent who submitted the Matters
+Arising. | think this information needs to be provided publicly. We can either do a correction to the paper to add these details, or the
+person who originally wrote to us has provided some helpful suggestions below for how these methods details can be added to the
+relevant databases (please see the suggestions below). This would be our preference. Could you please add the information, as
+indicated, and let me know when you’ve done it so that | can let them know? Please let me know if you have any questions.
+Thanks in advance,
+Clare
+Second and most importantly, it seems that the information that was provided to me in your email and in the Word
+document prepared by the laboratory of Shi Zheng-Li has still not been shared publicly by the authors.
+For example, a few days ago | was asked by researcher Moreno Colaiacov about the RaTG13 sample that was "gone" and
+yet used later for 5'RACE. Unfortunately | could not answer him because you told me that this information was confidential.
+It would be really nice for this information that has been shared with me to be made public.
+For example, would it be possible for the authors to include the information as metadata in NCBI GenBank?
+For example:
+1) Timeline information
+"Year 2017: Amplification of full-length RdRp gene and ORF8 gene
+Year 2018: NGS and gap filling of the genome sequence

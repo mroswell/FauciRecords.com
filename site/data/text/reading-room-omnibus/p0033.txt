@@ -1,0 +1,56 @@
+                                 Released by Chairman Rand Paul
+Cc: Shannon, Mike (NIH/OD) [E]                     @nih.gov>; Kearse, Deborah (NIH/OD) [E]                     @nih.gov>
+Subject: RE: Grant Questions - FBI Inquiry - 1-R01AI110964-01 - 2-R01AI110964-06
+Importance: High
+
+Good afternoon Emily,
+
+I’m following-up on this inquiry – originally the questions circled around the scientific terms of the grant and Erik Stemmy
+provided the context to the FBI. In a recent discussion with HHS OIG and the FBI, they noted they received information
+that the below-grant with Ecohealth Alliance was “suspended” or “terminated”. I’ve reviewed QVR and do not see an
+indication of that action other than the attached “Closeout of Award” email stating the end of the grant was 4/24/20 with
+a request for the FFR and FRPPR. Was this just a typical end of term closeout, or was it terminated early? If
+terminated/suspended, the OIG has the following questions:
+
+    1. What information did NIH/NIAID receive, and from whom, that noted a concern for continuing to fund this
+       research?
+    2. What was the reasoning for NIAID ending the grant and/or collaboration with Ecohealth Alliance?
+    3. What was communicated to the PI (Dr. Daszak) and/or Ecohealth?
+
+Please let me know if you’re able to provide this information.
+
+Thank you,
+Ashley
+
+
+Ashley M. Sanders, MPS
+Supervisor, DPI Program Investigations
+NIH, OMA, Division Program Integrity
+6011 Executive Blvd.
+Rockville, Maryland 20852
+Office:
+Cell:
+             @nih.gov
+
+
+
+
+From: Stemmy, Erik (NIH/NIAID) [E]                @nih.gov>
+Sent: Thursday, May 21, 2020 5:50 PM
+To: Sanders, Ashley (NIH/OD) [E]                  @nih.gov>; Linde, Emily (NIH/NIAID) [E]         @mail.nih.gov>
+Cc: Shannon, Mike (NIH/OD) [E]                     @nih.gov>
+Subject: RE: Grant Questions - FBI Inquiry - 1-R01AI110964-01 - 2-R01AI110964-06
+
+Hi Ashley,
+Since we’ll only have a short time on Tuesday I thought it might be helpful to provide the agent my responses to the
+original questions. There may be some misunderstanding of gain-of-function experiments, so hopefully this will clarify
+some things or at least provide a framework for our discussion next week.
+
+Thanks!
+Erik
+
+p.s. I’ve also pasted the response directly below in case there is an issue adding an attachment to an encrypted message.
+
+SF 424 AI110964-06 (received date 11/05/2018)
+Both SF 424s seem to be describing “gain of function” experiments. On page 192 of SF 424 AI110964-06 (received date
+11/05/2018) under P3CO Research, it indicates they are conducting gain of function of SARSr-CoV.

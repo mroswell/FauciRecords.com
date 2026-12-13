@@ -1,0 +1,50 @@
+Released by Chairman Rand Paul
+Information to share with OCPL
+Background:
+The attached summary statements are from the Scientific Review Group, also known as peer review, of
+the initial application (review conducted in 2013) and the review of the renewal application (review
+conducted in 2019). The summary statement is the official record of these reviews. NIH peer reviewers
+use a 9-point scale for scoring NIH grant applications. A score of 1 means exceptional and 9 means poor,
+with 5 considered an average score. Impact scores run from 10 to 90 and are based on the normalized
+average of all reviewer impact/priority scores. Generally speaking, impact scores of 10 to 30 are most
+likely to be funded; scores between 31 and 45 might be funded; and scores greater than 46 are rarely
+funded. Commented [SE([1]: Suggest adding a bullet that
+reviewer comments including risk to human subjects
+The review panel roster is posted publicly on the NIH website. These two rosters can be found: and potential overlap were address prior to award
+https://public.era.nih.gov/pubroster/preRosindex.era?AGENDA=265100&CID=102597 being made. This was documented in the 2014
+Checklist for RO1AI110964-01.
+https://public.era.nih.gov/pubroster/preRosindex.era?AGENDA=356932&CID=102597 Erik Stemmy
+2023-03-21 14:30:00
+Tough Q/As:
+Commented [SE([2]: Overlap was addressed via JIT:
+Did the NIH grant to EcoHealth Alliance with a subaward to WIV support ePPP research? fieldwork for the PREDICT program ended in June
+2014 and PREDICT fully ended in September 2014.
+e As these reviews show the research proposed in the grant application sought to understand how This award was funded 5/27/2014.
+bat coronaviruses evolve naturally in the environment to become transmissible to the human Erik Stemmy [2]
+population. This included studying viral diversity in bat reservoirs, surveying people who work in 2023-03-21 14:27:00
+live animal markets or other jobs with high exposure to wildlife for evidence of bat-coronavirus Commented [SE([3]: It needs to be noted that the
+infection and analyzing data to predict which newly discovered viruses pose the greatest threat “risk” evaluated in the human subjects section is in no
+to human health. way related to the chimeric virus work. This section
+ss 5 5 ee evaluates whether the risk of the research activities to
+. ssh did ne approve funding for research proposing to enhance SARS-CoV transmissibility or pepe iouneddwenth uc ihe hirer cubits
+virulence in humans in China or elsewhere. adequately addressed. In this case it was the blood
+The body of science produced under the grant, including the bat coronavirus sequences draws/sample collection and interview questions and
+identified by the researchers and published in the scientific literature, showed that the viruses did not involve any of the chimeric viruses. The risk
+studied were evolutionarily quite distant from SARS-CoV-2 and could not have been the source noted was the potential financial risk to subjects that
+of SARS-CoV-2. may have been involved in illegal wildlife trade
+potentially losing their source of income. See link
+\Vulnerabiliti es: | below for reviewer guidelines for HS protections:
+as https://grants.nih.gov/grants/peer/guidelines_general
+e Inthe 2013 review, critique number 3 mentions that a potential bverlap with EDICT was /Guidelines for the Review of the Human Subjects
+pdf
+noted.
+© Inthe same critique, there is a note that the potential isk to human subjects is not fully | SThigticowas add essed Wi the Iii subrnission:
+addressed and therefore, raises concerns|_ Erik Stemmy [3]
+© Inthe 2019 review, critique number 2 mentions that the letters from the two Chinese 2023-03-21 14:19:00
+institutions were jdentica Commented [SE([4]: The same general language
+was used for the two letters of support, but the
+scientific details of the roles of each institution were
+appropriately included in the other sections of the
+application.
+Erik Stemmy [4]
+2023-03-21 14:42:00
