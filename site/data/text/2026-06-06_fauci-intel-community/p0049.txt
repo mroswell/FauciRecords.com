@@ -1,0 +1,10 @@
+Figure Legends
+Figure 1. ​(​a​) Mutations in contact residues of the SARS-CoV-2 spike protein. The spike protein of
+SARS-CoV-2 (top) was aligned against the most closely related SARS-like CoVs and SARS-CoV. Key residues
+in the spike protein that make contact to the ACE2 receptor are marked with blue boxes in both
+SARS-CoV-2 and the SARS-CoV Urbani strain. (​b​) Acquisition of polybasic cleavage site and O-linked
+glycans. Both the polybasic cleavage site and the three adjacent predicted O-linked glycans are unique to
+SARS-CoV-2 and not previously seen in lineage B betacoronaviruses. Sequences shown are from NCBI
+GenBank, accession numbers MN908947, MN996532, AY278741, KY417146 and MK211376. The pangolin
+coronavirus sequences are a consensus generated from SRR10168377 and SRR10168378 (NCBI
+BioProject PRJNA573298)​29,30​.

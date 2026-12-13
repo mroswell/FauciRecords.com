@@ -1,0 +1,52 @@
+                        Released by Chairman Rand Paul
+
+
+
+with identification of Ebola Reston. Early attempts to characterize aerosol challenge are concentrated in
+the Russian literature with US researchers first reporting a challenge model in 1995. The first published
+vaccination reports of aerosol challenge date to 2008 with recombinant VSV-vectored vaccines to Ebola
+Zaire and Marburg that conferred protection, but without reported necropsy results. A single-dose of a
+recombinant adenovirus bivalent vaccine vector expressing Ebola Zaire and Sudan GPs was reported in
+2010 to protect against aerosolized Ebola Zaire, but only partially protect against aerosolized Ebola
+Sudan. Vaccine failure in the latter was reported (in published literature) to exhibit specific lung
+pathology. Finally, similar results were obtained with Ebola Zaire and Ebola Sudan specific, Venezuelan
+equine encephalitis virus replicon particle-based vaccines, in that protection against aerosolized Ebola
+Sudan required two doses, and a distinctive lung pathology was observed.
+
+Up to this point, NIAID had not specifically engaged with USAMRIID (or any other BSL4 facility to conduct
+aerosol challenge.
+
+
+What follows is an approximate timeline of NHP filovirus aerosol challenge with NIAID involvement.
+
+The earliest example of NIAID involvement with vaccine related aerosol challenge occurred in 2013 with
+the Vaccine Research Center (VRC) at USAMRIID. While NIAID generated vaccine constructs were
+protective to aerosol challenge, the specific challenge virus employed along with lack of necropsy data
+did not address the issue of lung pathology.
+
+In June of 2015, a former NIAID employee who had worked in the extramural filovirus program and now
+was employed by DOD’s Medical Countermeasures Systems – Joint Vaccine Acquisition Program (MCS-
+JVAP) contacted NIAID program staff regarding results of the VSV (Profectus) aerosol study and what
+appeared to be vaccine induced lung pathology, discussing the study findings verbally. At the next “filo
+tech team” (a weekly government only review of ongoing filovirus vaccine programs) meeting, two
+members of MCS-JVAP reviewed in some detail the Profectus data and expressed a desire to meet with
+NIAID and share all of the historical aerosol data that had been generated at United States Army Medical
+Research Institute of Infectious Diseases (USAMRIID) over the years. NIAID expressed an interest for
+involvement of the Defense Threat Reduction Agency (DTRA) along with any relevant aerosol results
+with the Merck rVSV vaccine the DoD had conducted. MCS-JVAP moved forward on arranging the larger
+meeting.
+
+While this meeting was being arranged, MCS-JVAP inquired about the feasibility of partnering on NIAID’s
+next available animal queue slot (scheduled for late November 2015) under our Task Order #8 (TO8)
+filovirus challenge to specifically address the question of vaccine platform impact on lung pathology
+during aerosol challenge. While Profectus declined to participate, other vaccine platforms were selected
+for evaluation. The study design was crafted with input from NIAID and MCS-JVAP, and was conducted
+at USAMRIID. In particular, the study employed the 7U version of Ebola Zaire, used only 100 pfu, and
+compared four vaccines in groups of four NHPs.
+
+NIAID finally met with a large DoD contingent on December 4th at USAMRIID with participation by MCS-
+JVAP, DTRA, and USAMRIID. All historical data with Ebola Zaire only were presented in chronological
+order. TO8 data which was incomplete and limited to feet-up / feet-down results with some gross
+pathology on non-survivors was presented. All government agencies in the room agreed that the FDA
+needed to be informed of these findings, with MCS-JVAP taking the lead. JVAP-MCS requested inclusion
+of the TO8 aerosol study to the FDA (along with DoD data). It was also discussed and agreed upon that

@@ -1,0 +1,52 @@
+                         Released by Chairman Rand Paul
+
+
+
+      Overview of the NIAID Filovirus Vaccine Program and Non-Human Primate Aerosol Challenge
+
+
+This report has been prepared in response to specific queries regarding NIAID’s involvement with non-
+human primate (NHP) filovirus aerosol challenge.
+
+Specific information requested about NIAID involvement in the Ebola NHP challenge studies:
+   1) What is the nature of NIAID’s collaboration with the DoD on these studies?
+   2) Did any NIAID money at all go into the performance of the aerosolized challenge studies?
+   3) If not aerosolized experiments, then what kind of experiments did we fund?
+   4) Who at NIAID is the responsible program person for those studies?
+   5) If NIAID participated in those studies, did anyone not realize that they likely would be classified?
+
+Background
+
+In 2006, the Department of Homeland Security (DHS) issued a Material Threat Determination (MTD) for
+both Ebola and Marburg viruses. Due to the lack of suitable candidate countermeasures and in the
+absence of specific product specific requirement guidance from the Public Health and Emergency
+Medical Countermeasures Enterprise (PHEMCE), NIAID expanded the basic science and translational
+portfolio to emphasize both vaccines and therapeutics. In 2013, the PHEMCE Filovirus Integrated
+Product Team (IPT) issued the “PHEMCE Product-Specific Requirements for Medical Countermeasures
+for Post-exposure Prophylaxis (PEP) and Treatment (TRT) for Marburg and Ebola Virus Diseases” which
+outlined the conceptualization of approaching a possible bioterrorist attack scenario which assumed an
+aerosol release and identified key threshold and objective requirements for consideration in evaluating
+potential countermeasures to address the threat. Specifically, post-exposure prophylaxis (for those with
+a known exposure, but without obvious symptoms of diseases) and treatment for those exhibiting signs
+and symptoms of disease were considered.
+
+N.B.: the 2014 West African Ebola outbreak will likely influence further evolution, refinement, and
+revision in the public health response to a potential bioterrorist related release along with the possibility
+of a widespread public health outbreak of a more traditional epidemiological pattern of transmission,
+but those discussions are still ongoing.
+
+NIAID’s emphasis (from a bioterrorist perspective) has been confined to treatment options with vaccine
+development focused on evaluating promising vaccine candidates that could be further developed for
+PEP (limited, preliminary data supporting this option became available around 2006-2008 timeframe).
+As such NIAID had obtained little direct experience in Ebola aerosol challenge with only isolated
+components of the overall program due to back and forth movement of DOD and NIAID personnel with
+incomplete knowledge of individual studies where aerosol challenge had been employed. Due to a
+combination of a less well developed animal model for aerosol challenge, suggestions of filovirus strain
+specific pathogenesis, confusion with the significance with 7U viral variants versus 8U viral variants
+differences between in vitro cell culture growth versus in vivo pathogenic effects, and uncertainty
+regarding dose effects by the aerosol route, the assorted collection individual, isolated studies were
+largely uninterpretable.
+
+Prior to 2013, NIAID’s knowledge of filovirus aerosol challenge data was derived exclusively from
+published literature and individual, anecdotal events related to specific studies and related by personnel
+who transitioned from the Department of Defense. The aerosol literature dates back to as early as 1992

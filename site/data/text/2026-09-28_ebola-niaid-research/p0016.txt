@@ -1,0 +1,55 @@
+                                 Released by Chairman Rand Paul
+
+       From: "Kurilla, Michael (NIH/NIAID) [E]"              @niaid.nih.gov>
+          To: "Fauci, Anthony (NIH/NIAID) [E]" <AFAUCI@niaid.nih.gov>
+         Cc: "Bryant, Paula (NIH/NIAID) [E]"                  @nih.gov>, "Lane, Cliff (NIH/NIAID) [E]"
+                       @niaid.nih.gov>
+     Subject: Re: Further thoughts on aerosol / vaccine vulnerability
+        Date: Sat, 12 Mar 2016 12:24:51 -0500
+  Importance: Normal
+
+
+Understood, although my line of reasoning was focused on the issue of classification for the aerosol results and why it
+makes no sense to classify.
+
+On the other hand, my reference to re-exposure in survivors was hypothetical in the sense of an aerosol challenge and not
+the more routine likelihood of natural infection. The situation of a natural filovirus outbreak is completely different and
+needs to be separated from the aerosol challenge, although I suspect some people will argue that large particle intranasal
+exposure is still an open question that should be addressed.
+
+
+
+
+From: Fauci, Anthony (NIH/NIAID) [E]
+Sent: Saturday, March 12, 2016 12:08 PM
+To: Kurilla, Michael (NIH/NIAID) [E]
+Cc: Bryant, Paula (NIH/NIAID) [E]; Lane, Cliff (NIH/NIAID) [E]
+Subject: RE: Further thoughts on aerosol / vaccine vulnerability
+
+See yellow highlight. You are still missing the point about the difference between bioterror exposure to aerosolized Ebola
+and an Ebola survivor getting re-exposed in the usual way in the natural exposure situation. The latter would almost
+certainly NOT be exposed to a 2.5 micron aerosolized virus that makes its way to the alveolar spaces without getting
+stopped in the nose or throat or even the trachea.
+
+From: Kurilla, Michael (NIH/NIAID) [E]
+Sent: Friday, March 11, 2016 1:21 PM
+To: Fauci, Anthony (NIH/NIAID) [E]
+Cc: Bryant, Paula (NIH/NIAID) [E]
+Subject: Further thoughts on aerosol / vaccine vulnerability
+
+Tony,
+
+The more I ponder this issue, the more I have come to the conclusion this has nothing to do with “revealing” a
+vulnerability.
+
+In the 1st case, we are not deploying a vaccine because there is no licensed vaccine, so what exactly is vulnerable? If we
+kept this finding a secret would DOD seriously consider deploying a vaccine that doesn’t perform as intended?
+
+2nd, what appears to be going on here is a common misperception I find with non-technical people who make the
+assumption that there is only “one” way to achieve immunity and therefore if a vaccine causes an adverse event (like lung
+pathology), then all vaccines will have this problem and vaccines are forever off the table. I don’t believe this is credible.
+The immune system is too diverse and redundant to have only “one” way. To do anything.
+
+What is really going on here is the specific immunological mechanism of immunity we are targeting with these vaccines
+has an associated adverse immunological response that will need to be characterized and factored out of the next
+generation of filovirus vaccine. Again, no vulnerability, just emerging science with new technical challenges.

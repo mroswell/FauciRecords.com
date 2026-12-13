@@ -1,0 +1,20 @@
+nucleotide
+1 2,000 4,000 6,000 8,000 10,000 12,000 1 4,000 16,000 18,000 20,000 22,000 24,000 26,000 28,000 29,903
+AMINO ACI a eannnnneenenennnnnsrsrrenentetnen tees ae en
+morn" 4190 200 390 400 500 600 700 800 900 1000 1100 1200 1265
+' : Se arenes polybasic cleavage site
+: : (b) “ss, 670 680 690777}
+. H ' . iO . .
+5 ‘ human — SARS-CoV-2 ial a we a
+H ‘ bat - RaTG13 Ki A s MG T aT Tikes re:
+: ‘ human ~ SARS-CoV EAT ra —---—--——
+: : bat-SARS-related-CoV ain ws) a ——————
+’ . bat- SARS-related-CoV MGHUAMEEEEETCIIA! s } ls jn-enn mene === ST SKS
+(a) : 460 470 480 490 500 H
+: 1 ' : ' : :
+human ~ SARS-CoV-2 g 8 jeicom + ommfe[ seme + on + + pommel
+bat — RaT@13 pol kk ASKIN FF BED RUGS ST MEBIESYSSG! ASG SK FC GNISGEIG! T SGURBAN! ¢ SVE! F BEY ovo F ov
+pangolin . a iu
+bat- SARS-related-CoV GvANNEYI R wEME Rom Ss XENON! p SVIREE n NOUN s ONINBGMIEOY! sp R@UUGNTODs cs A mMm- 1 7
+Dat-GARS-related-CoV SYK EMER 5 REMIND «MER > + MD REGEN SOMME + + S$ PEDEIGDK ep corp pom ALEWD COWDw F RRNBEES + + + 1 [Mom
+receptor binding domain ACE-2 contact-residues

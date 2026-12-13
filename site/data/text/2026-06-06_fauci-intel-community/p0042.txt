@@ -1,0 +1,42 @@
+domain (RBD), a kind of grappling hook that grips onto host cells, and the cleavage site, a
+molecular can opener that allows the virus to crack open and enter host cells.
+
+
+Evidence for natural evolution
+
+The scientists found that the RBD portion of the SARS-CoV-2 spike proteins had evolved to
+effectively target a molecular feature on the outside of human cells called ACE2, a receptor
+involved in regulating blood pressure. The SARS-CoV-2 spike protein was so effective at binding
+the human cells, in fact, that the scientists concluded it was the result of natural selection and
+not the product of genetic engineering.
+
+This evidence for natural evolution was supported by data on SARS-CoV-2’s backbone – its
+overall molecular structure. If someone were seeking to engineer a new coronavirus as a
+pathogen, they would have constructed it from the backbone of a virus known to cause illness.
+But the scientists found that the SARS-CoV-2 backbone differed substantially from those of
+already known coronaviruses and mostly resembled related viruses found in bats and
+pangolins.
+
+“These two features of the virus, the mutations in the RBD portion of the spike protein and its
+distinct backbone, rules out laboratory manipulation as a potential origin for SARS-CoV-2” said
+Andersen.
+
+Josie Golding, PhD, epidemics lead at UK-based Wellcome Trust, said the findings by Andersen
+and his colleagues are “crucially important to bring an evidence-based view to the rumors that
+have been circulating about the origins of the virus (SARS-CoV-2) causing COVID-19.”
+
+“They conclude that the virus is the product of natural evolution,” Goulding adds, “ending any
+speculation about deliberate genetic engineering.”
+
+
+Possible origins of the virus
+
+Based on their genomic sequencing analysis, Andersen and his collaborators concluded that the
+most likely origins for SARS-CoV-2 followed one of two possible scenarios.
+
+In one scenario, the virus evolved to its current pathogenic state through natural selection in a
+non-human host and then jumped to humans. This is how previous coronavirus outbreaks have
+emerged, with humans contracting the virus after direct exposure to civets (SARS) and camels
+(MERS). The researchers proposed bats as the most likely reservoir for SARS-CoV-2 as it is very
+similar to a bat coronavirus. There are no documented cases of direct bat-human transmission,
+however, suggesting that an intermediate host was likely involved between bats and humans.

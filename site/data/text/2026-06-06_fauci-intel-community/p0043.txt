@@ -1,0 +1,31 @@
+In this scenario, both of the distinctive features of SARS-CoV-2’s spike protein—the RBD portion
+that binds to cells and the cleavage site that opens the virus up—would have evolved to their
+current state prior to entering humans. In this case, the current epidemic would probably have
+emerged rapidly as soon as humans were infected, as the virus would have already evolved the
+features that make it pathogenic and able to spread between people.
+
+In the other proposed scenario, a non-pathogenic version of the virus jumped from an animal
+host into humans and then evolved to its current pathogenic state within the human
+population. For instance, some coronaviruses from pangolins, armadillo-like mammals found in
+Asia and Africa, have an RBD structure very similar to that of SARS-CoV-2. A coronavirus from a
+pangolin could possibly have been transmitted to a human, either directly or through an
+intermediary host such as civets or ferrets.
+
+Then the other distinct spike protein characteristic of SARS-CoV-2, the cleavage site, could have
+evolved within a human host, possibly via limited undetected circulation in the human
+population prior to the beginning of the epidemic. The researchers found that the SARS-CoV-2
+cleavage site, appears similar to the cleavage sites of strains of bird flu that has been shown to
+transmit easily between people. SARS-CoV-2 could have evolved such a virulent cleavage site in
+human cells and soon kicked off the current epidemic, as the coronavirus would possibly have
+become far more capable of spreading between people.
+
+Study co-author Andrew Rambaut cautioned that it is difficult if not impossible to know at this
+point which of the scenarios is most likely. If the SARS-CoV-2 entered humans in its current
+pathogenic form from an animal source, it raises the probability of future outbreaks, as the
+illness-causing strain of the virus could still be circulating in the animal population and might
+once again jump into humans. The chances are lower of a non-pathogenic coronavirus entering
+the human population and then evolving properties similar to SARS-CoV-2.
+
+Funding for the research was provided by the US National Institutes of Health, the Pew
+Charitable Trusts, the Wellcome Trust, the European Research Council, and an ARC Australian
+Laureate Fellowship.

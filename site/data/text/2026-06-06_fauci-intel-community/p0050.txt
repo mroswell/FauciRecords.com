@@ -1,0 +1,52 @@
+References
+1.   Zhou, P. ​et al.​ ​Nature​ (2020) doi:​10.1038/s41586-020-2012-7​.
+
+2.   Wu, F. ​et al.​ ​Nature​ (2020) doi:​10.1038/s41586-020-2008-3​.
+
+3.   Gorbalenya, A. E. ​et al.​ ​bioRxiv​ 2020.02.07.937862 (2020) doi:​10.1101/2020.02.07.937862​.
+
+4.   Jiang, S. ​et al.​ ​Lancet​ (2020) doi:​10.1016/S0140-6736(20)30419-0​.
+
+5.   Dong, E., Du, H. & Gardner, L. ​Lancet Infect. Dis.​ (2020) doi:​10.1016/S1473-3099(20)30120-1​.
+
+6.   Corman, V. M., Muth, D., Niemeyer, D. & Drosten, C. ​Adv. Virus Res.​ ​100​, 163–188 (2018).
+
+7.   Wan, Y., Shang, J., Graham, R., Baric, R. S. & Li, F. ​J. Virol.​ (2020) doi:​10.1128/JVI.00127-20​.
+
+8.   Walls, A. C. ​et al.​ ​bioRxiv​ 2020.02.19.956581 (2020) doi:​10.1101/2020.02.19.956581​.
+
+9.   Wrapp, D. ​et al.​ ​Science​ (2020) doi:​10.1126/science.abb2507​.
+
+10. Letko, M., Marzi, A. & Munster, V. ​Nat Microbiol​ (2020) doi:​10.1038/s41564-020-0688-y​.
+
+11. Sheahan, T. ​et al.​ ​J. Virol.​ ​82​, 2274–2285 (2008).
+
+12. Nao, N. ​et al.​ ​MBio​ ​8​, (2017).
+
+13. Chan, C.-M. ​et al.​ ​Exp. Biol. Med. ​ ​233​, 1527–1536 (2008).
+
+14. Follis, K. E., York, J. & Nunberg, J. H. ​Virology​ ​350​, 358–369 (2006).
+
+15. Menachery, V. D. ​et al.​ ​J. Virol.​ (2019) doi:​10.1128/JVI.01774-19​.
+
+16. Alexander, D. J. & Brown, I. H. ​Rev. Sci. Tech.​ ​28​, 19–38 (2009).
+
+17. Ito, T. ​et al.​ ​J. Virol.​ ​75​, 4439–4443 (2001).
+
+18. Bagdonaite, I. & Wandall, H. H. ​Glycobiology​ ​28​, 443–467 (2018).
+
+19. Cui, J., Li, F. & Shi, Z.-L. ​Nat. Rev. Microbiol.​ ​17​, 181–192 (2019).
+
+20. Almazán, F. ​et al.​ ​Virus Res.​ ​189​, 262–270 (2014).
+
+21. Zhang, T., Wu, Q. & Zhang, Z. ​bioRxiv​ 2020.02.19.950253 (2020) doi:​10.1101/2020.02.19.950253​.
+
+22. Yamada, Y. & Liu, D. X. ​J. Virol.​ ​83​, 8744–8758 (2009).
+
+23. http://virological.org/t/phylodynamic-analysis-90-genomes-12-feb-2020/356​ (2020).
+
+24. Huang, C. ​et al.​ ​Lancet​ (2020) doi:​10.1016/S0140-6736(20)30183-5​.
+
+25. Dudas, G., Carvalho, L. M., Rambaut, A. & Bedford, T. ​Elife​ ​7​, (2018).
+
+26. Wang, N. ​et al.​ ​Virol. Sin.​ ​33​, 104–107 (2018).
