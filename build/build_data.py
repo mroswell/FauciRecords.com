@@ -6,7 +6,7 @@ the manifest. Also computes reverse links (which claims each exhibit supports).
 import os
 import re
 import json
-from config import DATA_DIR, TEXT_DIR, TOTAL_PAGES
+from config import DATA_DIR, TEXT_DIR, TOTAL_PAGES, STAMP_PATTERNS
 from manifest import META, EXHIBITS, CLAIMS
 from corrections import CORRECTIONS, PAGE_OVERRIDES
 from reflow import reflow_text, repair_paragraphs
@@ -116,8 +116,18 @@ FULL_DOC_MAX = 80     # releases <= this many pages show full document text
 EXCERPT_CAP = 6000    # max chars of OCR excerpt stored per cited passage
 
 
+def _strip_stamp(text):
+    """Drop release-stamp boilerplate lines (kept out of display + search).
+    Bates/page numbers are preserved. Runs before reflow so a stamp line is
+    never merged into a paragraph."""
+    kept = [ln for ln in text.splitlines()
+            if not any(pat in ln for pat in STAMP_PATTERNS)]
+    return "\n".join(kept)
+
+
 def _load_pages_map(slug):
-    """{page:int -> reflowed text} from committed per-page OCR (pNNNN.txt)."""
+    """{page:int -> reflowed text} from committed per-page OCR (pNNNN.txt),
+    with the release stamp stripped."""
     d = os.path.join(TEXT_DIR, slug)
     if not os.path.isdir(d):
         print(f"  WARNING: text dir not found for {slug}")
@@ -127,7 +137,7 @@ def _load_pages_map(slug):
         if re.match(r"p\d+\.txt$", f):
             p = int(re.findall(r"\d+", f)[0])
             with open(os.path.join(d, f)) as fh:
-                out[p] = repair_paragraphs(reflow_text(fh.read()))
+                out[p] = repair_paragraphs(reflow_text(_strip_stamp(fh.read())))
     return out
 
 

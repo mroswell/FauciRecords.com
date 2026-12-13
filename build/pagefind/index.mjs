@@ -18,6 +18,12 @@ const data = JSON.parse(readFileSync(join(SITE, "data", "releases.json"), "utf8"
 
 function clean(s) { return String(s || "").replace(/\s+/g, " ").trim(); }
 
+// Drop release-stamp boilerplate lines so they don't pollute the search index.
+const STAMP = [/Released by Chairman Rand Paul/, /Entered into the record by Chairman Rand Paul/];
+function stripStamp(s) {
+  return s.split("\n").filter((ln) => !STAMP.some((re) => re.test(ln))).join("\n");
+}
+
 const { index } = await pagefind.createIndex();
 let n = 0;
 async function add(url, content, meta) {
@@ -57,7 +63,7 @@ for (const r of data.releases) {
     const body = readdirSync(tdir)
       .filter((f) => /^p\d+\.txt$/.test(f))
       .sort()
-      .map((f) => readFileSync(join(tdir, f), "utf8"))
+      .map((f) => stripStamp(readFileSync(join(tdir, f), "utf8")))
       .join(" ");
     await add(`release.html?id=${encodeURIComponent(r.slug)}`,
       `${r.title} ${body}`,
