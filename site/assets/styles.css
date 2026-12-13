@@ -450,8 +450,9 @@ body.show-notes .notes-toggle .dot { background: var(--oxblood); box-shadow: 0 0
 /* ---- messages (threaded reader prototype) ---- */
 .msg-toggle { display: flex; gap: 8px; margin-top: 16px; }
 .thread { max-width: 500px; margin: 16px auto 0; background: #fff; border: 1px solid var(--paper-edge); border-radius: 20px; padding: 16px 14px 26px; box-shadow: var(--shadow-1); }
-.thread__date { text-align: center; font-family: var(--font-mono); font-size: .64rem; letter-spacing: .12em; text-transform: uppercase; color: #8a8a8e; margin: 22px 0 12px; }
-.thread__time { text-align: center; font-family: var(--font-mono); font-size: .6rem; color: #8a8a8e; margin: 14px 0 6px; }
+.thread__date { text-align: center; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .72rem; color: #6b6b70; margin: 14px 0 8px; }
+.thread__date-d { font-weight: 600; color: #3a3a3c; }
+.thread__time { text-align: center; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .68rem; color: #6b6b70; margin: 9px 0 5px; }
 .msg { display: flex; margin: 2px 0; }
 .msg.is-newgroup { margin-top: 9px; }
 .msg--left { justify-content: flex-start; }

@@ -72,18 +72,20 @@
     var wrap = el("div", "thread");
     var msgs = data.messages, lastDate = null, lastTs = null, lastFrom = null;
     msgs.forEach(function (m, i) {
-      var d = m.ts.slice(0, 10);
+      var d = m.ts.slice(0, 10), newGroup = false;
       if (d !== lastDate) {
-        wrap.appendChild(el("div", "thread__date", fmtDate(m.ts)));
-        lastDate = d; lastTs = null; lastFrom = null;
+        wrap.appendChild(el("div", "thread__date",
+          '<span class="thread__date-d">' + fmtDate(m.ts) + "</span> " + fmtTime(m.ts)));
+        lastDate = d; lastFrom = null; newGroup = true;
+      } else {
+        var gap = lastTs ? minutesBetween(lastTs, m.ts) : 0;
+        if (gap > 45) { wrap.appendChild(el("div", "thread__time", fmtTime(m.ts))); newGroup = true; }
       }
-      var gap = lastTs ? minutesBetween(lastTs, m.ts) : Infinity;
-      if (gap > 45) wrap.appendChild(el("div", "thread__time", fmtTime(m.ts)));
       var next = msgs[i + 1];
       var sameNext = next && next.from === m.from && next.ts.slice(0, 10) === d &&
                      minutesBetween(m.ts, next.ts) <= 45;
       var b = el("div");
-      b.innerHTML = bubble(m, !sameNext, m.from !== lastFrom || gap > 45);
+      b.innerHTML = bubble(m, !sameNext, newGroup || m.from !== lastFrom);
       wrap.appendChild(b.firstChild);
       lastTs = m.ts; lastFrom = m.from;
     });
