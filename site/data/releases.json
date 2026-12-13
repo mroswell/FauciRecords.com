@@ -4434,6 +4434,64 @@
           ]
         }
       ],
+      "passages": [
+        {
+          "id": "slackam-h1",
+          "label": "Andersen 70/30, Holmes 80/20 then 90/10 bat/lab confidence estimates (June 2020)",
+          "pages": [
+            7,
+            7
+          ]
+        },
+        {
+          "id": "slackam-h2",
+          "label": "Andersen: \"I have less confidence in that statement at this stage\"",
+          "pages": [
+            3,
+            3
+          ]
+        },
+        {
+          "id": "slackam-h3",
+          "label": "Andersen: \"clearly it's not that hard\" (reverse-genetics system built in under two weeks)",
+          "pages": [
+            6,
+            6
+          ]
+        },
+        {
+          "id": "slackam-h4",
+          "label": "Andersen on bat-CoV culturing: \"it has exclusively been going on at WIV\"",
+          "pages": [
+            5,
+            5
+          ]
+        },
+        {
+          "id": "slackam-h5",
+          "label": "Rambaut and Andersen on the DEFUSE overlap with SARS-CoV-2 features",
+          "pages": [
+            9,
+            9
+          ]
+        },
+        {
+          "id": "slackam-h6",
+          "label": "Rambaut: \"And stay off email\" / \"carefully curate some emails for the FOI records\"",
+          "pages": [
+            11,
+            11
+          ]
+        },
+        {
+          "id": "slackam-h7",
+          "label": "Rambaut: strategy call about the Baric/Daszak matter; Andersen: \"get something back to Tony's team at NIH\"",
+          "pages": [
+            13,
+            13
+          ]
+        }
+      ],
       "document": [
         {
           "page": 1,
@@ -4610,6 +4668,48 @@
         }
       ],
       "highlights": [
+        {
+          "id": "mpox-h1",
+          "label": "2011 EcoHealth Alliance email discussing hand-carrying samples on a commercial flight",
+          "pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "id": "mpox-h2",
+          "label": "2013 MERS shipment labeled \"diagnostic, not infectious\"",
+          "pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "id": "mpox-h3",
+          "label": "2021 NIH warning about an unauthorized Omicron shipment",
+          "pages": [
+            12,
+            13
+          ]
+        },
+        {
+          "id": "mpox-h4",
+          "label": "2022 emails about lost luggage containing Congo Basin monkeypox material",
+          "pages": [
+            14,
+            15
+          ]
+        },
+        {
+          "id": "mpox-h5",
+          "label": "2024 NIH sequencing request for 35 monkeypox DNA samples from the Congo",
+          "pages": [
+            16,
+            18
+          ]
+        }
+      ],
+      "passages": [
         {
           "id": "mpox-h1",
           "label": "2011 EcoHealth Alliance email discussing hand-carrying samples on a commercial flight",

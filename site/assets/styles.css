@@ -435,6 +435,18 @@ body.show-notes .notes-toggle .dot { background: var(--oxblood); box-shadow: 0 0
 .texhibit p { margin: 0 0 10px; }
 .texhibit .ocr-flag { display: inline-block; margin-bottom: 10px; }
 
+/* ---- cited passages / documents ---- */
+.passages { max-width: var(--maxw); margin: 0 auto; padding: 0 28px 24px; display: grid; gap: 14px; }
+.passage { border: 1px solid var(--paper-edge); background: #fbf7ee; border-radius: 3px; padding: 16px 20px 18px; box-shadow: var(--shadow-1); scroll-margin-top: 90px; }
+.passage__head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.passage__title { font-family: var(--font-display); font-weight: 600; font-size: 1.1rem; line-height: 1.16; margin: 0; }
+.passage__meta { font-size: .72rem; color: var(--ink-faint); margin: 6px 0 0; }
+.passage__pref { color: var(--oxblood); }
+.passage__sum { font-size: .9rem; color: var(--ink-soft); margin: 10px 0 0; }
+.passage__excerpt { margin-top: 12px; border-top: 1px solid var(--paper-edge); padding-top: 12px; font-size: .9rem; }
+.btn--sm { padding: 4px 10px; font-size: .68rem; }
+.tpage { scroll-margin-top: 90px; }
+
 /* ---------- search ---------- */
 .searchwrap { max-width: 900px; margin: 0 auto; padding: 40px 28px 10px; }
 .searchbox { display: flex; align-items: center; gap: 12px; border: 2px solid var(--ink); background: #fbf7ee; padding: 4px 6px 4px 16px; box-shadow: var(--shadow-1); }

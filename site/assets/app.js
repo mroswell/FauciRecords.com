@@ -157,8 +157,8 @@
       return;
     }
     document.title = r.title + " — The Fauci Records";
-    var hlById = {};
-    (r.highlights || []).forEach(function (h) { hlById[h.id] = h; });
+    var pById = {};
+    (r.passages || []).forEach(function (p) { pById[p.id] = p; });
 
     var sourceBtns =
       '<div class="exhibit-actions">' +
@@ -242,9 +242,11 @@
         card.style.animationDelay = (0.05 * i) + "s";
         var facts = (c.facts || []).map(function (f) {
           var links = (f.exhibits || []).map(function (id) { return exById[id] ? docLink(exById[id]) : ""; }).join("");
-          links += (f.cites || []).map(function (hid) {
-            var h = hlById[hid];
-            return h ? '<a class="doclink" href="#p' + h.pages[0] + '"><span style="text-transform:none;letter-spacing:0">p. ' + h.pages[0] + "</span></a>" : "";
+          links += (f.cites || []).map(function (cid) {
+            var p = pById[cid];
+            if (!p) return "";
+            var span = p.pages[1] !== p.pages[0] ? p.pages[0] + "–" + p.pages[1] : p.pages[0];
+            return '<a class="doclink" href="#pg-' + esc(cid) + '"><span style="text-transform:none;letter-spacing:0">p. ' + span + "</span></a>";
           }).join("");
           return '<li class="fact"><span class="fact__text">' + esc(f.text) + "</span>" +
             '<span class="fact__links">' + links + "</span>" + noteHtml(f.note) + "</li>";
@@ -286,20 +288,38 @@
       root.appendChild(grid);
     }
 
-    // Continuous document (whole-document OCR text with highlighted passages).
+    // Cited passages: exhibits (with split PDFs) and highlights. Excerpt text
+    // shows only when the full document isn't rendered (large releases).
+    if (r.passages && r.passages.length) {
+      var isDocs = !!(r.exhibits && r.exhibits.length);
+      var pHead = el("section", "section");
+      pHead.innerHTML = '<div class="section__head"><h2>' + (isDocs ? "Documents" : "Key passages") + "</h2>" +
+        '<span class="count">' + r.passages.length + "</span></div>";
+      root.appendChild(pHead);
+      var pWrap = el("div", "passages");
+      r.passages.forEach(function (p) {
+        var span = p.pages[1] !== p.pages[0] ? p.pages[0] + "–" + p.pages[1] : p.pages[0];
+        var ref = r.document
+          ? '<a class="mono passage__pref" href="#p' + p.pages[0] + '">p. ' + span + "</a>"
+          : '<span class="mono passage__pref">p. ' + span + "</span>";
+        var pdf = p.pdf ? '<a class="btn btn--ghost btn--sm" href="' + esc(p.pdf) + '" download>↓ PDF</a>' : "";
+        var summary = p.summary ? '<p class="passage__sum">' + esc(p.summary) + "</p>" : "";
+        var excerpt = p.excerpt ? '<div class="texhibit passage__excerpt">' + transcriptHtml(p.excerpt) + "</div>" : "";
+        var block = el("article", "passage");
+        block.id = "pg-" + p.id;
+        block.innerHTML =
+          '<div class="passage__head"><h3 class="passage__title">' + esc(p.title || p.label) + "</h3>" + pdf + "</div>" +
+          '<div class="passage__meta">' + ref + (p.date ? ' · <span class="mono">' + esc(p.date) + "</span>" : "") + "</div>" +
+          summary + excerpt;
+        pWrap.appendChild(block);
+      });
+      root.appendChild(pWrap);
+    }
+
+    // Full document (small releases): page-anchored OCR text.
     if (r.document && r.document.length) {
-      if (r.highlights && r.highlights.length) {
-        var kp = el("section", "section");
-        kp.innerHTML = '<div class="section__head"><h2>Key passages</h2></div>' +
-          '<ul class="facts">' + r.highlights.map(function (h) {
-            var span = h.pages[1] !== h.pages[0] ? h.pages[0] + "–" + h.pages[1] : h.pages[0];
-            return '<li class="fact"><span class="fact__text"><a href="#p' + h.pages[0] + '">' + esc(h.label) + "</a> " +
-              '<span class="mono" style="color:var(--ink-faint);font-size:.72rem">p. ' + span + "</span></span></li>";
-          }).join("") + "</ul>";
-        root.appendChild(kp);
-      }
       var dHead = el("section", "section");
-      dHead.innerHTML = '<div class="section__head"><h2>Document</h2>' +
+      dHead.innerHTML = '<div class="section__head"><h2>Full document</h2>' +
         '<span class="count">' + r.document.length + " pages</span></div>" +
         '<p class="section__sub">Reproduced from the released PDF by text extraction / OCR; redactions appear as in the original. The source PDF on paul.senate.gov is authoritative.</p>';
       root.appendChild(dHead);

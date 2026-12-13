@@ -8,7 +8,7 @@
  * Run:    node build/pagefind/index.mjs   (invoked by build.sh)
  */
 import * as pagefind from "pagefind";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
@@ -50,9 +50,15 @@ for (const r of data.releases) {
       { title: ex.title, type: "Document", release: relLabel });
   }
 
-  // Continuous document full text (whole-document OCR).
-  if (Array.isArray(r.document) && r.document.length) {
-    const body = r.document.map((pg) => pg.text).join(" ");
+  // Full document text from the committed per-page OCR (covers large docs whose
+  // full text is not inlined in releases.json). Skipped for link-only releases.
+  const tdir = join(SITE, "data", "text", r.slug);
+  if (!r.linkOnly && existsSync(tdir)) {
+    const body = readdirSync(tdir)
+      .filter((f) => /^p\d+\.txt$/.test(f))
+      .sort()
+      .map((f) => readFileSync(join(tdir, f), "utf8"))
+      .join(" ");
     await add(`release.html?id=${encodeURIComponent(r.slug)}`,
       `${r.title} ${body}`,
       { title: `${r.title} — document`, type: "Document", release: relLabel });

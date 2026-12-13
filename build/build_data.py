@@ -112,27 +112,60 @@ def _load_transcript(slug):
     return out
 
 
-def _load_continuous(slug):
-    """Load a continuous document's committed per-page OCR text (pNNNN.txt),
-    reflowed into readable paragraphs for display and search."""
+FULL_DOC_MAX = 80     # releases <= this many pages show full document text
+EXCERPT_CAP = 6000    # max chars of OCR excerpt stored per cited passage
+
+
+def _load_pages_map(slug):
+    """{page:int -> reflowed text} from committed per-page OCR (pNNNN.txt)."""
     d = os.path.join(TEXT_DIR, slug)
     if not os.path.isdir(d):
-        print(f"  WARNING: continuous text not found for {slug}")
-        return []
-    files = sorted(f for f in os.listdir(d) if re.match(r"p\d+\.txt$", f))
-    pages = []
-    for f in files:
-        p = int(re.findall(r"\d+", f)[0])
-        with open(os.path.join(d, f)) as fh:
-            raw = fh.read()
-        pages.append({"page": p, "text": repair_paragraphs(reflow_text(raw))})
-    return pages
+        print(f"  WARNING: text dir not found for {slug}")
+        return {}
+    out = {}
+    for f in os.listdir(d):
+        if re.match(r"p\d+\.txt$", f):
+            p = int(re.findall(r"\d+", f)[0])
+            with open(os.path.join(d, f)) as fh:
+                out[p] = repair_paragraphs(reflow_text(fh.read()))
+    return out
+
+
+def _document(pages_map):
+    return [{"page": p, "text": pages_map[p]} for p in sorted(pages_map)]
+
+
+def _excerpt(pages_map, first, last):
+    txt = "\n\n".join(pages_map.get(p, "") for p in range(first, last + 1) if pages_map.get(p))
+    return txt[:EXCERPT_CAP].rstrip() + ("…" if len(txt) > EXCERPT_CAP else "")
+
+
+def _passages(r, pages_map, with_excerpt):
+    """Cited passages for a backfill release: exhibits (each with a split PDF)
+    and highlights (page-anchored). Excerpt text is included only when the full
+    document is not shown (large releases), to keep data.js lean."""
+    out = []
+    for ex in r.get("exhibits", []):
+        first, last = ex["pages"]
+        p = {"id": ex["id"], "title": ex["title"], "kind": ex.get("kind", "document"),
+             "date": ex.get("date"), "summary": ex.get("summary"),
+             "pages": [first, last], "pdf": f"documents/{ex['id']}.pdf"}
+        if with_excerpt:
+            p["excerpt"] = _excerpt(pages_map, first, last)
+        out.append(p)
+    for h in r.get("highlights", []):
+        first, last = h["pages"]
+        p = {"id": h["id"], "label": h["label"], "pages": [first, last]}
+        if with_excerpt:
+            p["excerpt"] = _excerpt(pages_map, first, last)
+        out.append(p)
+    return out
 
 
 def _assemble_releases(aug29_exhibits):
-    """Compose the release-oriented array. Aug 29 reuses the fully-built exhibits
-    (page scans + corrected text) and its five claims; other releases carry their
-    own (currently metadata/links only). Sorted newest first by ISO date."""
+    """Compose the release-oriented array, newest first. Aug 29 keeps its rich
+    page-image exhibits; a deposition release gets a transcript; every other
+    ingested release gets cited passages (+ the full document when small)."""
     out = []
     for r in sorted(RELEASES, key=lambda x: x["date"], reverse=True):
         if r["slug"] == AUG29_SLUG:
@@ -160,8 +193,13 @@ def _assemble_releases(aug29_exhibits):
         }
         if r["kind"] == "transcript":
             item["transcript"] = _load_transcript(r["slug"])
-        elif r["kind"] == "continuous" and not r.get("link_only"):
-            item["document"] = _load_continuous(r["slug"])
+        elif not r.get("link_only") and r["slug"] != AUG29_SLUG:
+            pages_map = _load_pages_map(r["slug"])
+            if pages_map:
+                has_doc = max(pages_map) <= FULL_DOC_MAX
+                item["passages"] = _passages(r, pages_map, with_excerpt=not has_doc)
+                if has_doc:
+                    item["document"] = _document(pages_map)
         out.append(item)
     return out
 
