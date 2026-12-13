@@ -1,0 +1,149 @@
+"""Batch vision-OCR a scanned message/email volume into structured messages,
+using the Anthropic API. Reads the API key from the environment — this script
+never hard-codes or reads a key from another project.
+
+USAGE (you supply the key; it is read from the environment only):
+    cd build
+    ANTHROPIC_API_KEY=... python3 vision_ocr.py \
+        --pdf ../sources/2026.12.09_Conrad-Texts_FINAL_FINAL_Redacted_UPDATED.pdf \
+        --slug conrad-texts --first 2 --last 438
+
+Output: ../site/data/messages/<slug>.json (the full threaded conversation, text
+only — small). Each page is rendered to a TEMP file for the API and discarded;
+a small thumbnail is kept ONLY for pages that contain a photo attachment
+(../site/assets/pages/<slug>/pNNNN-thumb.png), so the repo stays lean.
+
+Model: defaults to claude-sonnet-4-6 (strong vision, reasonable cost). Override
+with --model (claude-haiku-4-5-20251001 for cheaper bulk, claude-opus-4-8 for
+max quality). For very large runs the Message Batches API is ~50% cheaper; this
+runs synchronously for visibility. Resumable: re-running updates by page.
+
+Requires: `pip install anthropic`, plus poppler's pdftoppm on PATH.
+"""
+import argparse
+import base64
+import json
+import os
+import subprocess
+import sys
+import tempfile
+
+MESSAGES_TOOL = {
+    "name": "emit_messages",
+    "description": "Return every message visible on this page of a released "
+                   "message/email export, in reading order.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "messages": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "from": {"type": "string", "description": "sender name/label shown on the bubble"},
+                        "dir": {"type": "string", "enum": ["sent", "received", "unknown"],
+                                "description": "sent = the device owner's outgoing message (often a colored bubble); received = the other party"},
+                        "ts": {"type": "string", "description": "ISO 8601 timestamp if shown, else empty"},
+                        "text": {"type": "string", "description": "verbatim message text; keep [redacted] where blacked out; empty string if photo-only"},
+                        "photo": {"type": "boolean", "description": "true if the message is/contains an image attachment"},
+                    },
+                    "required": ["from", "dir", "text"],
+                },
+            }
+        },
+        "required": ["messages"],
+    },
+}
+
+PROMPT = (
+    "This is one page of a congressionally-released export of text messages (or "
+    "emails). Transcribe EVERY message bubble on the page verbatim, in reading "
+    "order, including ones with light text on a colored background — do not skip "
+    "any. For each record: the sender label shown, whether it was sent or "
+    "received (bubble color/alignment is the cue), the timestamp if present, the "
+    "exact text (write [redacted] for blacked-out spans; empty text if the "
+    "message is only a photo), and whether it contains a photo. Return via the "
+    "emit_messages tool. Do not invent content that isn't on the page."
+)
+
+
+def render_temp(pdf, page, tmpdir):
+    base = os.path.join(tmpdir, "p")
+    subprocess.run(["pdftoppm", "-f", str(page), "-l", str(page), "-r", "200",
+                    "-png", "-singlefile", pdf, base], check=True)
+    return base + ".png"
+
+
+def render_thumb(pdf, page, out_base, width=480):
+    subprocess.run(["pdftoppm", "-f", str(page), "-l", str(page), "-scale-to-x", str(width),
+                    "-scale-to-y", "-1", "-png", "-singlefile", pdf, out_base], check=True)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--pdf", required=True)
+    ap.add_argument("--slug", required=True)
+    ap.add_argument("--first", type=int, required=True)
+    ap.add_argument("--last", type=int, required=True)
+    ap.add_argument("--model", default="claude-sonnet-4-6")
+    args = ap.parse_args()
+
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        sys.exit("ANTHROPIC_API_KEY is not set in the environment.")
+    try:
+        import anthropic
+    except ImportError:
+        sys.exit("Install the SDK first:  pip install anthropic")
+
+    here = os.path.dirname(os.path.abspath(__file__))
+    root = os.path.dirname(here)
+    img_dir = os.path.join(root, "site", "assets", "pages", args.slug)
+    os.makedirs(img_dir, exist_ok=True)
+    out_json = os.path.join(root, "site", "data", "messages", args.slug + ".json")
+    os.makedirs(os.path.dirname(out_json), exist_ok=True)
+
+    if os.path.exists(out_json):
+        doc = json.load(open(out_json))
+    else:
+        doc = {"part": args.slug, "title": args.slug, "ocrSource": "vision",
+               "participants": {"Fauci": {"side": "right"}, "Conrad": {"side": "left"}},
+               "messages": []}
+    by_page = {}
+    for m in doc.get("messages", []):
+        by_page.setdefault(m.get("page"), []).append(m)
+
+    client = anthropic.Anthropic()
+    for page in range(args.first, args.last + 1):
+        with tempfile.TemporaryDirectory() as td:
+            png = render_temp(args.pdf, page, td)
+            b64 = base64.b64encode(open(png, "rb").read()).decode()
+        resp = client.messages.create(
+            model=args.model,
+            max_tokens=4096,
+            tools=[MESSAGES_TOOL],
+            tool_choice={"type": "tool", "name": "emit_messages"},
+            messages=[{"role": "user", "content": [
+                {"type": "image", "source": {"type": "base64", "media_type": "image/png", "data": b64}},
+                {"type": "text", "text": PROMPT},
+            ]}],
+        )
+        msgs = []
+        for block in resp.content:
+            if block.type == "tool_use":
+                msgs = block.input.get("messages", [])
+        for m in msgs:
+            m["page"] = page
+        by_page[page] = msgs
+        # keep a thumbnail only for pages that have a photo attachment
+        if any(m.get("photo") for m in msgs):
+            render_thumb(args.pdf, page, os.path.join(img_dir, f"p{page:04d}-thumb"))
+        print(f"p{page:04d}: {len(msgs)} messages"
+              + ("  [+photo]" if any(m.get('photo') for m in msgs) else ""), flush=True)
+
+    doc["messages"] = [m for p in sorted(by_page) for m in by_page[p]]
+    json.dump(doc, open(out_json, "w"), indent=2, ensure_ascii=False)
+    print(f"→ wrote {len(doc['messages'])} messages to {out_json}")
+
+
+if __name__ == "__main__":
+    main()

@@ -57,9 +57,10 @@
       : m.dir === "received" ? "left"
       : ((data.participants[m.from] || {}).side === "right" ? "right" : "left");
     var cls = "msg msg--" + side + (isTail ? " is-tail" : "") + (isNewGroup ? " is-newgroup" : "");
+    var thumb = "assets/pages/" + part + "/p" + pad4(m.page) + "-thumb.png";
     var photo = m.photo
-      ? '<a class="msg__photo" href="' + esc(scan(part, m.page)) + '" target="_blank" rel="noopener" title="Open the page scan">' +
-          '<img loading="lazy" src="' + esc("assets/pages/" + part + "/p" + pad4(m.page) + "-thumb.png") + '" alt="Image attachment"></a>'
+      ? '<a class="msg__photo" href="' + esc(thumb) + '" target="_blank" rel="noopener" title="Open the image (page ' + m.page + ')">' +
+          '<img loading="lazy" src="' + esc(thumb) + '" alt="Image attachment" onerror="this.closest(\'.msg__photo\').remove()"></a>'
       : "";
     return '<div class="' + cls + '" title="' + esc(m.from) + " · " + fmtTime(m.ts) + ' (page ' + m.page + ')">' +
       '<div class="msg__bubble">' + (m.text ? esc(m.text) : "") + photo + "</div></div>";
@@ -93,13 +94,16 @@
     var wrap = el("div", "compare");
     var pages = [];
     data.messages.forEach(function (m) { if (pages.indexOf(m.page) < 0) pages.push(m.page); });
+    var LIMIT = 10, truncated = pages.length > LIMIT;
+    pages = pages.slice(0, LIMIT);
+    if (truncated) wrap.appendChild(el("p", "section__sub", "OCR-quality sample — showing the first " + LIMIT + " pages."));
     pages.forEach(function (p) {
       var row = el("div", "compare__row");
       var mine = data.messages.filter(function (m) { return m.page === p; })
         .map(function (m) { return '<div class="cmp-msg"><b>' + esc(m.from) + ":</b> " + esc(m.text || "[photo]") + "</div>"; }).join("");
       row.innerHTML =
         '<div class="compare__col"><div class="compare__h mono">Page ' + p + " · scan</div>" +
-          '<a href="' + esc(scan(part, p)) + '" target="_blank" rel="noopener"><img class="compare__scan" loading="lazy" src="' + esc(scan(part, p)) + '" alt="Scan of page ' + p + '"></a></div>' +
+          '<a href="' + esc(scan(part, p)) + '" target="_blank" rel="noopener"><img class="compare__scan" loading="lazy" src="' + esc(scan(part, p)) + '" alt="Scan of page ' + p + '" onerror="this.style.display=\'none\'"></a></div>' +
         '<div class="compare__col"><div class="compare__h mono">Raw Tesseract OCR</div><pre class="compare__raw" data-page="' + p + '">loading…</pre></div>' +
         '<div class="compare__col"><div class="compare__h mono">Vision OCR → messages</div><div class="compare__msgs">' + mine + "</div></div>";
       wrap.appendChild(row);
