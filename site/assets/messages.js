@@ -50,27 +50,37 @@
     });
   }
 
-  function bubble(m) {
+  function bubble(m, isTail, isNewGroup) {
     var side = (data.participants[m.from] || {}).side === "right" ? "right" : "left";
+    var cls = "msg msg--" + side + (isTail ? " is-tail" : "") + (isNewGroup ? " is-newgroup" : "");
     var photo = m.photo
-      ? '<a class="msg__photo" href="' + esc(scan(part, m.page)) + '" target="_blank" rel="noopener" title="Open page scan">' +
-          '<img loading="lazy" src="' + esc("assets/pages/" + part + "/p" + pad4(m.page) + "-thumb.png") + '" alt="Attached image (page ' + m.page + ')"></a>'
+      ? '<a class="msg__photo" href="' + esc(scan(part, m.page)) + '" target="_blank" rel="noopener" title="Open the page scan">' +
+          '<img loading="lazy" src="' + esc("assets/pages/" + part + "/p" + pad4(m.page) + "-thumb.png") + '" alt="Image attachment"></a>'
       : "";
-    return '<div class="msg msg--' + side + '">' +
-      '<div class="msg__who mono">' + esc(m.from) + "</div>" +
-      '<div class="msg__bubble">' + (m.text ? esc(m.text) : "") + photo + "</div>" +
-      '<div class="msg__meta mono">' + fmtTime(m.ts) + ' · <a href="' + esc(scan(part, m.page)) + '" target="_blank" rel="noopener">p.' + m.page + "</a></div>" +
-      "</div>";
+    return '<div class="' + cls + '" title="' + esc(m.from) + " · " + fmtTime(m.ts) + ' (page ' + m.page + ')">' +
+      '<div class="msg__bubble">' + (m.text ? esc(m.text) : "") + photo + "</div></div>";
   }
+
+  function minutesBetween(a, b) { return (new Date(b) - new Date(a)) / 60000; }
 
   function renderReader() {
     var wrap = el("div", "thread");
-    var lastDate = null;
-    data.messages.forEach(function (m) {
+    var msgs = data.messages, lastDate = null, lastTs = null, lastFrom = null;
+    msgs.forEach(function (m, i) {
       var d = m.ts.slice(0, 10);
-      if (d !== lastDate) { wrap.appendChild(el("div", "thread__date", fmtDate(m.ts))); lastDate = d; }
-      wrap.insertAdjacentHTML ? null : 0;
-      var b = el("div"); b.innerHTML = bubble(m); wrap.appendChild(b.firstChild);
+      if (d !== lastDate) {
+        wrap.appendChild(el("div", "thread__date", fmtDate(m.ts)));
+        lastDate = d; lastTs = null; lastFrom = null;
+      }
+      var gap = lastTs ? minutesBetween(lastTs, m.ts) : Infinity;
+      if (gap > 45) wrap.appendChild(el("div", "thread__time", fmtTime(m.ts)));
+      var next = msgs[i + 1];
+      var sameNext = next && next.from === m.from && next.ts.slice(0, 10) === d &&
+                     minutesBetween(m.ts, next.ts) <= 45;
+      var b = el("div");
+      b.innerHTML = bubble(m, !sameNext, m.from !== lastFrom || gap > 45);
+      wrap.appendChild(b.firstChild);
+      lastTs = m.ts; lastFrom = m.from;
     });
     return wrap;
   }
