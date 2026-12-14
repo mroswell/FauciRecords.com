@@ -1,0 +1,913 @@
+{
+ "title": "Proximal Origin Slack",
+ "slug": "2026-07-21_proximal-origin-slack-am",
+ "count": 150,
+ "participants": [
+  "Andrew Rambaut",
+  "Eddie Holmes",
+  "Kristian Andersen",
+  "Robert Garry"
+ ],
+ "messages": [
+  {
+   "from": "Robert Garry",
+   "text": "I like weird = just ask @Kristian Andersen I'm a big ferret fan to, if we're considering non-bats.",
+   "ts": "2020-05-22T16:59:31",
+   "page": 2
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "Ferret-badger would be great.",
+   "ts": "2020-05-22T17:30:25",
+   "page": 2
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "According to this, one of those Imperial College reports has an Altmetric of &gt;65,000. I find this very hard to\nbelieve, and it's not a paper. Perhaps it solves the mystery though? https://www.scienceopen.com/search#('order'~0\n_'context'~('collection'~('id'~'d6ba10ea-809d-4f28-96b9-d2ed475ec319'_'kind'~0)_'kind'~11)_'v'~3_'kind'~77)",
+   "ts": "2020-05-22T17:43:48",
+   "page": 2
+  },
+  {
+   "from": "Robert Garry",
+   "text": "Guess I missed the hoopla. I think this is an error as well - if you look at the distribution of twitterers is all in the US. If\nnot, apparently, one of us needs to find a married blond socialist \"side-piece.\"",
+   "ts": "2020-05-22T17:44:31",
+   "page": 2
+  },
+  {
+   "from": "Robert Garry",
+   "text": "There is an obvious candidate BTW.",
+   "ts": "2020-05-22T18:18:41",
+   "page": 2
+  },
+  {
+   "from": "Robert Garry",
+   "text": "It's time for Ian to step up.",
+   "ts": "2020-05-22T18:23:17",
+   "page": 2
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "Yes, I think it's an error. Butt lesion has been very quiet lately.",
+   "ts": "2020-05-23T14:24:13",
+   "page": 2
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "Just a had a thought: for the GVP to work they would have to sequence gazillions of viruses. Then, to work out\nwhich of these might infect humans, they would then have to test them all in a range of human cells. We previously\npointed out the crazy enormity of this task. But, it's not just size: what they are effectively proposed are 100,000s of\nGoF experiments for viruses that could potentially infect humans. Even if we don't think the virus came out of a lab,\nsurely this is now an unacceptable risk?",
+   "ts": "2020-05-23T14:31:01",
+   "page": 2
+  },
+  {
+   "from": "Robert Garry",
+   "text": "That's a very good point Eddie - needs to see the light of day.",
+   "ts": "2020-05-23T14:31:48",
+   "page": 2
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "Not quite sure how to say it without encouraging the lab escape crowd for the current outbreak?",
+   "ts": "2020-05-23T14:32:39",
+   "page": 2
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Exactly - that’s why I haven’t said anything :wink:",
+   "ts": "2020-05-23T14:34:19",
+   "page": 2
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "Your ahead of me Kristian. I think more about how this can be done.",
+   "ts": "2020-05-23T14:37:02",
+   "page": 2
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "While I knew about the furin site insertion experiments, I did know realize this (that the insertion in SARS2 is exactly\nwhere they inserted it experimentally in SARS):\nhttps://twitter.com/Ayjchan/status/1266805310313967617?s=20",
+   "ts": "2020-06-11T13:35:58",
+   "page": 3
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Gotta say - some smoking(ish) guns starting to appear that I’m not comfortable with and Alina here is touching on a\nlot of points we have discussed previously that were concerning (e.g., lack of selection - I should have looked into\nthat a little closer earlier :wink: ). The furin site in SARS2 is exactly the same as it is in some of the HKU1\nsequences.\nWhen I talked to Farzan way back in the day he mentioned that the one thing he’d be looking for was whether\nSARS2 would lose the furin site under different conditions - we now know this to be true (primarily in T/C, but there\nare examples in people too - intrahost).",
+   "ts": "2020-06-11T13:58:46",
+   "page": 3
+  },
+  {
+   "from": "Robert Garry",
+   "text": "\"exactly where they inserted it experimentally in SARS\" Sure - but that site with the single R is a required cleavage\nsite - if you're going to convert to a furin site then adding RRA at that exact position is the only thing that makes\nsense - or even RRAR to make it a super-optimal site like Nunberg did - what would not make sense is to stick a\nproline in and then to do the whole insertion out-of-frame.",
+   "ts": "2020-06-11T14:08:35",
+   "page": 3
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Yeah, agreed - however, this exact site already exist in other CoVs (just not in exactly this site) - not in HKU1 as I\nsaid, but in that Feline CoV.\nThe part I’m really struggling with is that at the end of the day, we really don’t have any hard evidence one way or\nthe other - and especially given some of the recent evidence, we also can’t rule out that somebody actually put it in\nthere. That’s obviously not to say that somebody _*did*_, but we can’t rule it out. Our paper was pretty strong in\nsaying “there’s no way”, but I have less confidence in that statement at this stage.",
+   "ts": "2020-06-11T14:33:23",
+   "page": 3
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "What smoking guns Kristian? I don't quite see it. What recent evidence are you talking about? That Follis paper was\nliterally the first one I looked at. Doesn't it's presence in HKU1 suggest that these events in nature a lot? Do we know\nwhat animal HKU1 comes from? I was reading Mike's paper to suggest that D614G was under selection to increase\nthe infectivity of SARS-CoV-2, because it was directly related to the furin cleavage insertion, such that it not perfectly\nadapted to humans on emergence.",
+   "ts": "2020-06-11T14:33:34",
+   "page": 3
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "What about Bill Gallaher's evidence?",
+   "ts": "2020-06-11T14:34:14",
+   "page": 3
+  },
+  {
+   "from": "Robert Garry",
+   "text": "HKU1 actually does have an optimal furin site - some strains have a insert or deletion of SSS - yes some of these S\nhave predicted O-glycans [shared file(s): HKU-1 Spike.pdf]",
+   "ts": "2020-06-11T14:38:27",
+   "page": 3
+  },
+  {
+   "from": "Robert Garry",
+   "text": "\"animal HKU1 comes from\" Rodents maybe - probably",
+   "ts": "2020-06-11T14:44:30",
+   "page": 3
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "May be. Perhaps rodents are involved in SARS-CoV-2? I'm really struggling to understand why someone would\n\"put\" a furin site into a random bat virus they had not previously sequenced and published. Has the Baric group ever\ndone such an experiment? Accidental lab escape is one thing, but why would deliberately do this to a bat virus?\nThen why would publish the sequence of a related bat virus that puts you in frame? There was no need to that if you\nwere guilty.",
+   "ts": "2020-06-11T15:02:34",
+   "page": 3
+  },
+  {
+   "from": "Robert Garry",
+   "text": "\"Then why would publish the sequence of a related bat virus that puts you in frame?\" To throw off M15 and\nPompeo?",
+   "ts": "2020-06-11T15:13:08",
+   "page": 4
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "People have put furin sites into CoVs previously - here’s one example from SARS:\nhttps://www.ncbi.nlm.nih.gov/pmc/articles/PMC7111780/",
+   "ts": "2020-06-11T15:13:50",
+   "page": 4
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "There’s a paper where they put it into a bat virus and shows it has much broader host range - I believe from Baric’s\ngroup. I’ll find it.",
+   "ts": "2020-06-11T15:15:01",
+   "page": 4
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "At S1/S2?",
+   "ts": "2020-06-11T15:15:46",
+   "page": 4
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Yup - the paper above is _exactly_ where it was inserted in SARS2 - that’s the part I missed previously (I have been\naware of these papers all the time).",
+   "ts": "2020-06-11T15:16:22",
+   "page": 4
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "(BUT, the inserted site _is not_ the same as in the paper - that would have been a dead giveaway)",
+   "ts": "2020-06-11T15:16:32",
+   "page": 4
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "We're going round in circles...that's the Follis paper...the first paper we discussed and I sent you in early Feb.",
+   "ts": "2020-06-11T15:18:29",
+   "page": 4
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "My take is that furin cleavage sites are *everywhere* in natural viruses e.g. MERS. I'm revising a paper on avian\navulaviruses and they have one. To me, there is a strong natural prior.",
+   "ts": "2020-06-11T15:18:52",
+   "page": 4
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Yes - I have been aware of the Follis paper all along - I was _not_ aware that their insertion was exactly where it is in\nSARS2",
+   "ts": "2020-06-11T15:20:07",
+   "page": 4
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "Also, the Zhou et al. paper never call it a furin cleavage site insertion and I think the alignment in that paper is the\noptimal one. If so, it is not a simple 'shift' but rather a complex set of indel events.",
+   "ts": "2020-06-11T15:20:46",
+   "page": 4
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Here’s the paper from Baric - not the insertion, but showing that cleavage broadens host range\n(https://pubmed.ncbi.nlm.nih.gov/31801868/) - which is what furin does. This is also not a new paper - I have been\naware of this all along as well, so not a smoking gun, but there are several concerns here related to tissue culture",
+   "ts": "2020-06-11T15:21:34",
+   "page": 4
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "I don’t think the Zhou et al. paper shows that this is multiple indels - to me it just looks like a region not aligning very\nwell?",
+   "ts": "2020-06-11T15:22:17",
+   "page": 5
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Let me spend some time on a table with things that bothers me - because there are several.",
+   "ts": "2020-06-11T15:23:20",
+   "page": 5
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "That would be useful. Thanks.",
+   "ts": "2020-06-11T15:26:20",
+   "page": 5
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Yeah, let me get it all down - including the silly stuff :wink:",
+   "ts": "2020-06-11T15:42:57",
+   "page": 5
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "Make sure there is a column in your table that can be used for 'possible natural explanation'. For example, I don't\nsee why adaptation in animals/culture would then produce a virus that would need not to adapt in humans\nthemselves.",
+   "ts": "2020-06-11T16:18:10",
+   "page": 5
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "I also think that focusing on these genetic details - which are not conclusive - is in danger of missing the bigger\npicture: that bats (and like other wildlife) carry a huge diversity of coronaviruses some of which are closely related to\nSARS-CoV-2; that coronaviruses link species boundaries all the time; that 4 other CoVs have emerged in humans in\nthe last 20 years; that furin cleavage sites are common in viruses and come and go all the time; that people have\nbeen warning about emerging CoVs for years. This is not a blue sky event. It just seems to me that we are going\nover the same arguments we went through in Feb.",
+   "ts": "2020-06-11T16:42:42",
+   "page": 5
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "I of course agree with all of this (and still believe this is a natural virus), but the issue is that some of the new\nevidence certainly is peculiar - plus some additional details that have come to light, e.g., acquisition of furin site in\ntissue culture in bovine CoV.\nNothing has changed in terms of prior risk of lab accident, but the issue is that we’re dealing with the fact that WIV\nhas been doing culturing of bat CoVs for over a decade exactly to understand what it takes for these viruses to\nemerge in humans (in BSL-2). We describe this in the paper and say that this work is performed “all of the world”,\nbut that isn’t true - it has exclusively been going on at WIV. The EgoHealth grant was also specifically funded for this\ntype of work (and described the kind of experiments to be done in tissue culture). This research primarily involves\ncollecting and culturing viruses from bats in Yunnan - which is where RaTG13 is from and it seems plausible that\nSARS2 is also from there (no roosting bats in Wuhan in winter). A lot of the GOF work on SARS-like CoVs is also\nfrom WIV, although there are also other labs that have been doing that (e.g., Baric).\nNone of this tells us anything new - but it means that given no data, I find both scenarios to be equally probable.\nGiven the data we had seen at the time of our writing, I was highly skewed towards ‘natural’. But with some of this\nnew data (plus stuff I didn’t know previously), I’m moving much more towards the middle (again).\nSuffice to say, since writing the paper I have explained to a ton of scientists (and policy makers) over and over again\nwhy this is a natural virus, and I have been pretty surprised to learn that most scientists I talk to believe there is a\nlikely connection to the lab - people that are themselves doing GOF and culture-type of experiments, they know the\nrisks and don’t seem to think that a natural explanation is more likely than lab culture.",
+   "ts": "2020-06-11T17:01:47",
+   "page": 5
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "Fair points. But that work isn't exclusively done at the WIV because as you say yourself the Baric lab are doing it. I\nstill don't quite see what the new data is. The bovine stuff? What else is there? To me, there is more evidence\nagainst lab escape than when we wrote the paper. I think the bats not roosting in winter argument is nothing\nbecause I reckon it went through an intermediate host anyway. Do you have a copy of the EgoHealth grant?",
+   "ts": "2020-06-11T17:07:00",
+   "page": 6
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Aim3: https://projectreporter.nih.gov/project_info_description.cfm?aid=9819304&amp;icde=50404048&amp;ddpara\nm=&amp;ddvalue=&amp;ddsub=&amp;cr=1&amp;csb=FY&amp;cs=DESC&amp;pball=",
+   "ts": "2020-06-11T17:11:58",
+   "page": 6
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "&gt; But that work isn’t exclusively done at the WIV because as you say yourself the Baric lab are doing it\nNo, that work _is_ exclusively at WIV AFAIK. Baric’s lab is doing (did) gain of function research where they created\nreverse genetics systems to study the viruses. All of this is done in BSL-3, so much (much!) less risk of exposure.\nThe work in Shi’s lab is different - here they are taking bat CoVs and culturing them under BSL-2 in cell lines from\ndifferent animals - to e.g., understand which ones can infect human cells and what type of mutations that occur in\nT/C may make them permissive. They probably have more than 10 papers where they describe that type of work on\nall kinds of SARS-like CoVs.",
+   "ts": "2020-06-11T17:14:11",
+   "page": 6
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "Got it, thanks. That helps.",
+   "ts": "2020-06-11T17:16:59",
+   "page": 6
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "Have the Shi lab published all the viruses they use in these culture experiments? Do they find the same mutations\nthat appear in SARS-CoV-2?",
+   "ts": "2020-06-11T17:21:19",
+   "page": 6
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "In our paper we argue against (a) manipulation and (b) tissue culture. Our main arguments were that manipulation is\nhard, but the German’s came out and created a reverse genetics system of SARS2 in less than two weeks, so\nclearly it’s not that hard. Our arguments against tissue culture mostly came down to the O-linked glycans and a\n‘mucin-like’ domain. But by now it seems clear that these don’t actually form a mucin-like domain, but rather those\nglycans modulate the function of the furin site. All our arguments about natural viruses emerging, the RBD identical\nin pangolin CoVs, etc., all still stand.\nThe main new things that bothers me the most:\n1. Lack of selection (a lot of the selection is for replication in a particular host species, so yes, I would assume\nculture would lover selection during subsequent transmission in humans - however, immune selection will still\noccur).\n2. Gain of furin cleavage of bovine CoV in tissue culture.\n3. Loss of furin site in tissue culture meaning it’s active.\n4. The little details about the furin site - e.g., that it’s exactly in the spot where experiments had previously inserted it,\nthe fact that the exact sequence exist in a cat CoV, Shi herself being sketchy with details and considering lab\naccident, etc. But all of this can go both ways",
+   "ts": "2020-06-11T17:21:58",
+   "page": 6
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Unclear to me if they published sequences of all these viruses - it’s a lot and names are changing over time (e.g.,\nRaTG13 had a different name previously).",
+   "ts": "2020-06-11T17:23:02",
+   "page": 6
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "And yes - of the six key mutations in the RBD, one of them occur in tissue culture for SARS (*but* it’s also present in\nthe pangolin RBD).",
+   "ts": "2020-06-11T17:27:24",
+   "page": 7
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "Are you saying they deliberately inserted the furin cleavage site? I see no evidence of them ever doing that before. (I\ndon't think RaTG13 had a different name...I think there a partial sequence from another virus that is identical. Can\nwe do a quick zoom?",
+   "ts": "2020-06-11T17:38:22",
+   "page": 7
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "To me, \"Loss of furin site in tissue culture meaning it’s active\" strongly argues AGAINST culturing as being the\ncause of the cleavage site insertion.",
+   "ts": "2020-06-11T17:44:39",
+   "page": 7
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Just making some dinner - let’s Zoom in ~30mins?",
+   "ts": "2020-06-11T17:47:04",
+   "page": 7
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "Let's say 6:30 pm time. OK?",
+   "ts": "2020-06-11T18:29:24",
+   "page": 7
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "https://uni-sydney.zoom.us/j/98148315438",
+   "ts": "2020-06-11T18:30:12",
+   "page": 7
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "I’m on!",
+   "ts": "2020-06-11T20:14:23",
+   "page": 7
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": ":bat:/n\nEddie: 80/20\nKristian: 70/30",
+   "ts": "2020-06-11T20:34:35",
+   "page": 7
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "90/10. I think.",
+   "ts": "2020-06-11T20:37:51",
+   "page": 7
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "Strictly confidentially, I literally (2 mins ago) just got an email that says: \"Recently, we isolated a pangolin-Cov that is\nhighly related with SARS-CoV-2 (https://www.nature.com/articles/s41586-020-2313-x). We further found that the\ninfected pangolins showed similar CT scans with COVID-19 patients (please see the attachment, a and b are\nvirus-positive pangolins, while c is virus-negative). Thus, we further did the transcriptome of their multiple tissue, and\nfound they showed similar immune response as that of COVID-19 patients, that is, an inadequate interferon\nresponse, but excessive inflammatory response and an over-exuberant cytokine response.In addition, we found\nother interesting results\". I don't the viruses are any closer to the ones we have but the clinical/transcriptome results\nare interesting...if true (you can never tell) would you expect a clinically similar infection in an animal in nature if this\nhad come out of a lab?",
+   "ts": "2020-06-11T20:38:25",
+   "page": 7
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "I will of course agree to help to see what more I can discover.\nMHV changes its FCS all the time",
+   "ts": "",
+   "page": 7
+  },
+  {
+   "from": "Robert Garry",
+   "text": "See here - no making fun of my tree. [shared file(s): image.png]",
+   "ts": "",
+   "page": 8
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "Got another FOIA from ae Ts will be declined again and probably end up in court again. This is what my\nUni told me (apparently the Uni cyber security people have kindly collated all my emails for me):",
+   "ts": "",
+   "page": 8
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "And for context, the application was another from [EEE Associated Press.\nThe final scope of the application is:\n_All University of Sydney email correspondence between personnel of the University’s Viral Evolution Lab and:_\n_ Anthony Fauci (email address afauci@niaid.nih.gov, AF10r@nih.gov) __\n_ Kristian Anderson (email address\n= Marion Koopmans (email addres: ye\n_ Andrew Rambaut (email addres: )\n_ Jeremy Farrar (email address )\n_ Collins Francis (email address trancis.collins@nih.gov)_\ncontaining the search terms \"Phytogenic\", \"coronavirus\", \"Wuhan\", and \"GISAID\" for the period 15 December 2019\nto 15 June 2020.",
+   "ts": "",
+   "page": 8
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "| can confidently predict that the number of emails containing the words - “Phytogenic”, “coronavirus”, “Wuhan”,\n_and_ “GISAID” is zero.",
+   "ts": "",
+   "page": 8
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "Ignoring the spelling of ‘phytogenic’ this is amateur stuff - what useless keywords.",
+   "ts": "",
+   "page": 8
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "Apparently my Uni people corrected ‘phytogenic’ to 'phylogenetic'",
+   "ts": "",
+   "page": 8
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "When they say ‘and’ do they actually mean ‘or’?",
+   "ts": "",
+   "page": 8
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "I guess or.",
+   "ts": "",
+   "page": 8
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "Going back to this channel for this but this stuff about the DARPA proposal makes me even more angry about the\nDT letter (if it is indeed Baric) - he knew how suspicious a FCS would look back then.",
+   "ts": "",
+   "page": 8
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "And his attacks on me for even suggesting we needed to take a look at this. He’s a two-faced bastard, that’s for\nsure.",
+   "ts": "2021-09-21T08:01:59",
+   "page": 8
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "IMO we really _do_ need to take a close look at what’s described in this grant and look back at our (now expanded)\nalignments to see if anything pops up. E.g., Bob mentioned that there are differences in Laos bat vs SC2 when it\ncomes to N-linked glycans, which isn’t particularly reassuring - that’s the kind of work described on page 11.",
+   "ts": "2021-09-21T08:05:12",
+   "page": 9
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "I agree - need to stay on top of this.",
+   "ts": "2021-09-21T08:05:42",
+   "page": 9
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Yes - this can’t (shouldn’t) be dismissed out of hand.",
+   "ts": "2021-09-21T08:06:07",
+   "page": 9
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "If there is anything suspicious - better that we say it and then address it. If there isn't then we can let it blow over.",
+   "ts": "2021-09-21T08:06:40",
+   "page": 9
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Exactly. I suspect it’ll be the latter.",
+   "ts": "2021-09-21T08:08:52",
+   "page": 9
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "Me too. But it really isn't beyond plausibility that someone went ahead and tried some of this stuff. We just need to\nre-convince ourselves it is coincidence.",
+   "ts": "2021-09-21T08:10:14",
+   "page": 9
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Correct - that’s the problem. There’s a big difference between “the lab was working on bat CoVs” to “the lab was\nmodifying bat CoVs using features we see being unique to SC2\".",
+   "ts": "2021-09-21T08:10:33",
+   "page": 9
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "Key question is - would anyone chose to put the FCS we see in SC2 in and put it out of frame.",
+   "ts": "2021-09-21T08:11:21",
+   "page": 9
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Would be a very strange way to do it, but not impossible - depending on their cloning strategy.",
+   "ts": "2021-09-21T08:12:04",
+   "page": 9
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "If you wanted to insert an FCS you would pick the AAs you wanted, pick the codons you wanted and then insert it.",
+   "ts": "2021-09-21T08:12:46",
+   "page": 9
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "The alternative is that it was inserted in frame and then mutated to make it look out of frame",
+   "ts": "2021-09-21T08:14:19",
+   "page": 9
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Again, it depends on cloning strategy - if the use restriction enzymes and there would be an easy way to insert an\nFCS with PCR utilizing REs already present in the sequence, then it could be a way to do it. Not the optimal way, for\nsure, but sometimes ease trumps perfection.",
+   "ts": "2021-09-21T08:16:32",
+   "page": 9
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "Would you pick CGG for example? Would you consider what codon to use for an R or just pick one arbitrarily.",
+   "ts": "2021-09-21T08:21:23",
+   "page": 10
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "CGG would be an unusual choice IMO - not a ‘optimized’ R and sorta middle-of-the-pack as it comes to usage in\nhuman genomes. Very rare, of course, in viruses because it’s a CpG.",
+   "ts": "2021-09-21T08:24:03",
+   "page": 10
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "And you have 6 codons to chose from.",
+   "ts": "2021-09-21T08:25:24",
+   "page": 10
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Correct. Key here too is that if you were to ‘optimize’ the FCS sequence (as is commonly done for these types of\nexperiments) you would _not_ end up with the FCS sequence we see, including the CGG codons. But again, it\ndoesn’t really tell us much.",
+   "ts": "2021-09-21T08:26:15",
+   "page": 10
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "What I think we have to look _very_ closely at are all the specific sites they talk about in the grant and then compare\nacross our alignments - is SC2 unique in those positions compared to, say, the BANAL viruses? Does it flip back to\nSARS1 at some of these positions, etc.",
+   "ts": "2021-09-21T08:26:48",
+   "page": 10
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "Yup.",
+   "ts": "2021-09-21T08:27:39",
+   "page": 10
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "I’ll get some of this started later today - it’s important to get the insights irrespective of what it’s going to end up\nshowing.",
+   "ts": "2021-09-21T08:28:55",
+   "page": 10
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "Would there be any reason to pick the SARS2 backbone for doing these? Assuming they had the genome sequence\nway back at the start?",
+   "ts": "2021-09-21T08:30:30",
+   "page": 10
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Well, in the grant they specifically talk about *new* viruses - so a SC2 precursor could have been one of those “low\nrisk” viruses they talk about and then they started fiddling with it.",
+   "ts": "2021-09-21T08:34:27",
+   "page": 10
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "They would have selected it from candidates by genome sequencing it. I guess they would have seen an ACE-2\nbinding RBD and thought that is the one to try an FCS in?",
+   "ts": "2021-09-21T08:37:08",
+   "page": 10
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "Or they just were selecting viruses by seeing if they could get any to culture and then worry about genome\nsequencing?",
+   "ts": "2021-09-21T08:48:58",
+   "page": 10
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "The former - which is the approach they describe in the grant.",
+   "ts": "2021-09-21T08:49:44",
+   "page": 10
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Culture is very challenging so I don’t think that approach makes sense.",
+   "ts": "2021-09-21T09:00:15",
+   "page": 11
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Here’s what I suggest we do:\n• Make (spike) alignments with SC1, SARSr-CoVs, RaTG13(+close friends), Pangos, BANAL, SHC014, rs4237,\nSC2\n• Mark ‘key’ sites based on what’s in the grant - @Robert Garry, can you please help highlight the N-linked glycans\nbased on Wuhan Hu-1 coordinates\n• Check to see if there’s anything odd between SC2, basal viruses, and SC1\n• Look at e.g., codon usage at those sites if anything stands out\n• Cross-check with how those sites have evolved during the pandemic",
+   "ts": "2021-09-21T09:01:22",
+   "page": 11
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "And stay off email",
+   "ts": "2021-09-21T09:02:00",
+   "page": 11
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "Or carefully curate some emails for the FOI records",
+   "ts": "2021-09-21T09:07:39",
+   "page": 11
+  },
+  {
+   "from": "Robert Garry",
+   "text": "OK I'm on my bit...",
+   "ts": "2021-09-21T09:07:43",
+   "page": 11
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Exactly - let’s dig around a little and then start an email chain.\nI’m in Zoom calls most of the day, but I’ll dive in in the afternoon.",
+   "ts": "2021-09-21T09:09:52",
+   "page": 11
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Actually, let me get started - I just cleared my calendar for the next hour.",
+   "ts": "2021-09-21T09:34:20",
+   "page": 11
+  },
+  {
+   "from": "Robert Garry",
+   "text": "Is this a good set for the SC1 related viruses - or others (some more civet ones)? [shared file(s): image.png]",
+   "ts": "2021-09-21T09:35:11",
+   "page": 11
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "I’m getting (and annotating) the genomes now",
+   "ts": "2021-09-21T09:37:43",
+   "page": 11
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "Ooh.. Can't wait.",
+   "ts": "2021-09-21T09:39:31",
+   "page": 11
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "Probably worth having the full genomes aligned even if we only focus on the close relatives in the spike",
+   "ts": "2021-09-21T09:41:18",
+   "page": 11
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Yup - I’m getting all the full length genomes first and then we can cut alignments out from there. Getting them\nannotated too - future Kristian will thank present Kristian.",
+   "ts": "2021-09-21T11:09:02",
+   "page": 11
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Alright, first attempt at an annotated alignment with relevant sequences. Am I missing anything? Any other\nsequences mentioned in the grant I should include?\n@Robert Garry, once I have the coordinates of the N-linked glycs I’ll include those in the alignment as well. Once we\nhave all of those annotated, I’ll create Spike alignments, including AA and NT versions. [shared file(s):\n2021.09.21_alignment-full.geneious]",
+   "ts": "2021-09-21T11:45:41",
+   "page": 12
+  },
+  {
+   "from": "Robert Garry",
+   "text": "excellent!",
+   "ts": "2021-09-21T13:59:31",
+   "page": 12
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "What also annoys me is that Peter should have seen this coming and it is worse than he was suggesting a few days\nago. He’s a jackass. We still have no evidence for SC2 in that lab and they must have sequenced it first. But it is\nvery striking that a bat-derived CoV with an FCS turns up in a city that was on a grant proposing to muck around with\nFCSs in bat-derived CoVs.",
+   "ts": "2021-09-21T14:00:43",
+   "page": 12
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "I might see if I can talk to Linfa about it.",
+   "ts": "2021-09-21T15:25:59",
+   "page": 12
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Getting Linfa’s take on this would be great - he’s on the grant too and he also hasn’t mentioned anything about this.",
+   "ts": "2021-09-21T15:27:37",
+   "page": 12
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "I'll get onto it. I'm also going to have to chat to the intelligence folk.",
+   "ts": "2021-09-21T16:02:14",
+   "page": 12
+  },
+  {
+   "from": "Robert Garry",
+   "text": "Some of the most valuable info is going to come from sorting out the parallels btwn SC1 and SC2. It's ironic that two\nKEY pieces surfaced in the past few weeks- the hubel civet viruses and the BANAL bat viruses. With SC1 and a little\nelbow grease you'll see the adaptions from bat to civet to human and then human to human. With SC2 we'll have all\nthe same genomes except the intermediate host (and I think a good assumption that there is one). In both SC1 and\nSC2 you've got highly similar N-glycan changes in the NTD followed by very similar and specific RBD changes. It's\npossible the NTD changes opened the door for the RBD changes. Put the FCS aside - nobody did these previously\nundiagnosed NTD and RBD changes by design.",
+   "ts": "2021-09-21T16:05:51",
+   "page": 12
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Yup, all important points Bob. As for the glycans - do you have the coordinates?",
+   "ts": "2021-09-21T16:06:11",
+   "page": 12
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "I’m done with my Zoom calls so I’ll focus on this for the rest of the day/night.",
+   "ts": "2021-09-21T16:24:57",
+   "page": 12
+  },
+  {
+   "from": "Robert Garry",
+   "text": "For SC2 to laos bat 52 its N 30, 74 and 370.",
+   "ts": "2021-09-21T16:25:21",
+   "page": 12
+  },
+  {
+   "from": "Robert Garry",
+   "text": "SC1 coming",
+   "ts": "2021-09-21T16:37:56",
+   "page": 13
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "I'd love to know what a 'human specific furin cleavage site' is.",
+   "ts": "2021-09-21T16:48:28",
+   "page": 13
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "It’s not “PRRAR”, that’s for sure.",
+   "ts": "2021-09-21T16:48:58",
+   "page": 13
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "@Robert Garry - I’m using NetNGlyc and since N-linked glycans are easy to predict I think I have what I need",
+   "ts": "2021-09-21T16:51:41",
+   "page": 13
+  },
+  {
+   "from": "Robert Garry",
+   "text": "for sc1 the ones I have my eye on are N 29, 73 and maybe 227",
+   "ts": "2021-09-21T16:52:49",
+   "page": 13
+  },
+  {
+   "from": "Robert Garry",
+   "text": "variable with close bat viruses like KY417150",
+   "ts": "2021-09-21T17:14:25",
+   "page": 13
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "@Robert Garry what are the key N-linked sites for the DC-SIGN/L-SIGN stuff? I have my eye focused on residue\n370 in SC2 (357 in SC1) since that is a FULLY conserved N-linked glycan across _all_ sarbecos, _except_ in SC2\nbecause residue 372 changes from a fully conserved T to an A (via a single A&gt;G transition in the first codon\nposition).\nIn the RBD there are three N-linked glycans in SC2/BANAL, so two are conserved, one is not.",
+   "ts": "2021-09-21T17:19:19",
+   "page": 13
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "We have _some_ information about what this particular residue does in SC2:\nhttps://pubmed.ncbi.nlm.nih.gov/34289344/",
+   "ts": "2021-09-21T18:24:13",
+   "page": 13
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "MHV has RRAR. FCoV has PRRAR. Would they have used the FCS's from these (although different codons)? I\nnote that these viruses been used by groups in Wuhan in a different context:",
+   "ts": "2021-09-21T18:24:44",
+   "page": 13
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "shared file(s): JVI.00948-15.pdf",
+   "ts": "2021-09-22T14:05:51",
+   "page": 13
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "I think we that maybe we could have a chat tomorrow about the Baric/Daszak shitshow? I would just like to discuss\nwhat our strategy should be so we don’t get associated with these fuckers.",
+   "ts": "2021-09-22T14:11:56",
+   "page": 13
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Yeah, I think that would be good - we can’t ignore this and I also need to get something back to Tony’s team at NIH.",
+   "ts": "2021-09-22T14:13:05",
+   "page": 13
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Too early Sydney time? [shared file(s): Screen Shot 2021-09-22 at 14.12.46.png]",
+   "ts": "2021-09-22T14:13:22",
+   "page": 14
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "I was just starting to have fun again looking at Laotian bat viruses…",
+   "ts": "2021-09-22T14:13:45",
+   "page": 14
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "I can do later if needed.",
+   "ts": "2021-09-22T14:15:02",
+   "page": 14
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Yeah, me too - and I think those viruses are incredibly important.\nHow about tomorrow half an hour later?",
+   "ts": "2021-09-22T14:15:57",
+   "page": 14
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "Good for me. Will let Eddie say what suits him.",
+   "ts": "2021-09-22T14:35:58",
+   "page": 14
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "@Eddie Holmes @Robert Garry - would tomorrow 7am/2pm/4pm/9:30pm work for you?",
+   "ts": "2021-09-22T14:39:17",
+   "page": 14
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "Yes, I can probably make 7 am. 10 pm Edinburgh I think?",
+   "ts": "2021-09-22T14:41:13",
+   "page": 14
+  },
+  {
+   "from": "Robert Garry",
+   "text": "just let me know when central time",
+   "ts": "2021-09-22T14:41:38",
+   "page": 14
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Yeah, 10pm Edinburgh - 4pm central :wink:",
+   "ts": "2021-09-22T14:41:46",
+   "page": 14
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "I’ll email a Zoom invite.",
+   "ts": "2021-09-22T14:42:48",
+   "page": 14
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Emailed invites.",
+   "ts": "2021-09-22T14:51:14",
+   "page": 14
+  },
+  {
+   "from": "Robert Garry",
+   "text": "all good",
+   "ts": "2021-09-22T14:54:24",
+   "page": 14
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "Great meeting title",
+   "ts": "2021-09-23T12:35:38",
+   "page": 14
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Should we invite Joel and/or Mike on the call we have in 1.5hrs? We had a quick chat about the grant on another call\nthis morning and Mike has that upcoming Science debate.",
+   "ts": "2021-09-23T12:48:22",
+   "page": 15
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "No",
+   "ts": "2021-09-23T12:50:00",
+   "page": 15
+  },
+  {
+   "from": "Eddie Holmes",
+   "text": "They can be talked to separately.",
+   "ts": "2021-09-23T12:50:00",
+   "page": 15
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "All good",
+   "ts": "2021-09-23T13:10:48",
+   "page": 15
+  },
+  {
+   "from": "Robert Garry",
+   "text": "The Dean just called me to his office to fix somebody's crisis - I told him I had 20 minutes, but possible I'll be 5\nminutes late. Please start without me.",
+   "ts": "2021-09-23T16:26:28",
+   "page": 15
+  },
+  {
+   "from": "Kristian Andersen",
+   "text": "Alignments [shared file(s): 2021.09.21_alignment-spike-aa.geneious, 2021.09.21_alignment-spike.geneious]",
+   "ts": "2021-09-23T16:31:22",
+   "page": 15
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=112880",
+   "ts": "2021-09-23T16:32:08",
+   "page": 15
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "This document:\nhttps://docs.house.gov/meetings/SY/SY21/20210714/112880/HHRG-117-SY21-Bio-RelmanD-20210714.pdf\nAuthors: David [shared file(s): image.png]",
+   "ts": "2021-09-23T16:32:19",
+   "page": 15
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "MacOs Version 11.4",
+   "ts": "2021-09-23T16:32:52",
+   "page": 15
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "From earlier this year - so probably not Relman then.",
+   "ts": "2021-09-23T16:35:13",
+   "page": 15
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "Jesse’s CV https://brotmanbaty.org/wp-content/uploads/2019/12/BLOOM-JESSE-CV.pdf [shared file(s):\nBLOOM-JESSE-CV.pdf]",
+   "ts": "2021-09-23T16:35:29",
+   "page": 15
+  },
+  {
+   "from": "Andrew Rambaut",
+   "text": "Must be at least 2018",
+   "ts": "2021-09-23T16:35:46",
+   "page": 15
+  }
+ ]
+}

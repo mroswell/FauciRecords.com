@@ -179,6 +179,13 @@
       (r.intro ? '<p class="intro" style="margin-top:18px">' + esc(r.intro) + "</p>" : "");
     root.appendChild(head);
 
+    // Slack-export releases get a chat reader.
+    if (/proximal-origin-slack/.test(r.slug)) {
+      var cr = el("div", "part-readers");
+      cr.innerHTML = '<a class="btn" href="chat.html?id=' + encodeURIComponent(r.slug) + '">💬 Read as a chat →</a>';
+      root.appendChild(cr);
+    }
+
     // Multi-part link-only releases (e.g. censorship): list the parts.
     if (r.parts && r.parts.length) {
       var pl = el("div", "section");
