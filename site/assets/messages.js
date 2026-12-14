@@ -20,8 +20,13 @@
     return m ? decodeURIComponent(m[1]) : null;
   }
   var MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-  function fmtDate(ts) { var d = ts.slice(0, 10).split("-"); return MONTHS[+d[1] - 1] + " " + (+d[2]) + ", " + d[0]; }
+  function tsOk(ts) { return /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}/.test(ts || ""); }
+  function fmtDate(ts) {
+    if (!tsOk(ts)) return "";
+    var d = ts.slice(0, 10).split("-"); return MONTHS[+d[1] - 1] + " " + (+d[2]) + ", " + d[0];
+  }
   function fmtTime(ts) {
+    if (!tsOk(ts)) return "";
     var t = ts.slice(11, 16).split(":"); var h = +t[0], m = t[1];
     var ap = h < 12 ? "AM" : "PM"; h = h % 12 || 12;
     return h + ":" + m + " " + ap;
@@ -65,22 +70,25 @@
     var wrap = el("div", "thread");
     var msgs = data.messages, lastDate = null, lastTs = null, lastFrom = null;
     msgs.forEach(function (m, i) {
-      var d = m.ts.slice(0, 10), newGroup = false;
-      if (d !== lastDate) {
+      var valid = tsOk(m.ts);
+      var d = valid ? m.ts.slice(0, 10) : lastDate;   // no timestamp -> stay in current day group
+      var newGroup = false;
+      if (valid && d !== lastDate) {
         wrap.appendChild(el("div", "thread__date",
           '<span class="thread__date-d">' + fmtDate(m.ts) + "</span> at " + fmtTime(m.ts)));
         lastDate = d; lastFrom = null; newGroup = true;
-      } else {
-        var gap = lastTs ? minutesBetween(lastTs, m.ts) : 0;
-        if (gap > 45) { wrap.appendChild(el("div", "thread__time", fmtTime(m.ts))); newGroup = true; }
+      } else if (valid && lastTs && minutesBetween(lastTs, m.ts) > 45) {
+        wrap.appendChild(el("div", "thread__time", fmtTime(m.ts))); newGroup = true;
       }
       var next = msgs[i + 1];
-      var sameNext = next && next.from === m.from && next.ts.slice(0, 10) === d &&
-                     minutesBetween(m.ts, next.ts) <= 45;
+      var sameNext = next && next.from === m.from;
+      if (sameNext && valid && tsOk(next.ts) &&
+          (next.ts.slice(0, 10) !== d || minutesBetween(m.ts, next.ts) > 45)) sameNext = false;
       var b = el("div");
       b.innerHTML = bubble(m, !sameNext, newGroup || m.from !== lastFrom);
       wrap.appendChild(b.firstChild);
-      lastTs = m.ts; lastFrom = m.from;
+      if (valid) lastTs = m.ts;
+      lastFrom = m.from;
     });
     return wrap;
   }
