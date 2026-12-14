@@ -107,13 +107,20 @@
       var msg = el("article", "mailmsg");
       var to = (m.to || []).map(nm).join(", ");
       var cc = (m.cc && m.cc.length) ? '<div class="mailmsg__line"><b>Cc:</b> ' + esc(m.cc.map(nm).join(", ")) + "</div>" : "";
+      var hasImgs = m.images && m.images.length;
+      // when we have the real photo(s), drop the "[image]" text placeholders
+      var bodyText = hasImgs ? (m.body || "").replace(/\[image\]/g, "").replace(/\n{3,}/g, "\n\n").trim()
+                             : (m.body || "");
+      var imgsHtml = hasImgs ? '<div class="mailmsg__imgs">' + m.images.map(function (src) {
+        return '<a href="' + esc(src) + '" target="_blank" rel="noopener"><img class="mailmsg__img" loading="lazy" src="' + esc(src) + '" alt="Attached photo"></a>';
+      }).join("") + "</div>" : "";
       msg.innerHTML =
         '<div class="mailmsg__head">' +
           '<div class="mailmsg__from">' + esc(nm(m.from)) + "</div>" +
           '<div class="mailmsg__date">' + esc(fmtIso(m.date_iso) || m.date || "") + "</div>" +
         "</div>" +
         '<div class="mailmsg__line"><b>To:</b> ' + esc(to) + "</div>" + cc +
-        '<div class="mailmsg__body">' + esc(m.body || "").replace(/\n/g, "<br>") + "</div>";
+        '<div class="mailmsg__body">' + esc(bodyText).replace(/\n/g, "<br>") + imgsHtml + "</div>";
       wrap.appendChild(msg);
     });
     root.appendChild(wrap);

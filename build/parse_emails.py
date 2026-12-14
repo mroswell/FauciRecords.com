@@ -12,6 +12,65 @@ import json
 import os
 import re
 import glob
+import subprocess
+
+# Map a text-dir slug to its source PDF (git-ignored, under sources/) for
+# extracting embedded photos. Extend for other email releases.
+SOURCE_PDFS = {
+    "conrad-email-1": "2026.12.09_Conrad-Compiled-Email-FINAL_Release_Part1_Redacted.pdf",
+    "conrad-email-2": "2026.12.09_Conrad-Compiled-Email-FINAL_Release_Part2_Redacted.pdf",
+    "conrad-email-3a": "2026.12.09_Conrad-Compiled-Email-FINAL_Release_Part3_Part1.pdf",
+    "conrad-email-3b": "2026.12.09_Conrad-Compiled-Email-FINAL_Release_Part3_Part2_Redacted.pdf",
+}
+
+
+def _dims(path):
+    r = subprocess.run(["sips", "-g", "pixelWidth", "-g", "pixelHeight", path],
+                       capture_output=True, text=True).stdout
+    w = re.search(r"pixelWidth:\s*(\d+)", r)
+    h = re.search(r"pixelHeight:\s*(\d+)", r)
+    return (int(w.group(1)), int(h.group(1))) if w and h else (0, 0)
+
+
+def _is_photo(w, h):
+    return w >= 200 and h >= 200 and 0.25 <= w / max(h, 1) <= 4.0
+
+
+def volume_images(root, slug):
+    """Extract real embedded photos from a volume's source PDF to thumbnails.
+    Returns {page: [web paths]}. No-op if the source PDF isn't present locally."""
+    fn = SOURCE_PDFS.get(slug)
+    src = os.path.join(root, "sources", fn or "")
+    if not fn or not os.path.exists(src):
+        return {}
+    out_dir = os.path.join(root, "site", "assets", "emails", slug)
+    os.makedirs(out_dir, exist_ok=True)
+    listing = subprocess.run(["pdfimages", "-list", src], capture_output=True, text=True).stdout
+    pages = set()
+    for line in listing.splitlines():
+        p = line.split()
+        if len(p) >= 5 and p[0].isdigit():
+            try:
+                if _is_photo(int(p[3]), int(p[4])):
+                    pages.add(int(p[0]))
+            except ValueError:
+                pass
+    result = {}
+    for pg in sorted(pages):
+        tmp = os.path.join(out_dir, "_t")
+        subprocess.run(["pdfimages", "-png", "-f", str(pg), "-l", str(pg), src, tmp],
+                       capture_output=True)
+        idx = 0
+        for f in sorted(glob.glob(tmp + "-*.png")):
+            w, h = _dims(f)
+            if _is_photo(w, h):
+                idx += 1
+                dest = os.path.join(out_dir, f"p{pg:04d}-{idx}.jpg")
+                subprocess.run(["sips", "-Z", "640", "-s", "format", "jpeg",
+                                "-s", "formatOptions", "72", f, "--out", dest], capture_output=True)
+                result.setdefault(pg, []).append(f"assets/emails/{slug}/p{pg:04d}-{idx}.jpg")
+            os.remove(f)
+    return result
 
 FIELD = re.compile(r"^\s*(From|To|Cc|Subject|Date|Sent|Importance)\s*:\s*(.*)$", re.I)
 ORIG = re.compile(r"-{2,}\s*Original Message\s*-{2,}", re.I)
@@ -187,9 +246,22 @@ def main():
     msgs = []
     for slug in args.slugs:
         pages = load_pages(root, slug)
+        vol = []
         for m in split_messages(pages):
             m["slug"] = slug
-            msgs.append(m)
+            vol.append(m)
+        # attach embedded photos by page span (each message owns [start, next_start))
+        imgs = volume_images(root, slug)
+        if imgs:
+            last_page = max(imgs) + 2
+            for i, m in enumerate(vol):
+                end = vol[i + 1]["page"] if i + 1 < len(vol) else last_page + 1
+                pics = []
+                for p in range(m["page"], end):
+                    pics += imgs.get(p, [])
+                if pics:
+                    m["images"] = pics
+        msgs.extend(vol)
 
     # group into threads by normalized subject
     threads = {}
