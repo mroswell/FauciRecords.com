@@ -38,7 +38,9 @@
     return '<div class="exhibit-head">' +
       '<a class="backlink" href="release.html?id=2026-12-09_conrad-deposition">← Conrad deposition release</a>' +
       '<h1 class="exhibit-title">' + esc(data.title) + "</h1>" +
-      '<p class="exhibit-summary">' + data.count + " messages in " + data.threads.length + " threads, reconstructed from the released email PDFs. Redactions appear as in the original.</p>" +
+      '<p class="exhibit-summary">' + data.count.toLocaleString() + " messages in " + data.threads.length.toLocaleString() + " threads, reconstructed from the released email PDFs and grouped into conversations. Redactions, including email addresses, appear as in the original.</p>" +
+      '<p class="exhibit-summary">These emails were released with Patricia Conrad’s HSGAC deposition and span 2007–2023 — mostly correspondence between Conrad (Dr. Fauci’s longtime special assistant) and Dr. Fauci, along with other NIAID colleagues.</p>' +
+      '<p class="exhibit-summary">They range from scheduling and personal notes to official NIAID business. The search below covers every message’s full text.</p>' +
       (extra || "");
   }
 

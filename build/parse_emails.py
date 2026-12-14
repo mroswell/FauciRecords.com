@@ -23,7 +23,9 @@ def clean_name(s):
     s = re.split(r"\s*<", s)[0]                       # drop <email>
     s = re.sub(r"\s*\((?:NIH|NIAID|OD|HHS|CDC)[^)]*\)", "", s)  # drop (NIH/NIAID)
     s = re.sub(r"\s*\[[A-Za-z]\]", "", s)             # drop [E]/[C]
-    return s.strip().strip('"').strip() or "(unknown)"
+    s = re.sub(r"[\"{}|<>\[\]]", "", s)               # drop stray OCR junk chars
+    s = re.sub(r"\s{2,}", " ", s).strip().strip('"').strip()
+    return s or "(unknown)"
 
 
 def clean_names(s):
@@ -87,8 +89,29 @@ def clean_body(body):
         out.append(ln)
     if run >= 2:
         out.append("[image]")
-    text = re.sub(r"(\n\s*\[image\]\s*){2,}", "\n[image]", "\n".join(out))
-    return re.sub(r"\n{3,}", "\n\n", text).strip()
+    # Collapse [image] markers plus any leftover short OCR fragments (stray
+    # characters from a photo that slipped past _noise) into a single [image].
+    collapsed, injunk = [], False
+    for ln in out:
+        s = ln.strip()
+        if s == "":
+            if not injunk:
+                collapsed.append("")
+            continue
+        if s == "[image]":
+            if not injunk:
+                collapsed.append("[image]")
+            injunk = True
+            continue
+        # Inside an image region, drop short OCR fragments until a real line of
+        # text resumes (>= 40 chars or >= 5 words). This swallows stray pieces of
+        # a photo that slipped past _noise and sit between [image] markers.
+        words = len(re.findall(r"[A-Za-z]{3,}", s))
+        if injunk and len(s) < 40 and words < 5:
+            continue
+        injunk = False
+        collapsed.append(ln)
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(collapsed)).strip()
 
 
 def load_pages(root, slug):
