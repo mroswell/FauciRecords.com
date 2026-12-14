@@ -123,7 +123,9 @@
         '<div class="mailmsg__body">' +
           (bodyText.trim() || hasImgs
             ? esc(bodyText).replace(/\n/g, "<br>")
-            : '<span style="color:var(--ink-faint);font-style:italic">[no readable text — see the original PDF]</span>') +
+            : (data.sources && data.sources[m.slug]
+                ? '<a href="' + esc(data.sources[m.slug]) + "#page=" + m.page + '" target="_blank" rel="noopener" style="color:var(--oxblood)">[no readable text — open the original PDF, page ' + m.page + "]</a>"
+                : '<span style="color:var(--ink-faint);font-style:italic">[no readable text]</span>')) +
           imgsHtml + "</div>";
       wrap.appendChild(msg);
     });

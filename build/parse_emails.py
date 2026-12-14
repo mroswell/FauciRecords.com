@@ -16,6 +16,7 @@ import subprocess
 
 # Map a text-dir slug to its source PDF (git-ignored, under sources/) for
 # extracting embedded photos. Extend for other email releases.
+PDF_BASE = "https://www.paul.senate.gov/wp-content/uploads/2026/12"
 SOURCE_PDFS = {
     "conrad-email-1": "2026.12.09_Conrad-Compiled-Email-FINAL_Release_Part1_Redacted.pdf",
     "conrad-email-2": "2026.12.09_Conrad-Compiled-Email-FINAL_Release_Part2_Redacted.pdf",
@@ -292,7 +293,8 @@ def main():
         })
     out_threads.sort(key=lambda t: t["lastDate"], reverse=True)
 
-    data = {"title": args.title, "count": len(msgs), "threads": out_threads}
+    sources = {s: f"{PDF_BASE}/{SOURCE_PDFS[s]}" for s in args.slugs if s in SOURCE_PDFS}
+    data = {"title": args.title, "count": len(msgs), "sources": sources, "threads": out_threads}
     out_path = os.path.join(root, "site", "data", "emails", args.out + ".json")
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     json.dump(data, open(out_path, "w"), indent=1, ensure_ascii=False)

@@ -1,6 +1,12 @@
 {
  "title": "Patricia Conrad — Emails",
  "count": 1110,
+ "sources": {
+  "conrad-email-1": "https://www.paul.senate.gov/wp-content/uploads/2026/12/2026.12.09_Conrad-Compiled-Email-FINAL_Release_Part1_Redacted.pdf",
+  "conrad-email-2": "https://www.paul.senate.gov/wp-content/uploads/2026/12/2026.12.09_Conrad-Compiled-Email-FINAL_Release_Part2_Redacted.pdf",
+  "conrad-email-3a": "https://www.paul.senate.gov/wp-content/uploads/2026/12/2026.12.09_Conrad-Compiled-Email-FINAL_Release_Part3_Part1.pdf",
+  "conrad-email-3b": "https://www.paul.senate.gov/wp-content/uploads/2026/12/2026.12.09_Conrad-Compiled-Email-FINAL_Release_Part3_Part2_Redacted.pdf"
+ },
  "threads": [
   {
    "subject": "NIH FOIA Request for NIAID Input - 59843 Siri",
