@@ -75,6 +75,9 @@ for (const r of data.releases) {
   // is NOT inlined into data.js — only the search index carries it.
   for (const part of r.parts || []) {
     if (!part.slug) continue;
+    // conrad-texts / conrad-email-* are indexed from the reader JSON below
+    // (vision OCR / parsed inbox), not the lossy Tesseract text dir.
+    if (part.slug === "conrad-texts" || part.slug.startsWith("conrad-email")) continue;
     const ptdir = join(SITE, "data", "text", part.slug);
     if (!existsSync(ptdir)) continue;
     const body = readdirSync(ptdir)
@@ -85,6 +88,31 @@ for (const r of data.releases) {
     await add(part.pdf_url || `release.html?id=${encodeURIComponent(r.slug)}`,
       `${r.title} — ${part.title} ${body}`,
       { title: `${r.title} — ${part.title}`, type: "Document", release: relLabel });
+  }
+
+  // Conrad text messages: index the full vision-OCR'd conversation (so Fauci's
+  // "sent" side is searchable) — results open the conversation reader.
+  if ((r.parts || []).some((p) => p.slug === "conrad-texts")) {
+    const tj = join(SITE, "data", "messages", "conrad-texts.json");
+    if (existsSync(tj)) {
+      const t = JSON.parse(readFileSync(tj, "utf8"));
+      const body = t.messages.map((m) => m.text).filter(Boolean).join(" ");
+      await add("messages.html?part=conrad-texts", `${r.title} — text messages ${body}`,
+        { title: `${r.title} — text messages`, type: "Messages", release: relLabel });
+    }
+  }
+  // Conrad emails: one search record per thread, deep-linked into the inbox.
+  if ((r.parts || []).some((p) => p.slug && p.slug.startsWith("conrad-email"))) {
+    const ej = join(SITE, "data", "emails", "conrad-emails.json");
+    if (existsSync(ej)) {
+      const e = JSON.parse(readFileSync(ej, "utf8"));
+      for (let i = 0; i < e.threads.length; i++) {
+        const th = e.threads[i];
+        const body = th.messages.map((m) => `${m.from} ${(m.to || []).join(" ")} ${m.body}`).join(" ");
+        await add(`email.html?id=conrad-emails#t${i}`, `${th.subject} ${body}`,
+          { title: th.subject || "(email thread)", type: "Email", release: relLabel });
+      }
+    }
   }
 
   // Deposition transcript (one record for the whole transcript).
