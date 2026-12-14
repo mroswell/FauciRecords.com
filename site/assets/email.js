@@ -79,8 +79,7 @@
       var people = t.participants.map(firstName).join(", ");
       var last = t.messages[t.messages.length - 1];
       var row = el("a", "mailrow");
-      row.href = "#t" + ti;
-      row.addEventListener("click", function (e) { e.preventDefault(); openThread(ti); });
+      row.href = "#t" + ti;   // native hash nav -> pushes history so Back returns here
       row.innerHTML =
         '<span class="mailrow__people">' + esc(people) + (t.messages.length > 1 ? ' <span class="mailrow__n">' + t.messages.length + "</span>" : "") + "</span>" +
         '<span class="mailrow__main"><span class="mailrow__subj">' + esc(t.subject) + "</span>" +
@@ -99,7 +98,7 @@
       '<h1 class="exhibit-title" style="font-size:1.6rem">' + esc(t.subject) + "</h1>" +
       '<p class="exhibit-summary">' + t.messages.length + " message" + (t.messages.length > 1 ? "s" : "") + "</p>";
     root.appendChild(back);
-    document.getElementById("mail-back").addEventListener("click", function (e) { e.preventDefault(); renderInbox(); });
+    document.getElementById("mail-back").addEventListener("click", function (e) { e.preventDefault(); location.hash = ""; });
 
     var wrap = el("div", "mailthread");
     t.messages.forEach(function (m) {
@@ -119,6 +118,12 @@
     window.scrollTo(0, 0);
   }
 
+  function route() {
+    if (!data) return;
+    var m = /^#t(\d+)$/.exec(location.hash || "");
+    if (m) openThread(+m[1]); else renderInbox();
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     id = getParam("id") || "conrad-emails";
     root = document.getElementById("email-root");
@@ -127,7 +132,8 @@
       .then(function (d) {
         data = d;
         document.title = data.title + " — The Fauci Records";
-        renderInbox();
+        window.addEventListener("hashchange", route);
+        route();
       })
       .catch(function () {
         root.innerHTML = '<div class="exhibit-head"><a class="backlink" href="index.html">← All releases</a>' +
