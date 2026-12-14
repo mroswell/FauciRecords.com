@@ -3717,21 +3717,268 @@
       "intro": null,
       "parts": [
         {
-          "title": "Part 1 (State1 — 21 files, pp. 1–9,653)",
-          "pdf_url": null,
-          "pages": 9653,
+          "title": "Part 1 — File 01 (pp. 1–460)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_01_pp_00001-00460.pdf",
           "link_only": true
         },
         {
-          "title": "Part 2 (State2 — 15 files, pp. 1–6,695)",
-          "pdf_url": null,
-          "pages": 6695,
+          "title": "Part 1 — File 02 (pp. 461–920)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_02_pp_00461-00920.pdf",
           "link_only": true
         },
         {
-          "title": "Part 3 (State3 — 17 files, pp. 1–7,494)",
-          "pdf_url": null,
-          "pages": 7494,
+          "title": "Part 1 — File 03 (pp. 921–1,380)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_03_pp_00921-01380.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 04 (pp. 1,381–1,840)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_04_pp_01381-01840.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 05 (pp. 1,841–2,300)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_05_pp_01841-02300.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 06 (pp. 2,301–2,760)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_06_pp_02301-02760.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 07 (pp. 2,761–3,220)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_07_pp_02761-03220.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 08 (pp. 3,221–3,680)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_08_pp_03221-03680.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 09 (pp. 3,681–4,140)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_09_pp_03681-04140.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 10 (pp. 4,141–4,600)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_10_pp_04141-04600.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 11 (pp. 4,601–5,060)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_11_pp_04601-05060.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 12 (pp. 5,061–5,520)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_12_pp_05061-05520.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 13 (pp. 5,521–5,980)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_13_pp_05521-05980.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 14 (pp. 5,981–6,440)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_14_pp_05981-06440.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 15 (pp. 6,441–6,899)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_15_pp_06441-06899.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 16 (pp. 6,900–7,358)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_16_pp_06900-07358.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 17 (pp. 7,359–7,817)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_17_pp_07359-07817.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 18 (pp. 7,818–8,276)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_18_pp_07818-08276.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 19 (pp. 8,277–8,735)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_19_pp_08277-08735.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 20 (pp. 8,736–9,194)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_20_pp_08736-09194.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 1 — File 21 (pp. 9,195–9,653)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_21_pp_09195-09653.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 2 — File 01 (pp. 1–447)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State2_Part_01_pp_00001-00447.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 2 — File 02 (pp. 448–894)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State2_Part_02_pp_00448-00894.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 2 — File 03 (pp. 895–1,341)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State2_Part_03_pp_00895-01341.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 2 — File 04 (pp. 1,342–1,788)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State2_Part_04_pp_01342-01788.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 2 — File 05 (pp. 1,789–2,235)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State2_Part_05_pp_01789-02235.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 2 — File 06 (pp. 2,236–2,681)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State2_Part_06_pp_02236-02681.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 2 — File 07 (pp. 2,682–3,127)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State2_Part_07_pp_02682-03127.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 2 — File 08 (pp. 3,128–3,573)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State2_Part_08_pp_03128-03573.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 2 — File 09 (pp. 3,574–4,019)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State2_Part_09_pp_03574-04019.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 2 — File 10 (pp. 4,020–4,465)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State2_Part_10_pp_04020-04465.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 2 — File 11 (pp. 4,466–4,911)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State2_Part_11_pp_04466-04911.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 2 — File 12 (pp. 4,912–5,357)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State2_Part_12_pp_04912-05357.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 2 — File 13 (pp. 5,358–5,803)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State2_Part_13_pp_05358-05803.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 2 — File 14 (pp. 5,804–6,249)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State2_Part_14_pp_05804-06249.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 2 — File 15 (pp. 6,250–6,695)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State2_Part_15_pp_06250-06695.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 3 — File 01 (pp. 1–441)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_01_pp_00001-00441.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 3 — File 02 (pp. 442–882)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_02_pp_00442-00882.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 3 — File 03 (pp. 883–1,323)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_03_pp_00883-01323.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 3 — File 04 (pp. 1,324–1,764)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_04_pp_01324-01764.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 3 — File 05 (pp. 1,765–2,205)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_05_pp_01765-02205.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 3 — File 06 (pp. 2,206–2,646)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_06_pp_02206-02646.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 3 — File 07 (pp. 2,647–3,087)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_07_pp_02647-03087.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 3 — File 08 (pp. 3,088–3,528)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_08_pp_03088-03528.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 3 — File 09 (pp. 3,529–3,969)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_09_pp_03529-03969.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 3 — File 10 (pp. 3,970–4,410)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_10_pp_03970-04410.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 3 — File 11 (pp. 4,411–4,851)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_11_pp_04411-04851.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 3 — File 12 (pp. 4,852–5,292)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_12_pp_04852-05292.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 3 — File 13 (pp. 5,293–5,733)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_13_pp_05293-05733.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 3 — File 14 (pp. 5,734–6,174)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_14_pp_05734-06174.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 3 — File 15 (pp. 6,175–6,614)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_15_pp_06175-06614.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 3 — File 16 (pp. 6,615–7,054)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_16_pp_06615-07054.pdf",
+          "link_only": true
+        },
+        {
+          "title": "Part 3 — File 17 (pp. 7,055–7,494)",
+          "pdf_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_17_pp_07055-07494.pdf",
           "link_only": true
         }
       ],
