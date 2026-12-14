@@ -120,7 +120,11 @@
           '<div class="mailmsg__date">' + esc(fmtIso(m.date_iso) || m.date || "") + "</div>" +
         "</div>" +
         '<div class="mailmsg__line"><b>To:</b> ' + esc(to) + "</div>" + cc +
-        '<div class="mailmsg__body">' + esc(bodyText).replace(/\n/g, "<br>") + imgsHtml + "</div>";
+        '<div class="mailmsg__body">' +
+          (bodyText.trim() || hasImgs
+            ? esc(bodyText).replace(/\n/g, "<br>")
+            : '<span style="color:var(--ink-faint);font-style:italic">[no readable text — see the original PDF]</span>') +
+          imgsHtml + "</div>";
       wrap.appendChild(msg);
     });
     root.appendChild(wrap);

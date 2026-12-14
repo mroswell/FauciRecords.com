@@ -45,6 +45,16 @@ def volume_images(root, slug):
         return {}
     out_dir = os.path.join(root, "site", "assets", "emails", slug)
     os.makedirs(out_dir, exist_ok=True)
+    # cache: if photos were already extracted, rebuild the page map and skip the
+    # (slow) pdfimages pass — lets us re-parse quickly for text-only changes.
+    existing = glob.glob(os.path.join(out_dir, "p*.jpg"))
+    if existing:
+        cached = {}
+        for f in existing:
+            m = re.match(r"p(\d+)-\d+\.jpg", os.path.basename(f))
+            if m:
+                cached.setdefault(int(m.group(1)), []).append(f"assets/emails/{slug}/{os.path.basename(f)}")
+        return {p: sorted(v) for p, v in cached.items()}
     listing = subprocess.run(["pdfimages", "-list", src], capture_output=True, text=True).stdout
     pages = set()
     for line in listing.splitlines():
@@ -84,6 +94,9 @@ def clean_name(s):
     s = re.sub(r"\s*\[[A-Za-z]\]", "", s)             # drop [E]/[C]
     s = re.sub(r"[\"{}|<>\[\]]", "", s)               # drop stray OCR junk chars
     s = re.sub(r"\s{2,}", " ", s).strip().strip('"').strip()
+    # drop stray single lowercase-letter tokens (OCR debris like "Anthony a Fauci")
+    parts = [t for t in s.split() if not (len(t) == 1 and t.islower()) and re.search(r"[A-Za-z0-9]", t)]
+    s = " ".join(parts)
     return s or "(unknown)"
 
 
