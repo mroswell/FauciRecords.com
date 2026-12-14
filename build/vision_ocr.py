@@ -113,35 +113,44 @@ def main():
         by_page.setdefault(m.get("page"), []).append(m)
 
     client = anthropic.Anthropic()
-    for page in range(args.first, args.last + 1):
-        with tempfile.TemporaryDirectory() as td:
-            png = render_temp(args.pdf, page, td)
-            b64 = base64.b64encode(open(png, "rb").read()).decode()
-        resp = client.messages.create(
-            model=args.model,
-            max_tokens=4096,
-            tools=[MESSAGES_TOOL],
-            tool_choice={"type": "tool", "name": "emit_messages"},
-            messages=[{"role": "user", "content": [
-                {"type": "image", "source": {"type": "base64", "media_type": "image/png", "data": b64}},
-                {"type": "text", "text": PROMPT},
-            ]}],
-        )
-        msgs = []
-        for block in resp.content:
-            if block.type == "tool_use":
-                msgs = block.input.get("messages", [])
-        for m in msgs:
-            m["page"] = page
-        by_page[page] = msgs
-        # keep a thumbnail only for pages that have a photo attachment
-        if any(m.get("photo") for m in msgs):
-            render_thumb(args.pdf, page, os.path.join(img_dir, f"p{page:04d}-thumb"))
-        print(f"p{page:04d}: {len(msgs)} messages"
-              + ("  [+photo]" if any(m.get('photo') for m in msgs) else ""), flush=True)
+    def save():
+        doc["messages"] = [m for p in sorted(by_page) for m in by_page[p]]
+        json.dump(doc, open(out_json, "w"), indent=2, ensure_ascii=False)
 
-    doc["messages"] = [m for p in sorted(by_page) for m in by_page[p]]
-    json.dump(doc, open(out_json, "w"), indent=2, ensure_ascii=False)
+    for page in range(args.first, args.last + 1):
+        try:
+            with tempfile.TemporaryDirectory() as td:
+                png = render_temp(args.pdf, page, td)
+                b64 = base64.b64encode(open(png, "rb").read()).decode()
+            resp = client.messages.create(
+                model=args.model,
+                max_tokens=4096,
+                tools=[MESSAGES_TOOL],
+                tool_choice={"type": "tool", "name": "emit_messages"},
+                messages=[{"role": "user", "content": [
+                    {"type": "image", "source": {"type": "base64", "media_type": "image/png", "data": b64}},
+                    {"type": "text", "text": PROMPT},
+                ]}],
+            )
+            msgs = []
+            for block in resp.content:
+                if block.type == "tool_use":
+                    msgs = block.input.get("messages", [])
+            msgs = [m for m in msgs if isinstance(m, dict)]   # the model occasionally emits a bare string
+            for m in msgs:
+                m["page"] = page
+            by_page[page] = msgs
+            if any(m.get("photo") for m in msgs):
+                render_thumb(args.pdf, page, os.path.join(img_dir, f"p{page:04d}-thumb"))
+            print(f"p{page:04d}: {len(msgs)} messages"
+                  + ("  [+photo]" if any(m.get('photo') for m in msgs) else ""), flush=True)
+        except Exception as e:
+            print(f"p{page:04d}: ERROR {type(e).__name__}: {e}", flush=True)
+            by_page.setdefault(page, [])
+        if page % 25 == 0:
+            save()   # checkpoint so a crash can't lose the whole run
+
+    save()
     print(f"→ wrote {len(doc['messages'])} messages to {out_json}")
 
 
