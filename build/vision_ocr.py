@@ -67,6 +67,25 @@ PROMPT = (
 )
 
 
+def _iso(ts):
+    """Normalize a timestamp to 'YYYY-MM-DDTHH:MM'. The model often returns the
+    raw on-screen format (e.g. '5/12/2015 2:30:55.000 PM') instead of ISO."""
+    ts = (ts or "").strip()
+    if re.match(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}", ts):
+        return ts[:16]
+    m = re.match(r"(\d{1,2})/(\d{1,2})/(\d{2,4})\s+(\d{1,2}):(\d{2})(?::\d{2})?(?:\.\d+)?\s*([AaPp][Mm])?", ts)
+    if not m:
+        return ""
+    mo, da, yr, hh, mm, ap = m.groups()
+    yr = int(yr); yr = yr + 2000 if yr < 100 else yr
+    hh = int(hh); ap = (ap or "").upper()
+    if ap == "PM" and hh < 12:
+        hh += 12
+    if ap == "AM" and hh == 12:
+        hh = 0
+    return f"{yr:04d}-{int(mo):02d}-{int(da):02d}T{hh:02d}:{int(mm):02d}"
+
+
 def render_temp(pdf, page, tmpdir):
     base = os.path.join(tmpdir, "p")
     subprocess.run(["pdftoppm", "-f", str(page), "-l", str(page), "-r", "200",
@@ -139,6 +158,7 @@ def main():
             msgs = [m for m in msgs if isinstance(m, dict)]   # the model occasionally emits a bare string
             for m in msgs:
                 m["page"] = page
+                m["ts"] = _iso(m.get("ts"))
             by_page[page] = msgs
             if any(m.get("photo") for m in msgs):
                 render_thumb(args.pdf, page, os.path.join(img_dir, f"p{page:04d}-thumb"))
