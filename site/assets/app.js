@@ -185,15 +185,20 @@
       var items = r.parts.map(function (p) {
         var href = p.pdf_url || r.sourceUrl;
         var pages = p.pages ? ' <span class="mono" style="color:var(--ink-faint);font-size:.72rem">(' + p.pages.toLocaleString() + " pp.)</span>" : "";
-        var reader = p.slug === "conrad-texts"
-          ? ' · <a href="messages.html?part=conrad-texts">Read as a conversation →</a>'
-          : p.slug === "conrad-email-1"
-          ? ' · <a href="email.html?id=conrad-emails">Read as an inbox →</a>' : "";
         return '<li class="fact"><span class="fact__text">' +
-          '<a href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(p.title) + "</a>" + pages + reader +
+          '<a href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(p.title) + "</a>" + pages +
           "</span></li>";
       }).join("");
-      pl.innerHTML = '<div class="section__head"><h2>Parts</h2></div>' +
+      // Readable views that span multiple source PDFs: the texts (one PDF) as a
+      // conversation, and ALL four email volumes merged into one inbox.
+      var hasTexts = r.parts.some(function (p) { return p.slug === "conrad-texts"; });
+      var hasEmails = r.parts.some(function (p) { return p.slug && p.slug.indexOf("conrad-email") === 0; });
+      var readers = (hasTexts || hasEmails) ? '<div class="part-readers">' +
+        (hasTexts ? '<a class="btn" href="messages.html?part=conrad-texts">💬 Read the texts as a conversation →</a>' : "") +
+        (hasEmails ? '<a class="btn" href="email.html?id=conrad-emails">✉️ Read all four email volumes as one inbox →</a>' : "") +
+        "</div>" : "";
+      pl.innerHTML = '<div class="section__head"><h2>Parts</h2></div>' + readers +
+        '<p class="section__sub">The four email volumes are one continuous 2007–2023 export, split by the committee for file size; the inbox merges them. The source PDFs:</p>' +
         '<ul class="facts">' + items + "</ul>";
       root.appendChild(pl);
     }

@@ -445,6 +445,7 @@ body.show-notes .notes-toggle .dot { background: var(--oxblood); box-shadow: 0 0
 .passage__sum { font-size: .9rem; color: var(--ink-soft); margin: 10px 0 0; }
 .passage__excerpt { margin-top: 12px; border-top: 1px solid var(--paper-edge); padding-top: 12px; font-size: .9rem; }
 .btn--sm { padding: 4px 10px; font-size: .68rem; }
+.part-readers { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 12px; }
 .tpage { scroll-margin-top: 90px; }
 
 /* ---- messages (threaded reader prototype) ---- */
