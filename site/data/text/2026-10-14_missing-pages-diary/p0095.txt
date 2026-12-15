@@ -1,15 +1,29 @@
-John Gallin, Gary Nabel. The Arkansas Democrat Gazette reported on this event and quoted
-Clinton talking about me:
 
-Clinton said he's amazed to see Fauci still standing after all he's been through.
+John Gallin, Gary Nabel. The Arkansas Democrat Gazette reported on this event and quoted Clinton talking about me:
 
-"I was always grateful to you for your hard work, and never more grateful than to see you try to talk
-common sense in the middle of nonsense. You have been great," he said.
+**Clinton said he's amazed to see Fauci still standing after all he's been through.**
 
------------------------------------------------------------------
+**"I was always grateful to you for your hard work, and never more grateful than to see you try to talk common sense in the middle of nonsense. You have been great," he said.**
 
-Deaths in the USA are lower than they have been in several months. They are now
-consistently below 1000 and the latest number was around 800 per day.
-Eric Topol had a nice table comparing B.A1 with B.A2:
+-------------------------------------------------------------------
 
-PRESS: NPR with Rob Stein;
+**Deaths in the USA are lower than they have been in several months. They are now consistently below 1000 and the latest number was around 800 per day.
+Eric Topol had a nice table comparing B.A1 with B.A2:**
+
+| Feature | BA.1 | BA.2 |
+|---|---|---|
+| Transmission (infectiousness) | Reference | 30% higher |
+| Viral Load | Reference | Nearly 2-fold |
+| Mutations in Spike | Reference | 8 different, not shared |
+| Neutralizing antibodies median titer | Reference | Lower level, ~70% |
+| Disease-causing potential (virulence) | Reference | Same, but infects many more people |
+| 2-shot effectiveness vs hospitalizations* | | |
+| Up to 6 months | 63% (95% CI 47,75) | 69% (95% CI 27,87) |
+| Past 6 months | 32% (95% CI 11, 49) | 50% (95% CI 7,73) |
+| 3-shot effectiveness vs hospitalizations * | | |
+| Up to 70-days | 81% (95% 75,85) | 83% (95% CI 71,91) |
+| Past 70-days | 73% (95% 65,79) | 70% (95% CI 50,82) |
+
+*data from UKHSA March 24 report using Emergence Care dataset, includes "for" and "with" Covid so under-estimates effectiveness @erictopol
+
+**PRESS: NPR with Rob Stein;**

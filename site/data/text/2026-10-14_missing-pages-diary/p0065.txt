@@ -1,5 +1,5 @@
-Beiwei Ye, Juan Song, Mengjie Yang, Weimin Zhou, Yuhai Bi, Kun Cai, Dayan Wang, Wenjie Tan, Jun Han, Wenbo
-Xu, Guizhen Wu
+
+Beiwei Ye, Juan Song, Mengjie Yang, Weimin Zhou, Yuhai Bi, Kun Cai, Dayan Wang, Wenjie Tan, Jun Han, Wenbo Xu, Guizhen Wu
 
 DOI:
 
@@ -11,32 +11,14 @@ License:
 
 This work is licensed under a CC BY 4.0 License. Read Full License
 
-Emerging in December 2019, coronavirus disease 2019 (COVID-19) eventually became a pandemic and
-has posed a tremendous threat to global public health. However, the origins of SARS-CoV-2, the
-causative agent of COVID-19, remain to be determined. It has reported that a certain number of the
-early case clusters had a contact history with Huanan Seafood Market. Therefore, surveillance of SARS-
-CoV-2 within the market is of vital importance. Herein, we presented the SARS-CoV-2 detection results
-of 1380 samples collected from the environment and the animals within the market in early 2020. By
-SARS-CoV-2-specific RT-qPCR, 73 environmental samples tested positive for SARS-CoV-2 and three live
-viruses were successfully isolated. The viruses from the market shared nucleotide identity of 99.980% to
-99.993% with the human isolate HCoV/Wuhan/IVDC-HB-01. In contrast, no virus was detected in the
-animal swabs covering 18 species of animals in the market. The SARS-COV-2 nucleic acids in the positive
-environmental samples showed significant correlation of abundance of Homo sapiens with SARS-CoV-2.
-In summary, this study provided convincing evidence of the prevalence of SARS-CoV-2 in the Huanan
-Seafood Market during the early stage of COVID-19 outbreak.
+Emerging in December 2019, coronavirus disease 2019 (COVID-19) eventually became a pandemic and has posed a tremendous threat to global public health. However, the origins of SARS-CoV-2, the causative agent of COVID-19, remain to be determined. It has reported that a certain number of the early case clusters had a contact history with Huanan Seafood Market. Therefore, surveillance of SARS-CoV-2 within the market is of vital importance. Herein, we presented the SARS-CoV-2 detection results of 1380 samples collected from the environment and the animals within the market in early 2020. By SARS-CoV-2-specific RT-qPCR, 73 environmental samples tested positive for SARS-CoV-2 and three live viruses were successfully isolated. The viruses from the market shared nucleotide identity of 99.980% to 99.993% with the human isolate HCoV/Wuhan/IVDC-HB-01. In contrast, no virus was detected in the animal swabs covering 18 species of animals in the market. The SARS-COV-2 nucleic acids in the positive environmental samples showed significant correlation of abundance of Homo sapiens with SARS-CoV-2. In summary, this study provided convincing evidence of the prevalence of SARS-CoV-2 in the Huanan Seafood Market during the early stage of COVID-19 outbreak.
 
-Another les compelling paper, but nonetheless “suggestive:
+Another les compelling paper, but nonetheless "suggestive:
 
 February 27, 2022 Preprint Open Access
 
-SARS-CoV-2 infection at the Huanan seafood
-market
-     Courtier-Orgogozo, Virginie;                    de Ribera, Francisco A.
+SARS-CoV-2 infection at the Huanan seafood market
 
-The Huanan market harbored many of the early COVID-19 cases in 2019 and is a key element to
-understanding the origin of the pandemic. Whether the initial animal-to-human transmission did occur
-at this market is still debated. Here we do not examine how SARS-CoV-2 virus was introduced at the
-market, but focus on how early cases may have been infected at the market. Based on available
-evidence, we suggest that several early infections at the Huanan market may have occurred via human-
-to-human transmission in closed spaces such as canteens, Mahjong rooms or toilets. We advocate for
-further studies to investigate this hypothesis.
+Courtier-Orgogozo, Virginie; de Ribera, Francisco A.
+
+The Huanan market harbored many of the early COVID-19 cases in 2019 and is a key element to understanding the origin of the pandemic. Whether the initial animal-to-human transmission did occur at this market is still debated. Here we do not examine how SARS-CoV-2 virus was introduced at the market, but focus on how early cases may have been infected at the market. Based on available evidence, we suggest that several early infections at the Huanan market may have occurred via human-to-human transmission in closed spaces such as canteens, Mahjong rooms or toilets. We advocate for further studies to investigate this hypothesis.

@@ -86,6 +86,44 @@ def _iso(ts):
     return f"{yr:04d}-{int(mo):02d}-{int(da):02d}T{hh:02d}:{int(mm):02d}"
 
 
+DOC_PROMPT = (
+    "Transcribe this scanned page verbatim into clean plain text. Preserve "
+    "paragraph breaks, dates, and quotation marks exactly. Do NOT summarize, "
+    "correct spelling, re-order, or add anything — output only the exact text "
+    "on the page. If the page has no readable text, output nothing."
+)
+
+
+def run_document(args, client, root):
+    """Re-OCR a scanned prose document with a vision model, overwriting the
+    committed per-page text (site/data/text/<slug>/pNNNN.txt)."""
+    import re as _re
+    tdir = os.path.join(root, "site", "data", "text", args.slug)
+    os.makedirs(tdir, exist_ok=True)
+    for page in range(args.first, args.last + 1):
+        try:
+            with tempfile.TemporaryDirectory() as td:
+                png = render_temp(args.pdf, page, td)
+                b64 = base64.b64encode(open(png, "rb").read()).decode()
+            resp = client.messages.create(
+                model=args.model, max_tokens=4096,
+                messages=[{"role": "user", "content": [
+                    {"type": "image", "source": {"type": "base64", "media_type": "image/png", "data": b64}},
+                    {"type": "text", "text": DOC_PROMPT},
+                ]}],
+            )
+            text = "".join(b.text for b in resp.content if b.type == "text").strip()
+            text = "\n".join(ln for ln in text.splitlines()
+                             if "Released by Chairman Rand Paul" not in ln
+                             and "Entered into the record" not in ln)
+            with open(os.path.join(tdir, f"p{page:04d}.txt"), "w") as f:
+                f.write(text + "\n")
+            print(f"p{page:04d}: {len(text)} chars", flush=True)
+        except Exception as e:
+            print(f"p{page:04d}: ERROR {type(e).__name__}: {e}", flush=True)
+    print(f"→ re-OCR'd {args.last - args.first + 1} pages into {tdir}")
+
+
 def render_temp(pdf, page, tmpdir):
     base = os.path.join(tmpdir, "p")
     subprocess.run(["pdftoppm", "-f", str(page), "-l", str(page), "-r", "200",
@@ -105,6 +143,7 @@ def main():
     ap.add_argument("--first", type=int, required=True)
     ap.add_argument("--last", type=int, required=True)
     ap.add_argument("--model", default="claude-sonnet-4-6")
+    ap.add_argument("--mode", default="messages", choices=["messages", "document"])
     args = ap.parse_args()
 
     if not os.environ.get("ANTHROPIC_API_KEY"):
@@ -116,6 +155,11 @@ def main():
 
     here = os.path.dirname(os.path.abspath(__file__))
     root = os.path.dirname(here)
+
+    if args.mode == "document":
+        run_document(args, anthropic.Anthropic(), root)
+        return
+
     img_dir = os.path.join(root, "site", "assets", "pages", args.slug)
     os.makedirs(img_dir, exist_ok=True)
     out_json = os.path.join(root, "site", "data", "messages", args.slug + ".json")

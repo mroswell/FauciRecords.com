@@ -1,10 +1,23 @@
-Still a little blowback about my statement regarding end of the pandemic phase; however,
-my clarifications and multiple media seem to have settled things down a bit.
 
-Magic Johnson was on “The View” on April 27 and thanked me for helping him with his HIV.
-He also joked that when we see each other we recall the 30 years ago time. He called us “Mutt
-and Jeff” since he is so tall and I am “so small”. He said it in a very warm and endearing way.
-Story by Robert Marvi:
+NEW CONFIRMED SARS-CoV2 CASES PER DAY BY VARIANT IN SOUTH AFRICA
 
-Magic Johnson says Dr. Fauci and Dr. Ho
-helped him overcome HIV
+(negative binomial fit to NICD case data, with correction for weekday effects & variable testing intensity; marginal means calculated at constant, maximal testing effort variant frequencies based on multinomial spline fit to GISAID data)
+
+variant
+Other
+Beta
+Alpha
+Delta
+Omicron (BA.1*)
+Omicron (BA.2)
+Omicron (BA.3)
+Omicron (BA.4)
+Omicron (BA.5)
+
+Date of diagnosis
+
+**Still a little blowback about my statement regarding end of the pandemic phase;** however, my clarifications and multiple media seem to have settled things down a bit.
+
+Magic Johnson was on "The View" on April 27 and thanked me for helping him with his HIV. He also joked that when we see each other we recall the 30 years ago time. He called us "Mutt and Jeff" since he is so tall and I am "so small". He said it in a very warm and endearing way. Story by Robert Marvi:
+
+# Magic Johnson says Dr. Fauci and Dr. Ho helped him overcome HIV

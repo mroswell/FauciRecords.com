@@ -1,28 +1,15 @@
+
 Team:
-   I realize it is a difficult situation, and it would seem that there are multiple types
-of data that could inform the decision. One important piece of information would
-be the risk of re-infection following acute infection. One way of looking at this is
-that one could view acute infection as the first exposure to antigen (similar to the
-first shot in an immunization series). From that perspective, one would not want to
-provide the next exposure until the immune response has had some time to
-“mature” – somewhere in the range of 4 weeks. Thus, waiting a minimum of 4
-weeks post-acute infection to begin a vaccination regimen (next exposure to
-antigen) would seem to make sense. Assuming that there are few if any instances
-of re-infection within the first 6 weeks (time to the peak response following the
-vaccination at 4 weeks) there would seem to be little additional risk posed to the
-individual or those around them by waiting 4 weeks after acute infection to begin a
-vaccination series. The second shot (third exposure to antigen) 3 or 4 weeks later
-would then likely further increase the level of immunity and provide a higher
-degree of protection than a scenario where the individual began a vaccination
-series immediately following acute infection. That is my logic in proposing the
-minimum of 30 days and maximum of 90 days for vaccination following
-infection. Happy to discuss.
+
+I realize it is a difficult situation, and it would seem that there are multiple types of data that could inform the decision. One important piece of information would be the risk of re-infection following acute infection. One way of looking at this is that one could view acute infection as the first exposure to antigen (similar to the first shot in an immunization series). From that perspective, one would not want to provide the next exposure until the immune response has had some time to "mature" – somewhere in the range of 4 weeks. Thus, waiting a minimum of 4 weeks post-acute infection to begin a vaccination regimen (next exposure to antigen) would seem to make sense. Assuming that there are few if any instances of re-infection within the first 6 weeks (time to the peak response following the vaccination at 4 weeks) there would seem to be little additional risk posed to the individual or those around them by waiting 4 weeks after acute infection to begin a vaccination series. The second shot (third exposure to antigen) 3 or 4 weeks later would then likely further increase the level of immunity and provide a higher degree of protection than a scenario where the individual began a vaccination series immediately following acute infection. That is my logic in proposing the minimum of 30 days and maximum of 90 days for vaccination following infection. Happy to discuss.
+
 Best,
+
 Tony
 
-From: Fauci, Anthony (NIH/NIAID) [E]
-Sent: Saturday, January 15, 2022 3:50 PM
-To: Kessler, David (HHS/IOS)                        Walensky, Rochelle (CDC/OD)
+**From:** Fauci, Anthony (NIH/NIAID) [E]
+**Sent:** Saturday, January 15, 2022 3:50 PM
+**To:** Kessler, David (HHS/IOS) Walensky, Rochelle (CDC/OD)
 Murthy, Vivek (HHS/OASH)
-Cc: Cha, Stephen (HHS/IOS)
-Subject: RE: Timing of vaccination post infection
+**Cc:** Cha, Stephen (HHS/IOS)
+**Subject:** RE: Timing of vaccination post infection
