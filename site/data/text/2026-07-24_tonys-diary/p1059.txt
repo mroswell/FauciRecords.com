@@ -1,17 +1,30 @@
-                    Released by Chairman Rand Paul
 
+https://docs.google.com/spreadsheets/d/1CEBhao3rMe-qtCbAgJTn5ZKQMRFWeAeaiXrpBY3gbHE/edit#gid=1289291271
+https://ourworldindata.org/monkeypox
 
+Monkeypox: Daily confirmed cases
+7-day rolling average
 
+1,000
 
-Had a wonderful evening last night going with Chris to a concert by Dionne Warwick at
-the Warner Theater in DC. Met her after in her dressing room. Lovely woman.
+800
+
+600
+
+400
+
+200
+
+0
+May 12, 2022     Jun 19, 2022     Jul 9, 2022     Jul 29, 2022     Sep 8, 2022
+
+Source: Data produced by the 'Global health' team — available at github.com/globaldhealthlmonkeypox
+
+Had a wonderful evening last night going with Chris to a concert by Dionne Warwick at the Warner Theater in DC. Met her after in her dressing room. Lovely woman.
 
 Marc Siegel wrote a very nice piece in USA Today about me:
 
+Dr. Anthony Fauci knows he's made 'a lot of enemies.' Here's what I know about him.
 
-Dr. Anthony Fauci knows he's
-made 'a lot of enemies.' Here's
-what I know about him.
-He is a great resource within the medical world. Why has he become
-such a polarizing figure during the COVID-19 pandemic?
-Dr. Marc Siegel
+He is a great resource within the medical world. Why has he become such a polarizing figure during the COVID-19 pandemic?
+- Dr. Marc Siegel

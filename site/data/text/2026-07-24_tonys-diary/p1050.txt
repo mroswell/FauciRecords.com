@@ -1,10 +1,22 @@
-                     Released by Chairman Rand Paul
 
+United States: COVID-19 weekly death rate by vaccination status, 65+
+Death rates are calculated as the number of deaths in each group, divided by the total number of people in this group. This is given per 100,000 people.
 
+LINEAR LOG Change age group
 
+12
+10
+8
+6
+4
+2
+0
+Apr 2, 2022 May 10, 2022 Jul 2, 2022
 
-FDA gave EUA to BA.5 bivalent boosts and USG has ordered 170 million doses to be
-administered starting next week. As usual some concern among some “talking heads”
-about doing this from Paul Offit who generally feels that most people really do not need
-boosters to a milder John Moore who is concerned about the immunology of a poor
-response. Eric Topol gives the pros and cons today in his usual blog:
+Unvaccinated
+
+Primary vaccination only
+Primary vaccination + 1 booster
+Primary vaccination + 2 boosters
+
+FDA gave EUA to BA.5 bivalent boosts and USG has ordered 170 million doses to be administered starting next week. As usual some concern among some "talking heads" about doing this from Paul Offit who generally feels that most people really do not need boosters to a milder John Moore who is concerned about the immunology of a poor response. Eric Topol gives the pros and cons today in his usual blog;

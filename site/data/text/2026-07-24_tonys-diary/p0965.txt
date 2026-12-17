@@ -1,21 +1,95 @@
-                      Released by Chairman Rand Paul
-
 
 
 Importance of vaccination + boosters:
 
+In April 2022, among people ages 50 years and older, unvaccinated people had:
 
+42X
+Risk of Dying from COVID-19
+
+compared to people vaccinated with a primary series and two or more booster doses.**
+
+Among people ages 50 years and older, vaccinated people with a primary series and one booster dose had:
+
+4X
+Risk of Dying from COVID-19
+
+compared to people vaccinated with a primary series and two or more booster doses.**
+
+Source: CDC COVID-19Response, Epidemiology task Force, Surveillance & Analytics team, Vaccine Breakthrough Unit
 
 
 Cases clearly going up everywhere in the USA and in UK:
 
+[Graph shows data from Apr 15, 2022 to Jun 30, 2022, with United Kingdom line trending upward]
+
+Source: Johns Hopkins University CSSE COVID-19 Data
+CC BY
 
 
+Key Metrics
 
-I am struggling with the issue of what the precise and most appropriate time to step down
-from my current position to move on to writing books and entering the next phase of the
-winter of my career. It is very difficult for me to pull away from being the director of NIAID
-given the extraordinary history that I have created and lived through over the last 38 years as
-director. As we approach the decision making time of this summer although I lean very strongly
-two announcing my departure in August and leaving at the end of 2022, the thought of this still
-causes considerable anxiety in me as to whether or not I am doing this too soon. However, I will
+Total
+to date
+
+Most recent
+day*
+
+7-day daily
+average
+
+Week-on-week
+change
+
+Cases
+
+87,298,343
+
+145,498
+
+109,930
+
++11.9%
+
+Hosp. admits
+
+4,870,401
+
+5,238
+
+4,890
+
++11.8%
+
+Deaths
+
+1,012,767
+
+524
+
+317
+
++9.6%
+
+Cases
+reported**
+
+910,854,086
+
+omitted due to
+reporting lag
+
+487,123**
+
+-14.1%**
+
+Positivity**
+
+9.2%
+
+15.4%
+
++1.7 pct. pts.
+
+
+I am struggling with the issue of what the precise and most appropriate time to step down from my current position to move on to writing books and entering the next phase of the winter of my career. It is very difficult for me to pull away from being the director of NAID given the extraordinary history that I have created and lived through over the last 38 years as director. As we approach the decision making time of this summer although I lean very strongly two announcing my departure in August and leaving at the end of 2022, the thought of this still causes considerable anxiety in me as to whether or not I am doing this too soon. However, I will

@@ -1,17 +1,43 @@
-                    Released by Chairman Rand Paul
 
+Rates of COVID-19 Deaths by Vaccination Status and 2+ Booster Doses* in Ages 50+ Years
+April 03, 2022–July 30, 2022 (27 U.S. jurisdictions)
 
+—Unvaccinated - - - Primary series only —Primary series and 1 booster dose* —Primary series and 2+ booster...
 
+10
+
+5
+
+Incidence per 100,000 population
+
+0
+
+May 2022                                June 2022                                Jul 2022
+Positive specimen collection date by start of week
+
+In July 2022, among people ages 50 years and older, unvaccinated people had:
+
+12X
+Risk of Dying from COVID-19          compared to people vaccinated with a primary series and two or more booster doses.*
+
+Among people ages 50 years and older, vaccinated people with a primary series and one booster dose had:
+
+2X
+Risk of Dying from COVID-19          compared to people vaccinated with a primary series and two or more booster doses.*
+
+Source: CDC COVID-19 Response, Epidemiology Task Force, Surveillance & Analytics Team, Vaccine Breakthrough Unit
 
 PRESS: Fireside chat at The Atlantic Festival (see above)
 
 Sept. 22, 2022
 
- United States
+United States
 
-       • Total Cases: 95,700,347 7-Day average: 54,186 (-10.6%)
-       • Total Deaths: 1,049,864 7-Day average: 314 (-12.2%)
-       • Total new hospital admissions: 5,327,014 7-Day average 3,971 (-9.9%)
- Worldwide [Source: WHO] - most recent day
-        •   Total Cases: 610,866,075 (428,321 new)
-        •   Total Deaths: 6,510,139 (1,395 new)
+• Total Cases: 95,700,347  7-Day average: 54,186 (-10.6%)
+• Total Deaths: 1,049,864  7-Day average: 314 (-12.2%)
+• Total new hospital admissions: 5,327,014  7-Day average 3,971 (-9.9%)
+
+Worldwide [Source: WHO] - most recent day
+
+• Total Cases: 610,866,075 (428,321 new)
+• Total Deaths: 6,510,139 (1,395 new)

@@ -1,53 +1,38 @@
-                        Released by Chairman Rand Paul
 
-
-
-Deputy Health Minister in UK gave statement to Parliament about why they are
-prohibiting travel fro RSA and other African countries:
-
+Deputy Health Minister in UK gave statement to Parliament about why they are prohibiting travel fro RSA and other African countries:
 
 Oral Statement on B.1.1.529 variant
-The Secretary of State for Health and Social Care has given a statement to Parliament on a new variant
-under investigation and action government is taking.
+
+The Secretary of State for Health and Social Care has given a statement to Parliament on a new variant under investigation and action government is taking.
 
 From:
 
-        Department of Health and Social Care and The Rt Hon Sajid Javid MP
+Department of Health and Social Care and The Rt Hon Sajid David MP
 
 Published
 
-        26 November 2021
+26 November 2021
 
 Delivered on:
 
-        26 November 2021
+26 November 2021
 
 Email from Elodie Ghedin on her briefing by the South Africans:
 
-Ghedin, Elodie (NIH/NIAID) [E]                 @nih.gov>
+Ghedin, Elodie (NIH/NIAID) [E] @nih.gov>
 Sent: Friday, November 26, 2021 8:57 AM
 To: Collins, Francis (NIH/OD) [E] <collinsf@od.nih.gov>
-Cc: Tabak, Lawrence (NIH/OD) [E]                    @nih.gov>; Menetski, Joseph (FNIH) [T]
-            @fnih.org>; Wholley, David (FNIH) [T]           @fnih.org>; Holland, Steven (NIH/NIAID) [E]
-          @niaid.nih.gov>
+Cc: Tabak, Lawrence (NIH/OD) [E] @nih.gov>; Menetski, Joseph (FNIH) [T] @fnih.org>; Wholley, David (FNIH) [T] @fnih.org>; Holland, Steven (NIH/NIAID) [E] @niaid.nih.gov>
 Subject: Re: New variant
-
-
 
 Good morning-
 
-We had an ad hoc/emergency meeting of the WHO Technical Advisory Group on Variant Emergence
-(TAG-VE) this morning with a presentation from South African scientists.
+We had an ad hoc/emergency meeting of the WHO Technical Advisory Group on Variant Emergence (TAG-VE) this morning with a presentation from South African scientists.
 
-We were asked to not report our discussion until the WHO puts out a statement later today so the
-report below is confidential.
+We were asked to not report our discussion until the WHO puts out a statement later today so the report below is confidential.
 
 Here is the low-down:
 
-    •   S.A. had gotten to a stage of very low infection rate so that they noticed this new variant—
-        B.1.1.529—because of its very rapid increase in cases; the rate of infection is higher than
-        expected. (as background, seroprevalence in S.A. was at 80-85% so that the low infection rate
-        they were seeing with Delta was likely due to the fact the virus ran out of susceptibles;
-        vaccination rate is at 30%).
-    •   The first evidence was an increase in positive cases associated with S gene target failure (drop
-        out) in the qPCR assay; Sequencing of those early samples in Gauteng showed new mutation
+• S.A. had gotten to a stage of very low infection rate so that they noticed this new variant— B.1.1.529—because of its very rapid increase in cases; the rate of infection is higher than expected. (as background, the prevalence in S.A. was at 80-85% so that the low infection rate they were seeing with Deltels was likely due to the fact the virus ran out of susceptibles; vaccination rate is at 30%).
+
+• The first evidence was an increase in positive cases associated with S gene target failure (drop out) in the qPCR assay; Sequencing of those early samples in Gauteng showed new mutation

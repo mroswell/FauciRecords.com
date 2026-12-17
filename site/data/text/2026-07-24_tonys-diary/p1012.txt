@@ -1,33 +1,24 @@
-                       Released by Chairman Rand Paul
-
-
 
 I gave an interview with Nate Silver about a book that he's writing about risks in society.
 
-
-Rand Paul together with Roger Marshal, Rick Scott, Josh Hawley, Ron Johnson is holding
-a “hearing” on origins with the witnesses: Richard Ebright (Lab Director Waksman Lab. Of
-Microbiology, Rutgers), Kevin Esvelt, (Assistant Professor of Media Arts and Sciences MIT
-Media Lab) and Steven Quay (CEO, Atossa Theapeutics) all totally non-credible. Angel
-Rasmussen is blasting them on twitter as hacks. Once per year the minority are allowed to call a
-hearing and so Paul et al are using this as a publicity stunt. The majority has not even showed
-up. It is a total farse. I got a follow-up from Chase Crawford from my legislative staff who
-listened to the hearing and the result was expected in which Ebright came out strong saying that
-we did do gain of function and that I lied Quay also said that. However Esvelt said that some
-may call this gain of function whereas other scientists would say it's not since gain of function is
-such an ill defined term. He came the closest to reality. The rest of them would just pounding
-away that NIH funded gain of function and it likely caused the outbreak and that I lied saying
-that we did not.
-
-
+Rand Paul together with Roger Marshal, Rick Scott, Josh Hawley, Ron Johnson is holding a "hearing" on origins with the witnesses: Richard Ebright (Lab Director Waksman Lab. Of Microbiology, Rutgers), Kevin Esvelt, (Assistant Professor of Media Arts and Sciences MIT Media Lab) and Steven Quay (CEO, Atossa Theapeutics) all tottaly non-credible. Angel Rasmussen is blasting them on twitter as hacks. Once per year the minority are allowed to call a hearing and so Paul et al are using this as a publicity stunt. The majority has not even showed up. It is a total farce. I got a follow-up from Chase Crawford from my legislative staff who listened to the hearing and the result was expected in which Ebright came out strong saying that we did do gain of function and that I lied Quay also said that. However Esvelt said that some may call this gain of function whereas other scientists would say it's not since gain of function is such an ill defined term. He came the closest to reality. The rest of them would just pounding away that NIH funded gain of function and it likely caused the outbreak and that I lied saying that we did not.
 
 COVID:
 
+Key Metrics
 
-
+| | Total to date | Most recent day* | 7-day daily average | Week-on-week change |
+|---|---|---|---|---|
+| Cases | 91,528,339 | 161,295 | 119,044 | -6.1% |
+| Hosp. admits | 5,073,655 | 5,679 | 6,321 | -1.7% |
+| Deaths | 1,026,723 | 659 | 387 | -2.5% |
+| Reported** | 931,583,461 | omitted due to reporting lag | 526,166** | -5.2%** |
+| Positivity** | 9.4% | | 18.0% | -0.4 pct. pts. |
+| Administered | 603,693,871 | | 313,724 | -0.6% |
+| Vaccinated | 223,245,563 | | 42,196 | +10.3% |
 
 August 4, 2022
 
 The Wrap:
-Fox News host Tucker Carlson continued to imply that infectious disease expert and
-White House advisor Dr. Anthony Fauci somehow is responsible for creating the
+
+Fox News host Tucker Carlson continued to imply that infectious disease expert and White House advisor Dr. Anthony Fauci somehow is responsible for creating the

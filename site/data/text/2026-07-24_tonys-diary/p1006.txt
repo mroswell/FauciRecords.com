@@ -1,24 +1,22 @@
-                       Released by Chairman Rand Paul
 
+[THIS IS CHART: Two stacked bar charts showing "United States: 4/24/2022 - 7/30/2022" and "United States: 7/24/2022 - 7/30/2022 NOWCAST" with various COVID-19 variants (Omicron, BA.5, BA.4, BA.4.6, BA.2.12.1, BA.2, B.1.1.529, BA.1.1, Delta, Other) represented by different colors across dates from 4/24/2022 to 7/30/2022]
 
+[THIS IS TABLE: Shows USA data with columns for WHO label, Lineage #, US Class, % Total, and 95%PI:
+Omicron - BA.5 - VOC - 85.5% - 83.0-87.0%
+BA.4 - VOC - 7.7% - 7.0-8.5%
+BA.4.6 - VOC - 4.1% - 3.2-5.4%
+BA.2.12.1 - VOC - 2.6% - 2.4-2.8%
+BA.2 - VOC - 0.1% - 0.1-0.1%
+B.1.1.529 - VOC - 0.0% - 0.0-0.0%
+BA.1.1 - VOC - 0.0% - 0.0-0.0%
+Delta - VBM - 0.0% - 0.0-0.0%
+Other - Other* - - 0.0% - ]
 
+A lot of activity working with Rob at the FDA and Ashish and CDC to get the right messaging about recommendations for the booster in the fall. The FDA would like to say that the bivalent BA.5 boost is significantly better then the mono valent ancestral strain boost. There is a lot of pushback from the immunology community led by John Moore saying that the bivalent BA.5 boost is only marginally better then the monovalent ancestral strain. The data is somewhat confusing as explained below in an e-mail from Rick Koun to me. The debate is whether to ask people who are otherwise that low to moderate risk to get vaccinated now with the ancestral strain will wait until September when a supposedly much better boost is available. Most of us have no problem with low risk people waiting, however, I and others are concerned about overselling that the bivalent boost is much better then the ancestral boost, which is not the case I will list a couple of emails below that outline the dilemma:
 
-A lot of activity working with Rob at the FDA and Ashish and CDC to get the right
-messaging about recommendations for the booster in the fall. The FDA would like to say
-that the bivalent BA.5 boost is significantly better then the mono valent ancestral strain
-boost. There is a lot of pushback from the immunology community led by John Moore saying
-that the bivalent BA.5 boost is only marginally better then the monovalent ancestral strain. The
-data is somewhat confusing as explained below in an e-mail from Rick Koup to me. The debate
-is whether to ask people who are otherwise that low to moderate risk to get vaccinated now with
-the ancestral strain will wait until September when a supposedly much better boost is available.
-Most of us have no problem with low risk people waiting, however, I and others are concerned
-about overselling that the bivalent boost is much better then the ancestral boost, which is not the
-case I will list a couple of emails below that outline the dilemma:
 From: Fauci, Anthony (NIH/NIAID) [E] <afauci@niaid.nih.gov>
 Sent: Monday, August 1, 2022 6:53 PM
-To: Califf, Robert <       @fda.hhs.gov>
-Cc: Murthy, Vivek (HHS/OASH)                  @hhs.gov>; Kessler, David (HHS/IOS)
-               @hhs.gov>; O'Connell, Dawn (OS/ASPR/IO)                    @hhs.gov>;
-              @who.eop.gov              @who.eop.gov>; Salcido, Dori A. EOP/WHO
-              @who.eop.gov>; Barclay, Lisa L. EOP/WHO                 @who.eop.gov>
+To: Califf, Robert <rfda.hhs.gov>
+Cc: Murthy, Vivek (HHS/OASH) [______] @hhs.gov>; Kessler, David (HHS/IOS) [______] @hhs.gov>; O'Connell, Dawn (OS/ASPR/IO) [______] @hhs.gov>; [______] @who.eop.gov> [______] @who.eop.gov>; Salcido, Dori A. EOP/WHO [______] @who.eop.gov>; Barclay, Lisa L. EOP/WHO [______] @who.eop.gov>
+
 Subject: Follow-up of our call

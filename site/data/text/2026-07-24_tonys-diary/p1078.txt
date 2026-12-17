@@ -1,18 +1,23 @@
-                       Released by Chairman Rand Paul
 
+COVID-19 vaccine boosters administered per 100 people
+Total number of vaccine booster doses administered, divided by the total population of the country. Booster doses are doses administered beyond those prescribed by the original vaccination protocol.
 
+LINEAR LOG Add country
 
+[Graph showing COVID-19 vaccine booster trends from Aug 1, 2021 to Oct 6, 2022 for multiple countries]
 
 Oct. 8, 2022
- United States
 
-       • Total Cases: 96,363,451 7-Day average: 43,693 (-8.4%)
-       • Total Deaths: 1,056,029 7-Day average: 324 (-13.1%)
-       • Total new hospital admissions: 5,376,728 7-Day average 3,376 (-7.8%)
- Worldwide [Source: WHO] - most recent day
-        •      Total Cases: 616,951,418 (466,669 new)
-        •      Total Deaths: 6,530,281 (1,543 new)
+United States
 
+• Total Cases: 96,363,451 7-Day average: 43,693 (-8.4%)
+• Total Deaths: 1,056,029 7-Day average: 324 (-13.1%)
+• Total new hospital admissions: 5,376,728 7-Day average 3,376 (-7.8%)
+
+Worldwide [Source: WHO] - most recent day
+
+• Total Cases: 616,951,418 (466,669 new)
+• Total Deaths: 6,530,281 (1,543 new)
 
 Oct. 9, 2022
 
@@ -21,6 +26,5 @@ PRESS: CNN with Pamela Brown;
 Oct. 10, 2022
 
 Mike Gerson wrote an amazing piece on me in the Washington Post:
-
 
 Opinion

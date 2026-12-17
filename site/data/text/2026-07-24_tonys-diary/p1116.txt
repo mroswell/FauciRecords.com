@@ -1,29 +1,34 @@
-                       Released by Chairman Rand Paul
 
-
-
-       In my phone call with Ashish today, I emphasized that they need to dial this back since
-       the naysayers (John Moore, Paul Offit, et al) will blast us for making statements without
-       clinical data.
+In my phone call with Ashish today, I emphasized that they need to dial this back since the naysayers (John Moore, Paul Offit, et al) will blast us for making statements without clinical data.
 
 I did the Oxford Union Fireside Chat via zoom– very enjoyable.
 
-
-PRESS: McClatchy TV “Exit Interview”; NEJM Podcast associated with my upcoming
-“exit commentary” in NEJM; My comment in Washington Post article by Dan Diamond
-today: “The supplemental requests that we keep putting in … just because they don’t go anywhere,
-doesn’t mean the need for them disappears,” Anthony S. Fauci, the government’s top infectious-disease
-expert, said in an interview last week.; Regional Media – “Make It Make Sense” with Monique
-Pressley; Rolling Out with Rashad Milligan; Philadelphia Tribune (print) with Alec Larson
+PRESS: McClatchy TV "Exit Interview"; NEJM Podcast associated with my upcoming "exit commentary" in NEJM; My comment in Washington Post article by Dan Diamond today: "The supplemental requests that we keep putting in ... just because they don't go anywhere, doesn't mean the need for them disappears." Anthony S. Fauci, the government's top infectious-disease expert, said in an interview last week.; Regional Media – "Make It Make Sense" with Monique Pressley; Rolling Out with Rashad Milligan; Philadelphia Tribune (print) with Alec Larson
 
 Nov. 15, 2022
-BQ1.1 is continuing to take over. XBB is very low but is a quick transmitter as shown in
-Singapore
 
+BQ1.1 is continuing to take over. XBB is very low but is a quick transmitter as shown in Singapore
 
+WHO label | Lineage # | US Class | %Total | 95%PI
+Omicron | BA.5 | VOC | 29.7% | 27.2-32.3%
+| BQ.1.1 | VOC | 24.1% | 21.3-27.3%
+| BQ.1 | VOC | 20.1% | 17.2-23.4%
+| BF.7 | VOC | 7.8% | 6.8-9.0%
+| BA.4.6 | VOC | 5.5% | 5.0-6.2%
+| BN.1 | VOC | 4.3% | 3.0-6.2%
+| BA.5.2.6 | VOC | 2.9% | 2.5-3.4%
+| BA.2 | VOC | 1.3% | 0.8-1.9%
+| BA.2.75 | VOC | 1.2% | 1.0-1.5%
+| BA.2.75.2 | VOC | 0.9% | 0.6-1.2%
+| BA.4 | VOC | 0.1% | 0.1-0.1%
+| BA.1.1 | VOC | 0.0% | 0.0-0.0%
+| B.1.1.529 | VOC | 0.0% | 0.0-0.0%
+| BA.2.12.1 | VOC | 0.0% | 0.0-0.0%
+Delta | B.1.617.2 | VBM | 0.0% | 0.0-0.0%
+Other | Other* | | 2.0% | 1.1-3.3%
 
+* Enumerated lineages are US VOC and lineages circulation above 1%
 
 PRESS: STAT Summit interview with Helen Branswell;
-
 
 Nov. 16, 2022

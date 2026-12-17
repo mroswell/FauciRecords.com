@@ -1,34 +1,43 @@
-Released by Chairman Rand Paul
+
 Bivalent BA.5 Booster Neutralizing Antibody Lab Assessments
-Lab Assay Bivalent vs. BA.5 Bivalent vs. BQ.1.1
-Compared to Original | Compared to Original
-Suthar 4-fold improved ~10-fold increased (vs 1 booster)
-Shi 3-fold improved Low, but 3-fold GMT
-Pfizer 4-fold improved Not assessed
-Ho Pseudovirus Minimal difference Not assessed
-Barouch Pseudovirus 1.3-fold increase Not assessed
-Barouch Pseudovirus No difference Modest ~1.2-fold increase
+
+Lab | Assay | Bivalent vs. BA.5 Compared to Original | Bivalent vs. BQ.1.1 Compared to Original
+---|---|---|---
+Suthar | Live virus | 4-fold improved | ~10-fold increased (vs 1 booster)
+Shi | Live virus | 3-fold improved | Low, but 3-fold GMT
+Pfizer | Live virus | 4-fold improved | Not assessed
+Ho | Pseudovirus | Minimal difference | Not assessed
+Barouch | Pseudovirus | 1.3-fold increase | Not assessed
+Barouch | Pseudovirus | No difference | Modest ~1.2-fold increase
+
 Great put down of the HELP Report in LA Times:
-Column: ProPublica and Vanity Fair are pushing
-. re
-the COVID lab-leak theory, but their exposé is a
-train wreck
-BY MICHAEL HILTZIKBUSINESS COLUMNIST
+
+Column: ProPublica and Vanity Fair are pushing the COVID lab-leak theory, but their exposé is a train wreck
+
+BY MICHAEL HILTZIK BUSINESS COLUMNIST
+
 NOV. 1, 2022 1:15 PM P
+
 BQ.1 and BQ.1.1 continues to overcome BA4/5:
+
+United States: 10/30/2022 – 11/5/2022 NOWCAST
+
 USA
-WHO lade! Lineage # US Cass “Total 8 95%PI
-Omicron BAS VOC 392% %2423%
-80.11 VOC 188% 15,7-224%
-60.1 VOC 165% 13.6-20.0%
-BA46 voc 95% 686-105%
-BF.7 voc 90% 7910.1%
-BAS26 voc 31% 25-37%
-BA2.75 voc 23% 19-28%
-BA2.752 voc 13% 091.7%
-BA4 voc 02% 0203%
-BAI voc 00% 000.0%
-8.1.1,529 voc 00% 000.0%
-BA2.12.1 voc 00% 000.0%
-BA2 voc 00% 000.0%
-Deta B.1.617.2 VBM 00% 000.0%
+
+WHO label | Lineage # | US Class | %Total | 95%PI
+---|---|---|---|---
+Omicron | BA.5 | VOC | 39.2% | 36.2-42.3%
+ | BQ.1.1 | VOC | 18.8% | 15.7-22.4%
+ | BQ.1 | VOC | 16.5% | 13.6-20.0%
+ | BA.4.6 | VOC | 9.5% | 8.6-10.5%
+ | BF.7 | VOC | 9.0% | 7.9-10.1%
+ | BA.5.2.6 | VOC | 3.1% | 2.5-3.7%
+ | BA.2.75 | VOC | 2.3% | 1.9-2.8%
+ | BA.2.75.2 | VOC | 1.3% | 0.9-1.7%
+ | BA.4 | VOC | 0.2% | 0.2-0.3%
+ | BA.1.1 | VOC | 0.0% | 0.0-0.0%
+ | B.1.1.529 | VOC | 0.0% | 0.0-0.0%
+ | BA.2.12.1 | VOC | 0.0% | 0.0-0.0%
+ | BA.2 | VOC | 0.0% | 0.0-0.0%
+Delta | B.1.617.2 | VBM | 0.0% | 0.0-0.0%
+Other | "Other" |  | 0.1% | 0.0-0.1%

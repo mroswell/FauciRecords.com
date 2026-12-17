@@ -1,27 +1,56 @@
-Released by Chairman Rand Paul
+
 Cumulative confirmed COVID-19 deaths per million people in the last 12 months
 Due to varying protocols and challenges in the attribution of the cause of death, the number of confirmed deaths may not accurately represent the
 true number of deaths caused by COVID-19.
-toe
-1,200 United States
+
+LINEAR LOG
+
+1,200
+
+United States
+
 1,000
-800 Italy
+
+800
+
+Italy
+
 United Kingdom
 Germany
-600 gp —-
-E- Mexico
-7 Australia
-ee ae South Randa
-400 Sil re
-Aug 30,2021 Nov1,2021 Dec 21,2021 Feb9,2022. Mar 31,2022 May 20,2022 Aug 28, 2022
+Spain
+France
+Mexico
+Australia
+Brazil
+South Korea
+Canada
+Taiwan
+South Africa
+
+600
+
+400
+
+200
+
+Japan
+
+0
+Aug 30, 2021 Nov 1, 2021 Dec 21, 2021 Feb 9, 2022 Mar 31, 2022 May 20, 2022 Aug 28, 2022
+
 PRESS: Interview with Swiss newspaper -Finanz und Wirtschaft;
+
 August 30, 2022
+
 USG (FDA) getting ready to issue EUA for BA.5 bivalent boost
+
 PRESS: JAMA Interview with Editor-in-Chief Kirsten Bibbens-Domingo;
+
 August 31, 2022
+
 NY Times Opinion piece by Ari Schulman (rather critical of me):
-e
+
 Why Many Americans Turned on
-e
 Anthony Fauci
+
 Aug. 31, 2022

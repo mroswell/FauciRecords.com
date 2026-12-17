@@ -1,9 +1,27 @@
-                       Released by Chairman Rand Paul
 
+United States: COVID-19 weekly death rate by vaccination status, All ages,
+May 28, 2022
 
+Death rates are calculated as the number of deaths in each group, divided by the total number of people in this group. This is
+given per 100,000 people.
 
+Unvaccinated                                                                                    5.4
+
+Primary vaccination only                                           0.92
+
+Primary vaccination + 1 booster                                0.72
+
+Primary vaccination + 2 boosters                      0.23
+
+0        1        2        3        4        5        6
+
+Source: CDC COVID-19 Response, Epidemiology Task Force        Our World
+                                                                                            in Data
+Note: Unvaccinated people have not received any dose. Partially-vaccinated people are excluded. The mortality rate for the "All ages" group is
+age-standardized to account for the different vaccination rates of older and younger people.
 
 July 2, 2022
+
 *****Important debate going on that relates back to the conflict that I had with the CDC I
 was concerned that they did not call for antigen testing following infection before someone
 is able to go back out into society. The president got infected, went on Paxlovid, and then
@@ -15,7 +33,8 @@ reversion to negative antigen test is actually five days and many people stay po
 made for testing (which I was very much against this decision and caused a ruckus by
 disagreeing with the CDC many months ago), A person can go out into society after five days
 with the mask so long as they have no symptoms. And after 10 days, if they still have no
-symptoms they can take their mask off. This obviously Will lead to people going out into society
+symptoms they can take their mask off. This obviously will lead to people going out into society
 who are still antigen positive and are likely spreading the virus. That was my original concern
 when I disagreed with the CDC.
+
 BA.5 now 86% of isolates in USA:

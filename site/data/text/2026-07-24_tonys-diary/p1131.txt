@@ -1,36 +1,33 @@
-Released by Chairman Rand Paul
-In September 2022, compared to people who are up to date with COVID-19 vaccination, monthly rates of COVID-19-
-associated hospitalizations were 4.2x Higher in Unvaccinated Adults Ages 18 Years and Older.
-1.5x Higher 1.6X Higher 3.5X Higher 4.2x Higher 4.5x Higher
-In Unvaccinated Children in Unvaccinated Adolescents in Unvaccinated Adults in Unvaccinated Adults in Unvaccinated Adults
-Ages 5-11 Years Ages 12-17 Years Ages 18-49 Years Ages 50-64 Years Ages 65 Years and Older
-Se
+
+In September 2022, compared to people who are up to date with COVID-19 vaccination, monthly rates of COVID-19-associated hospitalizations were 4.2x Higher in Unvaccinated Adults Ages 18 Years and Older.
+
+1.5x Higher in Unvaccinated Children Ages 5-11 Years     1.6x Higher in Unvaccinated Adolescents Ages 12-17 Years     3.5x Higher in Unvaccinated Adults Ages 18-49 Years     4.2x Higher in Unvaccinated Adults Ages 50-64 Years     4.5x Higher in Unvaccinated Adults Ages 65 Years and Older
+
+Reset Filters
+
+View
+Age-Adjusted Rates
+Age-Specific Rates
+
+Filters
+Season
+All
+Vaccine Status
+All
+Age Group
+≥18 Years
+
 Age-Adjusted Rates of COVID-19-Associated Hospitalization by Vaccination Status
-|| in Patients ages 218 Years January 2021 - September 2022
-Age-Adjusted Rates | saad Verical ines ndcate tm epants |
-where 3% of popultion have ®
-Age-Specific Rates recewed pamary senes and
-2) booster dose by age group oF
-500 - 22bocster dors when etigbie :
-}
-Season 3 sa
-al y g
-a
-Vaccine Status | 8 300 ;
-So
-All v ey
-——— Olt
-Age Group % 200 :
-218 Years v =
-100
-yi as a ee
-ee al eet
-Jan 2021 Age 2021 Jul 2021 Oct 2021 Jan 2022 Apr 2022 Jul 2022
-Month
-=O Lewaccinated — Primary senes - &= Primary series & 21 booster --@- Primary senes & 22 boosters
-Right around World AIDS Day, the data on the results of PEPFAR are striking (see the
-event at the Hay-Adams with Sec. Blinken and John Nkengasong above):
-ONE iiabiaaiaa
-Voluntary medical male circumcisions performed to prevent
-2022
+in Patients ages ≥18 Years January 2021 - September 2022
+
+[CHART DESCRIPTION: Line graph showing rates per 100,000 population over time, with unvaccinated rates (green line) showing higher peaks, particularly around January 2022 reaching approximately 600, compared to primary series lines (blue dots) staying relatively low below 100 throughout the period]
+
+Right around World AIDS Day, the data on the results of PEPFAR are striking (see the event at the Hay-Adams with Sec. Blinken and John Nkengasong above):
+
+Lives saved through PEPFAR 25 Million | Women, men, and children on life-saving antiretroviral treatment 20.1 Million
+Babies born HIV-free 5.5 Million | ART clients completed tuberculosis TB preventive therapy 2.8 Million
+People received HIV testing services 64.7 Million | Voluntary medical male circumcisions performed to prevent HIV infections in men and boys 30 Million
+Adolescent girls and young women reached with comprehensive HIV prevention services 2.9 Million | Clients newly enrolled on PrEP to prevent HIV infection 1.5 Million
+Orphans, vulnerable children, and their caregivers were provided with critical care and support 7.0 Million | New health care workers trained 340 Thousand
+
 Chris wrote an editorial about me in the American Journal of Nursing:

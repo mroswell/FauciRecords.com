@@ -1,17 +1,32 @@
-                    Released by Chairman Rand Paul
 
+United States: 10/23/2022 – 10/29/2022 NOWCAST
 
+USA
 
+WHO label   Lineage #    US Class   %Total    95%PI
+Omicron    BA.5         VOC       49.6%    45.3-53.9%
+           BQ.1         VOC       14.0%    11.2-17.5%
+           BQ.1.1       VOC       13.1%    9.8-17.3%
+           BA.4.6       VOC       9.6%     8.6-10.7%
+           BF.7         VOC       7.5%     6.6-8.5%
+           BA.5.2.6     VOC       2.8%     2.3-3.5%
+           BA.2.75      VOC       1.8%     1.5-2.2%
+           BA.2.75.2    VOC       1.2%     0.9-1.6%
+           BA.4         VOC       0.2%     0.2-0.3%
+           BA.2.12.1    VOC       0.0%     0.0-0.0%
+           BA.1.1       VOC       0.0%     0.0-0.0%
+           BA.2         VOC       0.0%     0.0-0.0%
+           B.1.1.529    VOC       0.0%     0.0-0.0%
+Delta      B.1.617.2    VBM       0.0%     0.0-0.0%
+Other      Other*                 0.0%     0.0-0.1%
 
-PRESS: MSNBC with Yasmin Vossoughian; Newsy with Marista Georgiou; Amsterdam
-News (New York) Heather Butts;V-103 (Atlanta)
+PRESS: MSNBC with Yasmin Vossoughian; Newsy with Marista Georgiou; Amsterdam News (New York) Heather Butts;V-103 (Atlanta)
+
 Interviewer: Maria Boynton; CNN with Jake Tapper;
 
 Oct. 30, 2022
 
-On “Meet the Press” this AM (Sunday) Chuck Todd discussed the attack on Paul Pelosi
-and mentioned several prominent people in Congress and Supreme Court who were also
-threatened and mentioned the arrest of the person who threatened me and my family
+On "Meet the Press" this AM (Sunday) Chuck Todd discussed the attack on Paul Pelosi and mentioned several prominent people in Congress and Supreme Court who were also threatened and mentioned the arrest of the person who threatened me and my family
 
 Oct. 31, 2022
 
@@ -19,6 +34,4 @@ PRESS: ITV News – UK with Alex Sandler; Wired with Steven Levy;
 
 Nov. 1, 2022
 
-Met with Josh Levy today (via Zoom) and with his staff in person (Connie and Pang) to
-start making arrangement to give my papers and other material such as honorary
-doctorates to the Library of Congress.
+Met with Josh Levy today (via Zoom) and with his staff in person (Connie and Pang) to start making arrangement to give my papers and other material such as honorary doctorates to the Library of Congress.
