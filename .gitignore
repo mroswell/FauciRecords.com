@@ -15,3 +15,4 @@ check-domain.sh
 __pycache__/
 *.pyc
 build/pagefind/node_modules/
+PARALLEL-CONNECTOR-NOTES.md

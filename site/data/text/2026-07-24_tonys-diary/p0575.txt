@@ -1,12 +1,37 @@
-                      Released by Chairman Rand Paul
 
+Daily new confirmed COVID-19 cases
+Shown is the rolling 7-day average. The number of confirmed cases is lower than the number of actual cases, the
+main reason for that is limited testing.
 
+LINEAR | LOG | Add country
 
+250,000
 
-         1. I have included the European data in slides 3 and 4 – most of the European
-            increases being driven by the UK
-         2. You can also see from slide 3 the rate of rise of our Fall/winter surge was more
-            dramatic consistent with the USA having its own more infectious variant
+200,000
+
+150,000
+
+100,000
+
+50,000
+
+0
+Jan 23, 2020 Mar 11 Apr 30 Jun 19 Aug 8 Sep 27 Nov 16 Jan 3, 2021
+
+United States
+Europe
+
+United Kingdom
+Spain
+France
+
+Source: Johns Hopkins University CSSE COVID-19 Data - Last updated 4 January, 08:08 (London time) CC BY
+Jan 23, 2020 Jan 3, 2021
+
+1. I have included the European data in slides 3 and 4 – most of the European
+increases being driven by the UK
+2. You can also see from slide 3 the rate of rise of our Fall/winter surge was more
+dramatic consistent with the USA having its own more infectious variant
 
 Things starting to move with my involvement with the Biden team. Biden is concerned
 about making sure that he reaches 100 million doses of vaccine in the 1st 100 days. We are
@@ -15,10 +40,7 @@ meetings to discuss our plan – led by Jeff Zients. Present were Natalie Quilli
 Marcella Nunez-Smith, Rochelle Walensky, David Kessler, Asma Mirza, and Sonya Bernstein.
 Plan is to develop community vaccination centers, use mobile units to get to rural areas, etc.
 
-Nursing staff in the OR at the Brigham and Women’s Hospital all wearing Fauci caps. Email
+Nursing staff in the OR at the Brigham and Women's Hospital all wearing Fauci caps. Email
 sent to me by Atul Gawande.
 
-
-
-
-                                              305
+305

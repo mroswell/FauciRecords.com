@@ -1,25 +1,20 @@
-              Released by Chairman Rand Paul
 
-
-
-105   8             Strike “DIFFUSE” and insert “DEFUSE”
-105   14            Strike “.” and insert “?”
-106   8             Strike “original” and insert “origin”
-110   16            Insert “lifting of the” after “The”
-112   10            Strike “Pandemic Prevention Path, the platform P3” and insert
-                    “Pandemic Prevention Platform, the P3 program”
-117   8             Strike “Menarchery” and insert “Menachery”
-117   20-21         Strike “DPPR 288/330” and insert “DPP4 288/330”
-118   10            Strike “a”
-118   18            Strike “find” and insert “fine”
-120   13            Insert “if” after “,”
-122   6             Strike “encourage” and insert “encouraged”
-124   8             Strike “his” and insert “this”
-125   16-17         Strike “syndrome, coronavirus-2” and insert “syndrome
-                    coronavirus 2”
-126   9             Strike “Mr. Henderson” and insert “Mr. Ervin”
-126   13            Strike “--” and insert “is unclassified”
-126   14            Strike “Mr. Henderson” and insert “Mr. Ervin”
-134   4             Strike “RaTG” and insert “RaTG13”
-134   16            Strike “Elaine” and insert “Alina”
-136   8             Strike “couldn’t” and insert “could”
+105	8	Strike "DIFFUSE" and insert "DEFUSE"
+105	14	Strike "." and insert "?"
+106	8	Strike "original" and insert "origin"
+110	16	Insert "lifting of the" after "The"
+112	10	Strike "Pandemic Prevention Path, the platform P3" and insert "Pandemic Prevention Platform, the P3 program"
+117	8	Strike "Menarchery" and insert "Menachery"
+117	20-21	Strike "DPPR 288/330" and insert "DPP4 288/330"
+118	10	Strike "a"
+118	18	Strike "find" and insert "fine"
+120	13	Insert "if" after ","
+122	6	Strike "encourage" and insert "encouraged"
+124	8	Strike "his" and insert "this"
+125	16-17	Strike "syndrome, coronavirus-2" and insert "syndrome coronavirus 2"
+126	9	Strike "Mr. Henderson" and insert "Mr. Ervin"
+126	13	Strike "--" and insert "is unclassified"
+126	14	Strike "Mr. Henderson" and insert "Mr. Ervin"
+134	4	Strike "RaTG" and insert "RaTG13"
+134	16	Strike "Elaine" and insert "Alina"
+136	8	Strike "couldn't" and insert "could"

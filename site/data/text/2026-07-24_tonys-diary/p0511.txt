@@ -1,14 +1,38 @@
-                  Released by Chairman Rand Paul
 
+CURRENTLY HOSPITALIZED PER MILLION BY STATE
 
+Dec 01
 
+Hospitalized Per Million Peak - 968 in New York, April 13
 
-•   Call from Mark Meadows saying that it was OK to do press conference with Gov.
-    Cuomo. Also, he really wanted a reality check on the fact that the MHRA of the UK has
-    given their equivalent of an EUA to the Pfizer vaccine. He wanted to know if our FDA
-    was dragging their feet. I totally supported the FDA, Peter Marks, and Steve Hahn and
-    said that the UK were “hot-dogging” it and that even the EMA were blasting the UK for
-    hot dogging. It seemed that Mark was on the brink of firing Hahn. Hope I blocked that
+[THIS IS FIGURE: A US map showing hospitalization rates per million by state with hexagonal markers in different shades of blue and black indicating different ranges]
 
+[THIS IS LEGEND: 
+Under 100 (light blue)
+100 - 250 (medium blue)
+250 - 500 (darker blue)
+Over 500 (black)]
 
-                                         241
+Source: The COVID Tracking Project
+
+2 December 2020
+
+1. Data remains unstable (test positivity, cases, deaths as they come from the state reporting) but when cases rise despite the decreased reporting as there are across the West Coast, TX, Mid-Atlantic and NE it raises red flags.
+
+2. New admissions and discharge counts come directly and daily from the hospitals so that reporting is more reliable and although at record highs were only slightly above the daily totals for the last 2 weeks. The Great Plains, Rocky Mountain States and Heartland is being offset by the surging hospitalization on the West Coast, Sunbelt, MidAtlantic and NE – these more populous states will drive this over the next 2-3 weeks (anticipation of a post Thanksgiving surge at this point).
+
+3. There are now 31 States in the red (23) and orange (8) zone for hospitalizations of COVID cases – general medical care deteriorates when states enter the red zone – there are more states in this category everyday – decision by CDC on who is immunized first will determine the future durability of the hospital system. Doc and Jan will be the key months for pressure on the hospital system and without prioritizing those likely to require hospitalization and highest risk of death could result in over all failure of critical care for all Americans independent of COVID status – US is hospitalized FEMAHS, UH and everyone over 80. Our hospitalizations and fatalities mirrors this except in USA its over 70.
+
+4. These waves slide 10-14 days ahead of a couple of weeks ago – the movement of the surge into populous states especially without adequate policies or without individual Americans mitigating will drive fatalities – states with >100 yesterday – TX (237), MI (195), PA (170), IL (146), IN (141), CA, MO, OH, WI – bold states (5) with hand acquired mitigation policies – the others are due to personal decisions
+
+5. There are two different regional dynamics in the pandemic:
+   1. The Northern Plains and most of the mainland except OK is finally stabilizing after 8 weeks of unrelenting rise. These states will allow us to see the impact of the upcoming Holidays and the messaging needed to prevent a January and February surge.
+   2. From IN to OH to PA, the mid Atlantic, the NE region and the West Coast, TX and AZ continue to deteriorate which will drive up cases, hospitalizations and deaths to even high rates due to population size and it will be difficult to estimate the post Thanksgiving impact.
+   3. The current picture could combine the Spring and Summer surge together into a Winter surge resulting in even higher hospitalizations and deaths
+   4. Each surge Spring (100k fatalties), Summer (100k fatalties), Fall Surge (100k fatalties) combining Spring and Summer could lead to 200k fatalties
+
+6. It will be very evident over the next 30 days if mitigation policies saved lives and the lack of mitigation resulted in unnecessary high fatalties
+
+• Call from Mark Meadows saying that it was OK to do press conference with Gov. Cuomo. Also, he really wanted a reality check on the fact that the MHRA of the UK has given their equivalent of an EUA to the Pfizer vaccine. He wanted to know if our FDA was dragging their feet. I totally supported the FDA, Peter Marks, and Steve Hahn and said that the UK were "hot-dogging" it and that even the EMA were blasting the UK for hot dogging. It seemed that Mark was on the brink of firing Hahn. Hope I blocked that
+
+241

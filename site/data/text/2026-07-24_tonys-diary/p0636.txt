@@ -1,10 +1,17 @@
-                      Released by Chairman Rand Paul
 
+NATIONWIDE COVID-19 METRICS, 7-DAY AVERAGE LINES                                Apr 1 - Feb 28
 
+Daily Tests                          Daily Cases                    Currently Hospitalized              Daily Deaths
+Feb 28: 1,346,785                    Feb 28: 54,288                Feb 28: 47,352                     Feb 28: 1,049
+7-Day Avg: 1,487,999                 7-Day Avg: 67,114             7-Day Avg: 52,083                  7-Day Avg: 1,895
 
+[Four line graphs showing trends from Apr 1 to Feb 28, with values on y-axes and dates on x-axes]
 
-Had zoom call today with Ron Klain arranged by Jeff an included me Bechara, Marcela,
-Rochelle, Natalie, and others. The main topic was whether we should stick with our strategy of
-two doses in the usual time frame or switch to one dose and extend the interval by a couple of
-months before giving the second dose. Ron is concerned that in November we will be criticized
-for having let a few million people who would have been vaccinated remain UN vaccinated
+Source: The COVID Tracking Project
+●Single-day Record
+
+New Daily Confirmed COVID-19 Cases in the U.S.
+
+[One line graph showing daily confirmed cases over time, with y-axis showing "Confirmed Cases (thousands)" and x-axis showing dates from 2020/2021]
+
+Had zoom call today with Ron Klain arranged by Jeff an included me Bechara, Marcela, Rochelle, Natalie, and others. The main topic was whether we should stick with our strategy of two doses in the usual time frame or switch to one dose and extend the interval by a couple of months before giving the second dose. Ron is concerned that in November we will be criticized for having let a few million people who would have been vaccinated remain UN vaccinated.

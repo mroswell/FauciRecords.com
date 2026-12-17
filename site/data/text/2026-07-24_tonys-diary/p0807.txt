@@ -1,24 +1,50 @@
-Released by Chairman Rand Paul
+
 Daily new confirmed COVID-19 cases per million people
 The number of confirmed cases is lower than the number of actual cases; the main reason for that is limited testing.
-CuNEAR | Loc
+
+[LINEAR LOG]
+
 70
+
 60
+
 50
-Israel
+
 40
+
 30
+
 20
+
 10
-0 Singapore
-\pr 30, 2021 May 15, 2021 May 25, 2021 Jun 4, 2021 Jun 14, 2021 Jun 24,2021 Jul 9, 2021
-July 11, 2021 -
+
+0
+Apr 30, 2021          May 15, 2021          May 25, 2021          Jun 4, 2021          Jun 14, 2021          Jun 24, 2021          Jul 9, 2021
+
+Israel
+Singapore
+
+Our World
+in Data
+
+July 11, 2021 –
 33,000 cases yesterday. Clearly the unvaccinated are getting infected
+
 Figure 1
-Vaccination rates in counties that voted for Biden and
-counties that voted for Trump, April — July 2021
-m= Counties that voted for Biden m Counties that voted for Trump
-35.0%
-28.5%
-20.6%
-SOURCE: KFF analysis of CDC's COVID-19 Integrated County data. Data are share fully vaccinated. KFF
+
+Vaccination rates in counties that voted for Biden and counties that voted for Trump, April – July 2021
+
+Counties that voted for Biden  Counties that voted for Trump
+
+July 6                                                                                                    46.7%
+                                                                                    35.0%
+
+May 11                                                                   35.0%
+                                                                    28.5%
+
+Apr 22                                           22.8%
+                                                    20.6%
+
+SOURCE: KFF analysis of CDC's COVID-19 Integrated County data. Data are share fully vaccinated
+
+KFF

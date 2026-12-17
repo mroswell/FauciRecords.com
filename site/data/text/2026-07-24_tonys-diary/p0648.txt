@@ -1,18 +1,32 @@
-                     Released by Chairman Rand Paul
 
+COVID-19 Vaccines Cheat Sheet: Access Edition
 
+[THIS IS TABLE: A detailed comparison table of COVID-19 vaccines with columns for Efficacy, Overall Efficacy, COVID-19 related hospitalizations, Study including circulating variants, Dosing/Interval, Cold Chain, Cost*, Manufacturing capacity, Emergency Use, and Approval. The table includes data for:
+- Pfizer/BioNTech mRNA
+- Moderna mRNA
+- Gamaleya
+- Sinopharm/Beijing Inst./Wuhan
+- Oxford/AstraZeneca
+- Johnson/Johnson
+- Sinovac SinoVac]
 
+About Variants
+All viruses mutate, and the SARS-CoV-2 virus is no exception. This means variations in the viral genome occur when the virus replicates over time. These mutations may get passed along as the virus is transmitted from person to person. Currently, the CDC has identified 5 variants of concern around the world.
 
-PRESS: NPR “All Things Considered” with Mary Louise Kelly (done together with
-Francis Collins); VICE TV Documentary Taping; Gray TV Special with Greta Van
-Susteren; Did podcast with Tom Inglesby from Hopkins;
+How well COVID-19 vaccines protect against emerging variants is vital question. Vaccines that have been tested more recently, and in places where new variants are circulating widely, offer some answers; for example, the J&J vaccine has been found to be 72 percent effective against moderate to severe COVID-19 in the United States, while protection in South Africa (where the B.1.351 variant predominated) was only 57 percent. The PfizerBioNTech and Moderna vaccines – the first to show high efficacy and gain FDA Emergency Use Authorization – were tested earlier in the epidemic, before these variants emerged, and scientists are still learning to what degree variants will impact the effectiveness of these vaccines.
 
+It is critical to protect people at highest risk. They can include the healthcare worker serving a patient, contacts of high risk of recent illness, and reduce the chance of hospitalization and death, even against emerging variants.
 
-March 10, 2021 – Global – 117,300-,000/2,600,000; USA – 29,000,000/526,200
-Had a very moving tribute to me upon the receipt of the Yale University School of Management
-“Legend in Leadership” Award from the Chief Executive Leadership Institute. Moving
-comments by Albert Bourla (Pfizer), Alex Gorsky (J & J).
-PRESS: CNN “New Day” with John Berman; Interview with Carolyn Johnson of the
-Washington Post; Instagram with Eugenio Derbez (Mexican-American entertainer)
-Historical comparison of the vaccine efforts of Trump versus Biden in NY Times article by
-Sharon La Franiere:
+* For dose cost including delivery costs
+
+Last updated March 5, 2021                                                                                                                                                              Continued on page 2
+
+PRESS: NPR "All Things Considered" with Mary Louise Kelly (done together with Francis Collins); VICE TV Documentary Taping; Gray TV Special with Greta Van Susteren; Did podcast with Tom Inglesby from Hopkins;
+
+March 10, 2021 – Global – 117,300-,000/2,600,000;    USA – 29,000,000/526,200
+
+Had a very moving tribute to me upon the receipt of the Yale University School of Management "Legend in Leadership" Award from the Chief Executive Leadership Institute.   Moving comments by Albert Bourla (Pfizer), Alex Gorsky (J & J).
+
+PRESS: CNN "New Day" with John Berman; Interview with Carolyn Johnson of the Washington Post; Instagram with Eugenio Derbez (Mexican-American entertainer)
+
+Historical comparison of the vaccine efforts of Trump versus Biden in NY Times article by Sharon La Franiere:

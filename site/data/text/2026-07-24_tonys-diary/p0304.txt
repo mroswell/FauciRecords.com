@@ -1,52 +1,35 @@
-Released by Chairman Rand Paul
+
 19 August 2020 Data Summary
-* Slow improvements continue and the gains are fragile and mitigation at the current levels must continue until
-these States are under 5% test positivity and cases are under 5/100,000. Many of the Heartland states are
-rising to over 15/100,000 cases and must increase mitigation efforts
-* The stall in rate of case declines is primarily driven by rising cases in the yellow states esp CA and continued
-high cases in GA, TX, ID (data reporting issue in CA and TX)
-* New hospital admissions declining significantly — current rate 3X May rates
-* Deaths remain high as the lagging indicator from increasing due to substantial spread into communities with
-high co-morbidities (esp the South) and LTCF but should be stable week over week and potentially decline next
-week
-* — Continued improvements continue across the Sunbelt red states but not the West Coast with cases in CA, OR,
-WA
-* Continued alert for HI
-* Strong mitigation must continue to States with improvements in the Sunbelt to drive cases down to less than
-5/100,000 and test positivity less than 3% to contain community spread and prevent surge in mortality
-throughout the fall — gains are fragile and creating another round of substantial community spread before the
-fall will further accelerate hospitalizations and deaths : concerns remain about school and university opening
-with background persistently high community spread and further accelerating transmission
-* — Wisconsin included = test + stable, stable cases but improvements seen in Milwaukee
+
+• Slow improvements continue and the gains are fragile and mitigation at the current levels must continue until these states reach under 5% test positivity and cases are under 5/100,000. Many of the Heartland states are rising to over 15/100,000 cases and must increase mitigation efforts
+
+• Total fall in new case declines is primarily driven by rising cases in the yellow states esp CA and continued high cases in GA, TX, ID (data reporting issue in CA and TX)
+
+• New hospital admissions declining significantly – current rate 3X May rates
+
+• Deaths remain high as the lagging indicator from increasing due to substantial spread into communities with high co-morbidities (esp the South) and ICFS but should be stable week over week and potentially decline next week
+
+• Continued improvements continue across the Sunbelt red states but not the West Coast with cases in CA, OR, WA
+
+• Strong mitigation alert for HI
+
+• Strong mitigation must continue to States with improvements in the Sunbelt to drive cases down to less than 5/100,000 and to maintain less than 3% to contain community spread and prevent surges in mortality
+
+• Throughout the fall – gains are fragile and creating another round of substantial community spread before the fall will further accelerate hospitalizations and deaths – concerns remain about school and university opening with background persistently high community spread and further accelerating transmission
+
+• Wisconsin included – test + stable, stable cases but improvements seen in Milwaukee
+
 COVID-19 Daily Report
 Reported on August 19, 2020
-Case counts ‘Test positivity rate
-Aw CON. on 7 erasers hey sover
-_ === Pi ===
-is é
-| fant s
-= ;
-Deaths per 100 cases Death counts
-Canwest pr sonceses diy compel er COND 1 eth pr ap I op eer
-ie i
-+2 fun
-aia a Se oe ee
+
+[COVID-19 DASHBOARD IMAGE]
+
 Daily New Cases in the United States
+
 Daily New Cases
 Cases per Day
-Data as of 0:00 GMT+0
-100%
-3
-So 75k
-=
-3 i
-3 ‘
-= 50k "
-3 —t uf
-Bp 25k if
-NLA
-2
-‘ l il | | | ll nT
-CPD A LOSMPSPOHIMA PSH HAAS SIP LIS LOCOS Y
-© Daily Cases (> 7-day moving average @
+Data as of 0:00 GMT +0
+
+[CHART: Bar and line graph showing daily new cases from February through August 2020, with cases per day on y-axis (0-100k scale) and dates on x-axis. Shows progression with 3-day moving average line and 7-day moving average line, with peak around mid-July]
+
 34

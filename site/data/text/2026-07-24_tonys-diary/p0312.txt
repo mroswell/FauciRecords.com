@@ -1,68 +1,50 @@
-Released by Chairman Rand Paul
-* Continued improvement in most of the original red states and many have moved to the yellow status but
-3 red states TX, SC, MS need to expand mitigation to drive down cases along with GA (MS, GA, And TX
-account for the highest cases/100,000 slide 2)
-* Will spend this week working with those states to ensure they continue ta decline
-* Test positivity dropping from 9 to under 6 over the past 4 weeks and gain needs to accelerate — slide S
-* Hospitalizations declining and this week mortality should decline
-* Continued improvement in mortality rates in all age groups including those over 70 — slide 7
-+ Wille important to ensure all Governors are aware of the importance of ienmediate Leatment with Remdesivir and plasms
-* Aggressive mitigation efforts decreasing community spread across the Sunbelt and will need to continue
-to ensure cases, hospitalizations and fatalities decline
-* Continued widespread community spread in CA driven in all size metros and Central Valley moving into
-eastern OR and WA
-* Test positivity and cases rising in MO, KS, OK, IL movement of increasingly high test + in Heartland : will
-need continued worked with the Heartland with rising cases, test + and large land grant universities
-returning without adequate testing to define depth of outbreaks and prevention of spread into the local
-communities with vulnerable residents
-* Will need strong Labor Day messaging to prevent another Memorial Day spreading event that has taken
-2 months to begin to control — approx 40% of the deaths have occurred post the Memorial Day triggered
-super spreading week that seeded the South. Most of the Heartland most likely seeded from residents
+
+24 August 2020
+
+• Continued improvement in most of the original red states and many have moved to the yellow status but 3 red states: TX, SC, MS need to expand mitigation to drive down cases along with GA (MS, GA, And TX account for the highest cases/100,000 slide 2)
+  - Strongly encourage these states working with those states to ensure they continue to decline
+
+• Test positivity dropping from 9 to under 6 over the past 4 weeks and gain needs to accelerate – slide 5
+
+• Hospitalization declining and this week mortality should decline
+
+• Continued improvement in mortality rates in all age groups including those over 70 – slide 7
+  - Will be important to ensure all Governors are aware of the importance of immediate treatment with Remdesivir and plasma
+
+• Aggressive mitigation efforts decreasing community spread across the Sunbelt and will need to continue to ensure cases, hospitalizations and fatalities decline
+
+• Continued widespread community spread in CA driven in all size metros and Central Valley moving into stretch DR and WA
+
+• Test positivity and cases rising in MO, KS, OK, IL movement of increasingly high test + in Heartland : will need continued worked with the Heartland with rising cases, test + and large land grant universities returning without adequate testing to define depth of outbreaks and prevention of spread into the local communities with vulnerable residents
+
+• Will need strong Labor Day messaging to prevent another Memorial Day spreading event that has taken 2 months to begin to control – approx 40% of the deaths have occurred post the Memorial Day triggered super spreading week that seeded the South. Most of the Heartland most likely seeded from residents
+
 COVID-19 Daily Report
 Reported on August 24, 2020
-States assigned to groups based on test positivity in the week ending August 19.
-Red states (>10% positive) Yellow states (5-10% positive) Green states (<5% positive)
-AL, AR, AZ, CA, FL, GA, HI, IA, IL, IN, KY, LA, | AK, CO, CT, DC, DE, MA, MD, ME, Mil, ND,
-ID, KS, MS, NV, SC, TX MN, MO, MT, NC, NE, OK, SD, TN, UT, VA, | NH, NJ, NM, NY, OH, OR, PA, RI, VT, WA,
-wi wy, WY
-Case counts Test positivity rate
-New COVID-19 cases per day (7-day average) Percent testing positive (7-day average)
-ey National —— National
-— Red States 30 — Red States
-,, 60000 — Yellow states — Yellow states
-g — Green States 25 ements Green states
-5 sooo z
-3 z
-8 220
-5 40000 3
-30000 en
-2 €
-2 2 10
-+B 20000 8
-5
-2 10000 5
-o 0
-15-Mar 1S-Apr 15-May_ 15-Jun 15-Jul 1S-Aug 15-Mar 1S-Apr 15-May 15-Jun 15-jul 15-Aug
-‘Source: Aggregate counts reported by jurisdictions to CDC. ‘Source: Unified State Reporting Results Timeseries, HHS Protect.
-Deaths per 100 cases Death counts
-COVID-19 deaths per 100 cases (7-day average) New COVID-19 deaths per day (7-day average)
-ry — National — National
-412 — Red states — Red States
-S — Yellow states 2500 — Yellow states
-a — Green states Fy — Green States
-@ 10 6
-Q 3
-3 BS 2000
-oO ot
-se? a
-- 8 1500
-5 2
-4 £ 1000
-34 3
-3 2 500
-ae
-5
-= 0
-& Mar ASApr 15-May, 15-Jun_ 15-jul ‘1S-Aug 15-Mar 1S-Apr 15-May, 15-Jjun 15-Jul 1S-Aug,
-Source: Aggregate counts reported by jurisdictions to CDC. ‘Source: Aggregate counts reported by jurisdictions to CDC.
+
+States assigned to groups based on test positivity to the week ending August 10.
+
+Red states (>10% positive) | Yellow states (5-10% positive) | Green states (<5% positive)
+ID, MS, MN, MO, SC, TX | AL, AR, AZ, CA, FL, GA, IA, IL, KS, IN, KY, LA, MI, MO, MT, NC, ND, NE, OK, OR, TN, UT, VA, WI | AK, CO, CT, DC, DE, MA, MD, ME, MN, NH, NJ, NM, NV, OH, OR, PA, RI, VT, WA, WV, WY
+
+Case counts
+New COVID-19 cases per day (7-day average)
+[Graph showing trends from 15-Mar through 15-Aug with lines for National, Red States, Yellow States, and Green States]
+Source: Aggregate counts reported by jurisdictions to CDC.
+
+Test positivity rate
+Percent testing positive (7-day average)
+[Graph showing trends from 15-Mar through 15-Aug with lines for National, Red States, Yellow States, and Green States]
+Source: United State Reporting Forums Universities, HHS Project.
+
+Deaths per 100 cases
+COVID-19 deaths per 100 cases (7-day average)
+[Graph showing trends from 15-Mar through 15-Aug with lines for National, Red States, Yellow States, and Green States]
+Source: Aggregate counts reported by jurisdictions to CDC.
+
+Death counts
+New COVID-19 deaths per day (7-day average)
+[Graph showing trends from 15-Mar through 15-Aug with lines for National, Red States, Yellow States, and Green States]
+Source: Aggregate counts reported by jurisdictions to CDC.
+
 42

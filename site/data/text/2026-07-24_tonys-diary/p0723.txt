@@ -1,27 +1,51 @@
-Released by Chairman Rand Paul
+
 India is exploding:
-Daily new confirmed COVID-19 cases ea
-Shown is the rolling 7-day average. The number of confirmed cases is lower than the number of actual cases; the main
-reason for that is limited testing.
-(near | to Add country
-India
+
+Daily new confirmed COVID-19 cases
+Shown is the rolling 7-day average. The number of confirmed cases is lower than the number of actual cases; the main reason for that is limited testing.
+
+LINEAR LOG Add country
 
 350,000
+
 300,000
+
 250,000
+
 200,000
+
 150,000
+
 100,000
 
 50,000
 
-0)
+0
+Mar 1, 2020 Apr 30, 2020 Aug 8, 2020 Nov 16, 2020 Feb 24, 2021 May 2, 2021
 
-Mar 1,2020 Apr 30,2020 Aug 8, 2020 Nov 16, 2020 Feb 24,2021 May 2,2021
-Source: Johns Hopkins University CSSE COVID-19 Data cc ey
-Deb 4.20200 — Vay 2, 2021
+India
+
+Source: Johns Hopkins University CSSE COVID-19 Data CC BY
+
+Feb 4, 2020 May 2, 2021
 
 Good number today for the USA:
+
 New Daily Confirmed COVID-19 Cases in the U.S.
-bs
+
+350
+
+300
+
+250
+
+200
+
+150
+
+100
+
+50
+
+0
 2020/2021

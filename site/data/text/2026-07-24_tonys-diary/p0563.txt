@@ -1,18 +1,14 @@
-                      Released by Chairman Rand Paul
-
-
 
 POTUS changed his mind and signed the Omnibus budget bill avoiding a closure of USG.
-Spoke with Deb. This AM (this is one of many early morning 6:00 AM calls that I have with her
-just to check in and schmooze about what is going on. She is concerned (probably correctly so)
-that the Biden people think that there is some COVID-19 response structure here and there is not.
-There is her and backup from CDC and she railed on about how bad the CDC is (I agree with her
-in part). She feels that they completely blew COVID-19 by acting like it was influenza and
-they plugged in the “syndromic” model where you follow and test only those who are
-symptomatic since it took them forever to admit that COVID-19 was spread symptomatically
-and was very much different from influenza.
 
+Spoke with Deb. This AM (this is one of many early morning 6:00 AM calls that I have with her just to check in and schmooze about what is going on. She is concerned (probably correctly so) that the Biden people think that there is some COVID-19 response structure here and there is not. There is her and backup from CDC and she railed on about how bad the CDC is (I agree with her in part). She feels that they completely blew COVID-19 by acting like it was influenza and they plugged in the "syndrome" model where you follow and test only those who are symptomatic since it took them forever to admit that COVID-19 was spread symptomatically and was very much different from influenza.
 
+Daily New Cases in the United States
 
+Daily New Cases
+Cases per Day
+Data as of 0:00 GMT+0
 
-                                              293
+[THIS IS CHART: A line graph showing "Daily New Cases" over time from Feb 15 through Dec 15, with gray bars representing daily cases and colored trend lines (green, orange, and blue) showing 3-day and 7-day moving averages. The y-axis shows "Number Confirmed Daily Cases" ranging from 0 to 300k, and shows a dramatic spike in cases starting around November-December.]
+
+293

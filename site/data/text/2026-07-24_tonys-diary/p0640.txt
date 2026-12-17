@@ -1,21 +1,21 @@
-Released by Chairman Rand Paul
-New Daily Confirmed COVID-19 Cases in the U.S
-Note that Europe cases are going up. They are using the | dose of vaccine approach:
-Daily new confirmed COVID-19 cases per million people ere
-Shown is the rolling 7-day average. The number of confirmed cases is lower than the number of actual cases; the main reason for that is limited ass
-testing.
-Loc
-400
-300
-200 Europe
+
+New Daily Confirmed COVID-19 Cases in the U.S.
+
+Note that Europe cases are going up. They are using the 1 dose of vaccine approach:
+
+Daily new confirmed COVID-19 cases per million people
+Shown is the rolling 7-day average. The number of confirmed cases is lower than the number of actual cases; the main reason for that is limited testing.
+
+LINEAR LOG
+
+Europe
 South America
 North America
-100
+
 Asia
 Africa
-fe) Australia
-an 1, 2020 Apr 30 Aug 8 Nov 16 Mar 2, 2021
-Source: Johns Hopkins University CSSE COVID-19 Data - Last updated 3 March, 10:03 (London time) CC BY
-Governors of Texas and Mississippi withdraw all public health measures such as masking and
-not doing indoor dining. I and Rochelle and Biden on TV saying that this is risky and ill-
-advised.
+Australia
+
+Source: Johns Hopkins University CSSE COVID-19 Data • Last updated 3 March, 10:03 (London time)
+
+Governors of Texas and Mississippi withdraw all public health measures such as masking and not doing indoor dining. I and Rochelle and Biden on TV saying that this is risky and ill-advised.

@@ -1,26 +1,57 @@
-                     Released by Chairman Rand Paul
 
+Daily New Cases in the United States
 
+Daily New Cases
+Cases per Day
+Data as of 0:00 GMT+0
 
+100k
 
-   • Got call from Albert Bourla (CEO of Pfizer) expressing concern about
-     AstraZenica likely trying to get an EUA for their vaccine before the big
-     companies (Moderna, Pfizer, J & J complete their phase 3 trials. We
-     discussed what to do. He suggested that he ask the companies to sign an
-     agreement that they will all strive for completion of phase 3 studies before
-     decisions are made. I suggested that we get the scientific community
-     involved who should demand to see the data upon which the FDA would
-     make any decisions.
+75k
 
-The Nashville, TN Public Defender has established the “Fauci Award”:
- Introducing the Dr. Fauci Award! This Nashville Defenders Award recognizes staff members
-who embody the admirable qualities and character of the Director of the National Institute of
-Allergy and Infectious Diseases, Dr. Anthony S. Fauci. Amongst the numerous positive
-qualities demonstrated by Dr. Fauci which include a commitment to perseverance in the face
-of adversity, compassion, cleanliness, good health, and concern for the education, protection,
-and welfare of others above his own personal interests. Dr. Fauci has stood in the face of
-power and fought back, maintaining his integrity and keeping his mission in the forefront.
+Novel Coronavirus Daily Cases
 
+50k
 
+25k
 
-                                              43
+0k
+Feb-15
+Feb-22
+Mar-01
+Mar-08
+Mar-15
+Mar-22
+Mar-29
+Apr-05
+Apr-12
+Apr-19
+Apr-26
+May-03
+May-10
+May-17
+May-24
+May-31
+Jun-07
+Jun-14
+Jun-21
+Jun-28
+Jul-05
+Jul-12
+Jul-19
+Jul-26
+Aug-02
+Aug-09
+Aug-16
+Aug-23
+Aug-30
+
+Daily Cases      3-day moving average      7-day moving average ☑
+
+• Got call from Albert Bourla (CEO of Pfizer) expressing concern about AstraZenica likely trying to get an EUA for their vaccine before the big companies (Moderna, Pfizer, J & J) complete their phase 3 trials. We discussed what to do. He suggested that he ask the companies to sign an agreement that they will all strive for completion of phase 3 studies before decisions are made. I suggested that we get the scientific community involved who should demand to see the data upon which the FDA would make any decisions.
+
+The Nashville, TN Public Defender has established the "Fauci Award":
+
+Introducing the Dr. Fauci Award! This Nashville Defenders Award recognizes staff members who embody the admirable qualities and character of the Director of the National Institute of Allergy and Infectious Diseases, Dr. Anthony S. Fauci. Amongst the numerous positive qualities demonstrated by Dr. Fauci which include a commitment to perseverance in the face of adversity, compassion, cleanliness, good health, and concern for the education, protection, and welfare of others above his own personal interests. Dr. Fauci has stood in the face of power and fought back, maintaining his integrity and keeping his mission in the forefront.
+
+43

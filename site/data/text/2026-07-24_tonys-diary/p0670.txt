@@ -1,24 +1,26 @@
-Released by Chairman Rand Paul
+
 New Daily Confirmed COVID-19 Cases in the U.S.
-Fl
-E 2”
-2020/2021
-PRESS: ABC — Good Morning America (Weekend);
+
+PRESS: ABC – Good Morning America (Weekend);
+
 March 28, 2021 Global USA
+
 Going in the wrong direction:
-Bi, new confirmed COVID-19 cases per million people eas |
-Shown is the rolling 7-day average. The number of confirmed cases is lower than the number of actual cases; the main reason for that is limited
-testing.
-Cunean ] toc
-400
-300
+
+Daily new confirmed COVID-19 cases per million people
+
+Shown is the rolling 7-day average. The number of confirmed cases is lower than the number of actual cases; the main reason for that is limited testing.
+
+LINEAR LOG
+
 Europe
 South America
-200
+
 North America
-100
+
 World
 Asia
 Africa
-0 Australia
-far 1, 2020 Apr 30,2020 Jun19,2020 Aug8,2020 Sep27,2020 Nov16,2020 Jan5,2021 Mar 27, 2021
+Australia
+
+Mar 1, 2020        Apr 30, 2020        Jun 19, 2020        Aug 8, 2020        Sep 27, 2020        Nov 16, 2020        Jan 5, 2021        Mar 27, 2021

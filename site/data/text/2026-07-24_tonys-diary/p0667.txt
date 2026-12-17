@@ -1,20 +1,24 @@
-                      Released by Chairman Rand Paul
-
 
 
 March 25, 2021 – Global - 124,200,000/2,700,000; USA – 29,800,000/543,000
 
-After a Zoom meeting yesterday with the DSMB Chaired by Rich Whitley, it became clear
-that they are furious with AZ since they feel that the AZ people are “pathological liars”. It is a
-shame, because their vaccine is really a good vaccine; however, with their dishonest actions, they
-are casting discredit on the vaccine.
+After a Zoom meeting yesterday with the DSMB Chaired by Rich Whitley, it became clear that they are furious with AZ since they feel that the AZ people are "pathological liars". It is a shame, because their vaccine is really a good vaccine; however, with their dishonest actions, they are casting discredit on the vaccine.
 
 
 
 
 Continues to plateau amid concerns for surge. Spring break is at hand.
 
+| Doses | Total Sample | Total Endpoints | Efficacy | All Endpoints | "Severe" Infections |
+|---|---|---|---|---|---|
+| Astra Zeneca | 2 | 32,449 (2:1, V:P) | 190 | 76% | Vaccine NA Placebo NA | Vaccine 0 Placebo 8 |
+| J&J | 1 | 43,783 | 464 | 72%* | Vaccine 116 Placebo 348 | Vaccine 5 Placebo 34 |
+| Pfizer | 2 | 43,355 | 170 | 95% | Vaccine 8 Placebo 162 | Vaccine 1 Placebo 3* |
+| Moderna | 2 | 28,207 | 236 | 95% | Vaccine 11 Placebo 225 | Vaccine 1 Placebo 29 |
+| Novavax | 2 | 14,040 | 106 | 90%* | Vaccine 10 Placebo 96 | Vaccine 0 Placebo 5 |
+| Sputnik | 2 | 21,977 (3:1, V:P) | 76 | 91% | Vaccine 16 Placebo 62 | Vaccine 0 Placebo 20 |
 
-
+For ancestral, D614G strain; NA-not available; Novavax efficacy 96% ancestral (1 vs 28 endpoints); 86% B.1.1.7 (8 vs 58 endpoints)
+* For Pfizer, 9 placebo vs 1 vaccine after 1st dose (3 vs 1 in planned efficacy analysis)
 
 Variants in the USA:

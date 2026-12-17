@@ -1,16 +1,35 @@
-Released by Chairman Rand Paul
-Cases Hospitalizations Deaths
+
+Cases                                                                219,030
+
+Hospitalizations                                                     55,795
+
+Confirmed deaths*                                                    18,800
+Deaths following a positive COVID-19 laboratory test
+
+Probable deaths                                                      4,624
+Cause of death reported as "COVID-19" or equivalent, but no
+positive laboratory test
+
+Updated:                                                             July 21, at 1 p.m.
+
+Cases    Hospitalizations    Deaths
+
 6,000
-4,000 |
-| |
-2,000 |
-|
-| | | | HPAL LPR I
-03/01 04/01 05/01 06/01 07/01
-Cases Hospitalizations Deaths
+
+4,000
+
+2,000
+
+03/01        04/01        05/01        06/01        07/01
+
+Cases    Hospitalizations    Deaths
+
 1,500
-1,000 -
+
+1,000
+
 500
-\]
-03/01 04/01 05/01 06/01 07/01
+
+03/01        04/01        05/01        06/01        07/01
+
 925

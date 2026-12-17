@@ -1,14 +1,53 @@
-                  Released by Chairman Rand Paul
-
-
 
 Great
 
+AREA OF CONCERN CONTINUUM
 
+Date: 10/30/2020
 
+Area of Concern Continuum by County
+25OCT2020
+
+"The Area of Concern Continuum (AOC) is used to describe
+communities at they progress through stages of the epidemic. There
+are seven categories based on the current and recent history of
+cases and testing data for the location.
+
+(1) Low Burden—communities with minimal activity
+(2) Moderate Burden—communities with moderate disease activity
+Emerging Hotspot—communities with a high trajectories of
+hotspots in the next 1-7 days
+(4)Hotspot—communities that have reached a threshold of disease
+transmission
+(5)Sustained Hotspot—communities that have had a high sustained
+disease burden and may be high-risk for experiencing healthcare
+system limitations
+(6) High Burden—Peaking—communities that were recently
+experiencing surges and are now improving
+(7)Moderate Burden—Reelecting—communities that have a
+moderate level of burden, but are demonstrating improvement
+
+See Data Sources/Methods slides for more information.
+
+AOC Category
+Low or
+Moderate
+Emerging
+Hotspot
+Peaking
+Sustained
+Hotspot
+High
+Burden-
+Peaking
+Moderate
+Burden-
+Reelecting
+
+Counties by AOC Category over time
 
 Great Fireside Chat with Sharon Lewin et al (Peter Doherty) at Melbourne,
-Australia. Sharon said that I am a “household name” in Australia. The
+Australia. Sharon said that I am a "household name" in Australia. The
 Australians had zero new infections in the entire city of Melbourne yesterday
 proving that pure public health measures such a mandatory mask wearing
 ($1000.00 fine) and avoiding crowds actually works.
@@ -16,7 +55,7 @@ proving that pure public health measures such a mandatory mask wearing
 Alyssa Farah and Roma Daravi (White House comms) are continuing to jerk
 me around regarding clearances for TV requests. I get 20 requests and they
 ignore them. We complain, and then Alyssa says that she has no problem
-with any of them. “Go ahead and work with Roma to schedule”. Roma
+with any of them. "Go ahead and work with Roma to schedule". Roma
 gives us one or two and then we do not hear from them (ignore us) for another
 week. All the while they are approving Azar and other docs on the task force
 (Hahn, Redfield, Adams, etc.) Clearly, they do not want me on Major TV,
@@ -26,6 +65,4 @@ PRESS: WAMU podcast with Diane Rehm; Carnegie Endowment for
 International Peace – Fireside Chat; Rolling Stone Interview with Jeff
 Goodell
 
-
-
-                                      159
+159

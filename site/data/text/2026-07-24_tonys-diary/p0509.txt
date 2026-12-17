@@ -1,13 +1,95 @@
-                  Released by Chairman Rand Paul
 
+DRAFT - PRE-DECISIONAL & DELIBERATIVE
 
+Leveraging CDC Areas of Concern Continuum Data
 
+Areas of ConcernClassifications:
 
-•   Received Lifetime Achievement Award together with Henrietta Fore (Director of
-    UNICEF) and David Beasley at elegant “virtual” gala. Praised by Barbara Bush in an
-    interview and several celebrities
-•   Heated discussion at TF meeting regarding the NIH Guidelines not being specific enough
-    in its recommendations for mAb and CP. Typical Deb Birx wanting to push therapies
-    more than the data justify. In the discussion, Pence was convinced by Deb and others
+1. Sustained Hotspot - communities that have had a high sustained case burden and may be higher risk for experiencing healthcare resource limitations
 
-                                         239
+2. Hotspot - communities that have reached a threshold of disease activity considered as being of high burden
+
+3. Emerging Hotspot - communities with a high likelihood to become hotspots in the next 1-7 days
+
+4. High Burden - Resolving - communities that were recently identified as hotspots and are not improving
+
+5. Moderate Burden - communities with moderate disease activity
+
+6. Moderate Burden - Resolving - communities that have a moderate level of burden, but are demonstrating improvement
+
+7. Low Burden - communities with minimal activity
+
+Source: CDC's Areas of Concern Continuum
+
+~85% of hospitals and ~90% of LTCFs are located in "hotspot" counties
+
+Number of hospitals in counties by AOC classification
+1,434
+(75.2%)
+50
+(2.6%)
+74
+(1.1%)
+7
+(0.1%)
+556
+(11.2%)
+56
+(0.2%)
+8
+
+Number of LTCFs in counties by AOC classification
+11,962
+(80.9%)
+1,444
+(9.8%)
+175
+(1.2%)
+11
+(0.1%)
+1,074
+(7.3%)
+101
+(0.7%)
+12
+(0.1%)
+
+Sustained Hotspot    Hotspot    Emerging Hotspot    High Burden - Resolving    Moderate Burden - Resolving    Low Burden
+13
+
+DRAFT - PRE-DECISIONAL & DELIBERATIVE
+
+Using CDC's Areas of Concerns classification & hospital-reported supply status—prioritize Distributors efforts
+
+% of hospitals with any reported PPE issue
+
+[Chart showing scatter plot with states marked, x-axis showing "% of population in a 'hotspot' county based on 'Areas of Concern' classification" (0-100), y-axis showing "% of hospitals with any reported PPE issue" (0-80)]
+
+States not displayed
+• VT (14% in hotspot, 25% reported PPE issue)
+• ME (25%, 25%)
+• NH (33%, 44%)
+• GA (78%, 15%)
+
+US avg (22.4%)
+AK
+
+States in top three quartiles in data quality
+■ States in bottom quartile in data quality
+
+Priorities for outreach
+• RI, LA, WI, UT, MN, MU, HM, OK, TN, NJ
+
+RI ■
+
+LA ■ UT MN
+WI ■
+TN NM OK CA ■
+AR WY ■
+MO ■ WA ■ NV ■ MI ■
+CO NC ■ IL ■ FL IN MD OH KY DE
+OR
+ID
+KY
+
+239

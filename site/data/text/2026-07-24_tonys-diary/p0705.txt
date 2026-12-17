@@ -1,19 +1,43 @@
-                    Released by Chairman Rand Paul
 
+COVID-19 vaccine breakthrough infections reported to CDC as of April 20
 
+As of April 20, 2021, more than 87 million people in the United States had been fully vaccinated against COVID-19.
 
+Total number of vaccine breakthrough infections reported to CDC                                    7,157
 
-Front page of the Washington Post had a major article on the drastic situation in India
-and reported on the universal criticism there is of the United states in not doing
-something about it right now. I will be on ABC This Week with George Stephanopoulos
-this morning and will likely get asked questions about India.
+Females                                                                                           4,580 (64%)
 
-More studies showing that vaccines dramatically diminish asymptomatic infection and
-so great er argument for not needing to wear masks following vaccination:
+People aged >60 years                                                                            3,265 (46%)
 
+Asymptomatic infections                                                                          2,078 (31%)
 
+Hospitalizations*                                                                                 498 (7%)
 
+Deaths†                                                                                            88 (1%)
 
-PRESS: ABC “The Week” with George Stephanopoulos; CNN – Weekend Prime
-Time with Jim Acosta; NYT: Fauci and other top U.S. health officials stress the
-urgency of vaccinations and their safety. https://nyti.ms/3dPn1ms
+*167 (34%) of the 498 hospitalizations were reported as asymptomatic or not related to COVID-19.
+†11 (13%) of the 88 fatal cases were reported as asymptomatic or not related to COVID-19.
+
+Front page of the Washington Post had a major article on the drastic situation in India and reported on the universal criticism there is of the United states in not doing something about it right now. I will be on ABC This Week with George Stephanopoulos this morning and will likely get asked questions about India.
+
+More studies showing that vaccines dramatically diminish asymptomatic infection and so great argument for not needing to wear masks following vaccination:
+
+Studies to date that showed COVID-19 vaccines reduce asymptomatic infection (transmission)
+
+| Setting | Finding of xx% reduction in asymptomatic | Reference |
+|---|---|---|
+| Healthcare workers in England | 85% | Hall Lancet, April 23, 2021 |
+| Healthcare workers in Israel | 75% | Amit, Lancet, March 6, 2021 |
+| Patients in Mayo Clinic health system | 88.7% | Pawlowski medrxiv, February 27, 2021 |
+| Israel Ministry of Health (nationwide) | 94% (largest study) | Pfizer press release, March 11, 2021 |
+| Israel general population (Pfizer) | 90% | Dagan NEJM, February 24, 2021 |
+| Pre-surgical patients in Mayo Clinic system swabbed asymptomatically | 80% | Tande Clin Inf Dis, March 10, 2021 |
+| Healthcare workers in Cambridge University Hospitals | 75% | Weekes Authorea, February 24, 2021 |
+| First line responders and HCWs in US | 90% | Thompson A. MMWR, March 30, 2021 |
+| Israel population (>16) with children unvaccinated | For every 20-point increase in adult vaccination, rates of kids testing positive halves | Milman O. Medrxiv, March 31, 2021 |
+| Long-term care facility, Spain | 90% | Salazar P. Medrxiv, April 13, 2021 |
+| Nursing home, U.S. | 100% | Cavanaugh MMWR, April 21, 2021 |
+
+Nasal viral load values are most important determinant of transmissibility (Lancet study); Nasal viral loads from post-vaccination exposures are low and likely noninfectious per CT values (use rapid antigen tests after vaccination if want to test symptomatic)
+
+PRESS: ABC "The Week" with George Stephanopoulos; CNN – Weekend Prime Time with Jim Acosta; NYT: Fauci and other top U.S. health officials stress the urgency of vaccinations and their safety. https://nyti.ms/3dPn1ms

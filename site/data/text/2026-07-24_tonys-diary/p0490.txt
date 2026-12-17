@@ -1,16 +1,62 @@
-                      Released by Chairman Rand Paul
 
+Daily New Cases in the United Kingdom
 
+Daily New Cases
+Cases per Day
+Data as of 0:00 GMT +0
 
+40k
+
+30k
+
+20k
+
+10k
+
+0
+
+Daily Cases — 1-day moving average — 7-day moving average
 
 Some states may actually be starting to turn around as they start mitigating:
 
+New confirmed cases of Covid-19 in North Dakota, South Dakota, Wyoming, Minnesota, Montana and Iowa
+Seven-day rolling average of new cases (per million), by number of days since 0.1 average daily cases (per million) first recorded
 
+1800
 
+1600
 
-Got a call from Nancy Messonnier expressing great concern that after the doses get delivered
-by Gen. Perna to the local state locations, that there is confusion in how to get the doses
-distributed. She says that the local health departments who have been given this responsibility
-either have no idea what they are doing or they need the resources that they do not have. She
+1400
 
-                                              220
+1200
+
+1000
+
+800
+
+600
+
+400
+
+200
+
+0
+0        20       40       60       80      100     120     140     160     180     200     220     240
+
+Number of days since 0.1 average daily cases (per million) first recorded
+
+North Dak
+Wyoming
+South Dak
+Minnesota
+Montana
+Iowa
+
+Source: Financial Times analysis of data from the Covid Tracking Project
+Data updated November 22 2020 2:59pm GMT Interactive version ft.com/covid19
+
+FINANCIAL TIMES
+
+Got a call from Nancy Messonnier expressing great concern that after the doses get delivered by Gen. Perna to the local state locations, that there is confusion in how to get the doses distributed. She says that the local health departments who have been given this responsibility either have no idea what they are doing or they need the resources that they do not have. She
+
+220

@@ -27,6 +27,27 @@ import os
 import subprocess
 import sys
 import tempfile
+import time
+import re
+
+
+def _create(client, **kw):
+    """client.messages.create with exponential backoff on transient API errors
+    (rate limits, overloaded, 5xx, timeouts) — so big batches don't die midway."""
+    delay = 2
+    for attempt in range(7):
+        try:
+            return client.messages.create(**kw)
+        except Exception as e:
+            msg = str(e).lower()
+            transient = any(s in msg for s in (
+                "overloaded", "rate", "429", "529", "500", "502", "503",
+                "timeout", "timed out", "connection", "temporarily"))
+            if transient and attempt < 6:
+                time.sleep(delay)
+                delay = min(delay * 2, 30)
+                continue
+            raise
 
 MESSAGES_TOOL = {
     "name": "emit_messages",
@@ -105,7 +126,8 @@ def run_document(args, client, root):
             with tempfile.TemporaryDirectory() as td:
                 png = render_temp(args.pdf, page, td)
                 b64 = base64.b64encode(open(png, "rb").read()).decode()
-            resp = client.messages.create(
+            resp = _create(
+                client,
                 model=args.model, max_tokens=4096,
                 messages=[{"role": "user", "content": [
                     {"type": "image", "source": {"type": "base64", "media_type": "image/png", "data": b64}},
@@ -185,7 +207,8 @@ def main():
             with tempfile.TemporaryDirectory() as td:
                 png = render_temp(args.pdf, page, td)
                 b64 = base64.b64encode(open(png, "rb").read()).decode()
-            resp = client.messages.create(
+            resp = _create(
+                client,
                 model=args.model,
                 max_tokens=4096,
                 tools=[MESSAGES_TOOL],
