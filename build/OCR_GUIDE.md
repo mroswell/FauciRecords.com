@@ -55,15 +55,15 @@ git checkout main && git merge --ff-only consolidate-releases && git push origin
 ## Candidate releases (scanned → re-OCR), with source-PDF location
 | Release (slug) | Pages | Source PDF is in | Priority |
 |---|---:|---|---|
-| 2026-10-14_missing-pages-diary | 124 | sources/ | ✅ DONE |
-| 2026-10-06_tonys-diary-missing-years | 204 | ~/Projects/fauci-investigation/documents | high (prose) |
-| 2026-08-05_tonys-diary-prequel | 465 | fauci-investigation | high (prose) |
-| 2026-07-23_baric-transcribed-interview | 155 | fauci-investigation | high (interview) |
-| 2026-07-24_tonys-diary | 1141 | fauci-investigation | high but big |
-| 2026-06-05_nih-monkeypox-warnings | 19 | sources/ | medium |
-| 2026-09-28_ebola-niaid-research | 26 | sources/ | medium |
-| 2026-07-20_cbp-daszak | 41 | fauci-investigation | medium |
-| 2026-07-20_daszak-cbp-fbi | 23 | sources/ | medium |
+| 2026-10-14_missing-pages-diary | 124 | sources/ | ✅ DONE (Sonnet) |
+| 2026-10-06_tonys-diary-missing-years | 204 | sources/ | ✅ DONE (Sonnet) |
+| 2026-08-05_tonys-diary-prequel | 465 | sources/ | ✅ DONE (Sonnet) |
+| 2026-07-23_baric-transcribed-interview | 155 | sources/ | ✅ DONE (Sonnet) |
+| 2026-07-24_tonys-diary | 1141 | sources/ | ✅ DONE (Haiku) |
+| 2026-06-05_nih-monkeypox-warnings | 19 | sources/ | TODO (medium) |
+| 2026-09-28_ebola-niaid-research | 26 | sources/ | TODO (medium) |
+| 2026-07-20_cbp-daszak | 41 | fauci-investigation | TODO (medium) |
+| 2026-07-20_daszak-cbp-fbi | 23 | sources/ | TODO (medium) |
 
 Larger exhibit collections (Gates 1,375 pp; Omnibus 496 pp) are shown as
 **cited-passage excerpts**, so if you re-OCR them, only the cited pages matter —
