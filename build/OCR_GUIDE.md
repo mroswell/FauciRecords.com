@@ -60,10 +60,16 @@ git checkout main && git merge --ff-only consolidate-releases && git push origin
 | 2026-08-05_tonys-diary-prequel | 465 | sources/ | ✅ DONE (Sonnet) |
 | 2026-07-23_baric-transcribed-interview | 155 | sources/ | ✅ DONE (Sonnet) |
 | 2026-07-24_tonys-diary | 1141 | sources/ | ✅ DONE (Haiku) |
-| 2026-06-05_nih-monkeypox-warnings | 19 | sources/ | TODO (medium) |
-| 2026-09-28_ebola-niaid-research | 26 | sources/ | TODO (medium) |
-| 2026-07-20_cbp-daszak | 41 | fauci-investigation | TODO (medium) |
-| 2026-07-20_daszak-cbp-fbi | 23 | sources/ | TODO (medium) |
+| 2026-06-05_nih-monkeypox-warnings | 19 | sources/ | ✅ DONE (Haiku) |
+| 2026-09-28_ebola-niaid-research | 26 | sources/ | ✅ DONE (Haiku) |
+| 2026-07-20_cbp-daszak | 41 | sources/ | ✅ DONE (Haiku) |
+| 2026-07-20_daszak-cbp-fbi | 23 | sources/ | ✅ DONE (Haiku) |
+
+**Emails — confirmed text-layer, do NOT re-OCR.** The conrad-email-* PDFs have a
+real digital text layer (verified: `pdftotext` returns full text), so the
+committed text is exact. Their high "garble" heuristic score was a false
+positive from the `[E]`/`[C]` NIH office codes + `[REDACTED]` markers (real
+content). A vision pass tested WORSE (misread names: Eloise→Elinse). Skip.
 
 Larger exhibit collections (Gates 1,375 pp; Omnibus 496 pp) are shown as
 **cited-passage excerpts**, so if you re-OCR them, only the cited pages matter —
