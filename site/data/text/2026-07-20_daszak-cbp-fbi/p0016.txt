@@ -1,22 +1,15 @@
-                                         UNCLASSIFIED//LES
 
-Re
-m
-ar
-k
-Ty
-pe Remark
-   Tactical Targeting
-   UNCLASS:
-   HSDN:
-   JWICS:
-   Phone:
+UNCLASSIFIED//LES
 
-   WARNING: This document is LAW ENFORCEMENT SENSITIVE and is designated for OFFICIAL USE ONLY. It
-   contains information that may be exempt from public release under the Freedom of Information Act
-   (5USC552). This document is to be controlled, handled, transmitted, distributed, and disposed of
-   in accordance with DHS policy relating to FOUO information, and is not to be released to the
-   public or personnel who do not have a valid "need-to-know" without prior approval from OFO
-   National Targeting Center - Passenger at 571-468-1000.
+Remark
+Type
 
-                                         UNCLASSIFIED//LES
+Tactical Targeting
+UNCLASS:
+HSDN:
+JWICS:
+Phone:
+
+WARNING: This document is LAW ENFORCEMENT SENSITIVE and is designated for OFFICIAL USE ONLY. It contains information that may be exempt from public release under the Freedom of Information Act (5USC552). This document is to be controlled, handled, transmitted, distributed, and disposed of in accordance with DHS policy relating to FOUO information, and is not to be released to the public or personnel who do not have a valid "need-to-know" without prior approval from OFO National Targeting Center - Passenger at 571-468-1000.
+
+UNCLASSIFIED//LES

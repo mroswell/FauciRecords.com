@@ -1,63 +1,37 @@
-Released by Chairman Rand Paul
+
 PEDv Virus Expansion
-2
 
-e PEDv can be grown on Vero-76 or Vero-81 cell lines. The virus grows at the
-same efficiency in 2» conditions.
+October 2014
+Lab
 
-e Vero-81 cells seem to be more resilient to Trypsin and may be the preferred
-cell line for assays requiring long incubations in the PEDv Maintenance
-Media.
+• PEDv can be grown on Vero-76 or Vero-81 cell lines. The virus grows at the same efficiency in [REDACTED] lab conditions.
+
+• Vero-81 cells seem to be more resilient to Trypsin and may be the preferred cell line for assays requiring long incubations in the PEDv Maintenance Media.
 
 Materials:
-
 o PEDv Maintenance Media
-
 o 5ml Sterile Individually wrapped pipettes for Pipet Aid
-
 o 10ml Sterile Individually wrapped pipettes for Pipet Aid
-
-o Sterile 1x PBS (no Ca, Mg)
-
+o Sterile 1x PBS (nc Ca, Mg)
 o 70% EtOH
-
 o Water bath set at 37°C
-
 o 500ml Plastic waste container
-
 o Gloves
-
 o Laminar flow hood
-
 o Paper Towels
-
 o Confluent flasks of Vero cells
-
-o imL of PEDv
-
+o 1mL of PEDv
 o Conical holder/Rack
-
-© Sterile 50ml conicals
-
+o Sterile 50ml conicals
 o Microcentrifuge tubes
 
 Safety:
-
-= Wear gloves and lab coat while performing this procedure.
-
-= This procedure is performed ina laminar flow hood
-
-= Complete all training required by the University of Minnesota and the
-Department of Environmental and Health & Safety guidelines
+■ Wear gloves and lab coat while performing this procedure.
+■ This procedure is performed in a laminar flow hood
+■ Complete all training required by the University of Minnesota and the Department of Environmental and Health & Safety guidelines
 
 Method
-
 1) Heat PBS in water bath for 15 minutes
-
 2) Bring PEDv aliquot to room temperature
-
-3) Sterilize workspace in laminar flow hood by spraying area with 70% EtOH
-and wiping with paper towels
-
-4) Sterilize Pipet Aid and plastic waste container by spraying with 70% EtOH
-and wiping with paper towels prior to placing in hood.
+3) Sterilize workspace in laminar flow hood by spraying area with 70% EtOH and wiping with paper towels
+4) Sterilize Pipet Aid and plastic waste container by spraying with 70% EtOH and wiping with paper towels prior to placing in hood.

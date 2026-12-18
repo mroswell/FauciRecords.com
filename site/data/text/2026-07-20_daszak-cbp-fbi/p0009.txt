@@ -1,65 +1,54 @@
-                                     UNCLASSIFIED//LES
 
-  Carrier:         QATAR AIRWAYS (QR)
-  From Port:       Singapore Changi Airport (SIN)
-  To Port:         Hamad International Airport (DOH)
-  Itinerary        Singapore Changi Airport(SIN)-Hamad International Airport(DOH); Hamad
-  Description:     International Airport(DOH)-Singapore Changi Airport(SIN); Hamad
-                   International Airport(DOH)-John F Kennedy International Airport(JFK)
+UNCLASSIFIED//LES
 
-3. MOT:            Air-Commercial
+Carrier: QATAR AIRWAYS (QR)
+From Port: Singapore Changi Airport (SIN)
+To Port: Hamad International Airport (DOH)
+Itinerary Description: Singapore Changi Airport(SIN)-Hamad International Airport(DOH); Hamad International Airport(DOH)-Singapore Changi Airport(SIN); Hamad International Airport(DOH)-John F Kennedy International Airport(JFK)
 
-  Est Departure:   01/12/2021 18:10:00 EST
-  Est Arrival:     01/13/2021 01:55:00 EST
-  Flight No:       946
-  Carrier:         QATAR AIRWAYS (QR)
-  From Port:       Hamad International Airport (DOH)
-  To Port:         Singapore Changi Airport (SIN)
-  Itinerary        Singapore Changi Airport(SIN)-Hamad International Airport(DOH); Hamad
-  Description:     International Airport(DOH)-Singapore Changi Airport(SIN); Hamad
-                   International Airport(DOH)-John F Kennedy International Airport(JFK)
+3. MOT: Air-Commercial
 
-4. MOT:            Air-Commercial
+Est Departure: 01/12/2021 18:10:00 EST
+Est Arrival: 01/13/2021 01:55:00 EST
+Flight No: 946
+Carrier: QATAR AIRWAYS (QR)
+From Port: Hamad International Airport (DOH)
+To Port: Singapore Changi Airport (SIN)
+Itinerary Description: Singapore Changi Airport(SIN)-Hamad International Airport(DOH); Hamad International Airport(DOH)-Singapore Changi Airport(SIN); Hamad International Airport(DOH)-John F Kennedy International Airport(JFK)
 
-  Est Departure:   02/05/2021 00:15:00 EST
-  Est Arrival:     02/05/2021 14:25:00 EST
-  Flight No:       701
-  Carrier:         QATAR AIRWAYS (QR)
-  From Port:       Hamad International Airport (DOH)
-  To Port:         John F Kennedy International Airport (JFK)
-  Itinerary        Singapore Changi Airport(SIN)-Hamad International Airport(DOH); Hamad
-  Description:     International Airport(DOH)-Singapore Changi Airport(SIN); Hamad
-                   International Airport(DOH)-John F Kennedy International Airport(JFK)
+4. MOT: Air-Commercial
 
-5. MOT:            Air-Commercial
+Est Departure: 02/05/2021 00:15:00 EST
+Est Arrival: 02/05/2021 14:25:00 EST
+Flight No: 701
+Carrier: QATAR AIRWAYS (QR)
+From Port: Hamad International Airport (DOH)
+To Port: John F Kennedy International Airport (JFK)
+Itinerary Description: Singapore Changi Airport(SIN)-Hamad International Airport(DOH); Hamad International Airport(DOH)-Singapore Changi Airport(SIN); Hamad International Airport(DOH)-John F Kennedy International Airport(JFK)
 
-  Est Departure:   01/04/2021 21:00:00 EST
-  Est Arrival:     01/05/2021 09:15:00 EST
-  Flight No:       QR 702
-  Carrier:         QATAR AIRWAYS (QR)
-  From Port:       John F Kennedy International Airport (JFK)
-  To Port:         Hamad International Airport (DOH)
-  Itinerary        John F Kennedy International Airport(JFK)-Hamad International Airport(DOH);
-  Description:     Hamad International Airport(DOH)-Singapore Changi Airport(SIN); Singapore
-                   Changi Airport(SIN)-San Francisco International Airport(SFO); San Francisco
-                   International Airport(SFO)-Newark Liberty International Airport(EWR)
+5. MOT: Air-Commercial
 
-6. MOT:            Air-Commercial
+Est Departure: 01/04/2021 21:00:00 EST
+Est Arrival: 01/05/2021 09:15:00 EST
+Flight No: QR 702
+Carrier: QATAR AIRWAYS (QR)
+From Port: John F Kennedy International Airport (JFK)
+To Port: Hamad International Airport (DOH)
+Itinerary Description: John F Kennedy International Airport(JFK)-Hamad International Airport(DOH); Hamad International Airport(DOH)-Singapore Changi Airport(SIN); Singapore Changi Airport(SIN)-San Francisco International Airport(SFO); San Francisco International Airport(SFO)-Newark Liberty International Airport(EWR)
 
-  Est Departure:   01/05/2021 12:30:00 EST
-  Est Arrival:     12/31/1969 20:45:00 EST
-  Flight No:       QR 942
-  Carrier:         QATAR AIRWAYS (QR)
-  From Port:       Hamad International Airport (DOH)
-  To Port:         Singapore Changi Airport (SIN)
-  Itinerary        John F Kennedy International Airport(JFK)-Hamad International Airport(DOH);
-  Description:     Hamad International Airport(DOH)-Singapore Changi Airport(SIN); Singapore
-                   Changi Airport(SIN)-San Francisco International Airport(SFO); San Francisco
-                   International Airport(SFO)-Newark Liberty International Airport(EWR)
+6. MOT: Air-Commercial
 
-7. MOT:            Air-Commercial
+Est Departure: 01/05/2021 12:30:00 EST
+Est Arrival: 12/31/1969 20:45:00 EST
+Flight No: QR 942
+Carrier: QATAR AIRWAYS (QR)
+From Port: Hamad International Airport (DOH)
+To Port: Singapore Changi Airport (SIN)
+Itinerary Description: John F Kennedy International Airport(JFK)-Hamad International Airport(DOH); Hamad International Airport(DOH)-Singapore Changi Airport(SIN); Singapore Changi Airport(SIN)-San Francisco International Airport(SFO); San Francisco International Airport(SFO)-Newark Liberty International Airport(EWR)
 
-  Est Departure:   02/04/2021 21:00:00 EST
-  Est Arrival:     01/01/1970 11:35:00 EST
+7. MOT: Air-Commercial
 
-                                     UNCLASSIFIED//LES
+Est Departure: 02/04/2021 21:00:00 EST
+Est Arrival: 01/01/1970 11:35:00 EST
+
+UNCLASSIFIED//LES

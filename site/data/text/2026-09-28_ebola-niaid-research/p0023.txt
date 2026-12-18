@@ -1,52 +1,26 @@
-                         Released by Chairman Rand Paul
 
+all of the vaccine providers in these studies be notified that their data was going to be shared with the FDA. All vaccine providers were informed that the DoD and NIAID were going to the FDA, but that the data would be presented in a blinded fashion, with no single platform identified.
 
+A follow-up meeting was held on January 8th (same location and participants as well as BARDA this time) to review available Marburg and Ebola Sudan aerosol data. MCS-JVAP was anxious to present data to the FDA, but requested a joint review with Profectus and Crucell to solicit their scientific input. Both companies agreed. A review was held on January 20th with both companies and the data on their own vaccines as well as historical data.
 
-all of the vaccine providers in these studies be notified that their data was going to be shared with the
-FDA. All vaccine providers were informed that the DoD and NIAID were going to the FDA, but that the
-data would be presented in a blinded fashion, with no single platform identified.
+Following this last meeting, a March 31th data was set for a technical meeting with the FDA with slide sets available as of March 10th. On March 4th, the results of the aerosol study conducted in 2015 were shared verbally with DCR staff, including the intention to review the final slide deck to be submitted to the FDA as well as the opportunity to participate in the upcoming FDA meeting.
 
-A follow-up meeting was held on January 8th (same location and participants as well as BARDA this time)
-to review available Marburg and Ebola Sudan aerosol data. MCS-JVAP was anxious to present data to
-the FDA, but requested a joint review with Profectus and Crucell to solicit their scientific input. Both
-companies agreed. A review was held on January 20th with both companies and the data on their own
-vaccines as well as historical data.
-
-Following this last meeting, a March 31th data was set for a technical meeting with the FDA with slide
-sets available as of March 10th. On March 4th, the results of the aerosol study conducted in 2015 were
-shared verbally with DCR staff, including the intention to review the final slide deck to be submitted to
-the FDA as well as the opportunity to participate in the upcoming FDA meeting.
-
-Finally, it should be noted that study results reference here represent outcomes from aerosol challenge
-which differ significantly from other challenge routes most notably IM challenge, where these same
-vaccine candidates have displayed clear, unambiguous protection without evidence of lung pathology.
-Other delivery routes, such as intranasal challenge are likely to be significantly different without deep
-lung penetration, but available data is too limited to draw definitive conclusions. Clinical experience with
-Ebola survivors would not suggest subsequent risk for lung pathology from large particle exposure.
-
+Finally, it should be noted that study results reference here represent outcomes from aerosol challenge which differ significantly from other challenge routes most notably IM challenge, where these same vaccine candidates have displayed clear, unambiguous protection without evidence of lung pathology. Other delivery routes, such as intranasal challenge are likely to be significantly different without deep lung penetration, but available data is too limited to draw definitive conclusions. Clinical experience with Ebola survivors would not suggest subsequent risk for lung pathology from large particle exposure.
 
 In terms of the original queries:
 
-    1) What is the nature of our collaboration with the DoD on these studies?
+1) What is the nature of our collaboration with the DoD on these studies?
 
-NIAID has a longstanding collaboration with DOD on filovirus studies form both a basic science
-perspective as well as product development efforts including both vaccines and therapeutics. Of
-particular importance is the extremely limited availability of qualified containment facilities (especially
-BS4 containment) that can conduct GLP studies to support FDA Animal Rule licensure. Both DOD and
-HHS currently have requirements for vaccine efficacy with aerosol delivery.
+NIAID has a longstanding collaboration with DOD on filovirus studies form both a basic science perspective as well as product development efforts including both vaccines and therapeutics. Of particular importance is the extremely limited availability of qualified containment facilities (especially BSA4 containment) that can conduct GLP studies to support FDA Animal Rule licensure. Both DOD and HHS currently have requirements for vaccine efficacy with aerosol delivery.
 
-    2) Did any NIAID money at all go into the performance of the aerosolized challenge studies?
+2) Did any NIAID money at all go into the performance of the aerosolized challenge studies?
 
-NIAID OD should confirm, but the DOD Medical Research and Materiel Command Interagency
-Agreement (MRMC IAA) workplan from 2013 suggests that NIAID funded the aerosol studies. For the
-2015 aerosol study, NIAID provided funds.
+NIAID OD should confirm, but the DOD Medical Research and Materiel Command Interagency Agreement (MRMC IAA) workplan from 2013 suggests that NIAID funded the aerosol studies. For the 2015 aerosol study, NIAID provided funds.
 
-    3) If not aerosolized experiments, then what kind of experiments did we fund?
+3) If not aerosolized experiments, then what kind of experiments did we fund?
 
-In addition to the cited aerosol studies, NIAID has supported both multiple vaccine and therapeutic
-studies in support the of PHEMCE biodefense program which lists Ebola (and Marburg) as biothreats
-with medical countermeasure requirements.
+In addition to the cited aerosol studies, NIAID has supported both multiple vaccine and therapeutic studies in support the of PHEMCE biodefense program which lists Ebola (and Marburg) as biothreats with medical countermeasure requirements.
 
-    4) Who at NIAID is the responsible program person for those studies?
+4) Who at NIAID is the responsible program person for those studies?
 
 For the VRC sponsored study, Nancy Sullivan; for DMID, Paula Bryant.

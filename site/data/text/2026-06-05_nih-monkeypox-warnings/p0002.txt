@@ -1,34 +1,35 @@
-From: Jon Epstein <Q @ cc ohealthalliance.org>
-To: "Feldmann, Heinrich (NIH/NIAID) 1 BRE onisid nin gov>, "Munster, Vincent
-(NIH/NIAID) [F]" A ecerermemeri .Z0v>, ‘Patricia Reed’
-@yahoo.com>, Ken Cameron <E Owes.org>, "William B. Karesh,
-D.V.M" (@ecohealthalliance.org>
+From: Jon Epstein <[REDACTED]@ecohealthalliance.org>
+To: "Feldmann, Heinrich (NIH/NIAID) [E]" <[REDACTED]@niaid.nih.gov>, "Munster, Vincent (NIH/NIAID) [F]" <[REDACTED]@nih.gov>, 'Patricia Reed' <[REDACTED]@yahoo.com>, Ken Cameron <[REDACTED]@wcs.org>, "William B. Karesh, D.V.M" <[REDACTED]@ecohealthalliance.org>
 Subject: RE: Update on World Courier shipping of samples from Congo
 Date: Fri, 16 Sep 2011 19:05:37 -0400
 Importance: Normal
 Inline-Images: image004.jpg; image001.jpg
-I’m pretty sure dry ice is available in Kinshasa as well, but the rep said that World Courier actually uses some third party
-cargo company that won’t ship anything with dry ice.
-Unfortunately, November is probably too late to begin processing the samples because our grant is due Dec 7th and we’d
-want to have the data to include in the preliminary section.
-Another option is that we could take our chances shipping the samples in lysis buffer with the serum samples on wet ice,
-and then when Vincent is over in November perhaps he could hand carry the other set of samples in VTM on dry ice? |
-think you can take up to 2kg with you on commercial flights.
+
+I'm pretty sure dry ice is available in Kinshasa as well, but the rep said that World Courier actually uses some third party cargo company that won't ship anything with dry ice.
+
+Unfortunately, November is probably too late to begin processing the samples because our grant is due Dec 7th, and we'd want to have the data to include in the preliminary section.
+
+Another option is that we could take our chances shipping the samples in lysis buffer with the serum samples on wet ice, and then when Vincent is over in November perhaps he could hand carry the other set of samples in VTM on dry ice? I think you can take up to 2kg with you on commercial flights.
+
 -Jon
+
+
 Jonathan H. Epstein DVM, MPH
+
 Associate Vice President
-( 10) EcoHealth Alliance
-\S
+
 EcoHealth Alliance
-| 460 West 34th Street - 17th floor | New York, NY 10001
-ES is) | A bie) I (EA otic)
+
+EcoHealth Alliance
+460 West 34th Street – 17th floor | New York, NY 10001
+[REDACTED] (direct) | [REDACTED] (mobile) | [REDACTED] (EHA office)
 www.ecohealthalliance.org
-EcoHealth Alliance empowers local conservation scientists worldwide to protect nature and safeguard ecosystem and
-human health.
-From: Feldmann, Heinrich (NIH/NIAID) [E] [mailto {J @niaid.nih.gov]
+
+EcoHealth Alliance empowers local conservation scientists worldwide to protect nature and safeguard ecosystem and human health.
+
+From: Feldmann, Heinrich (NIH/NIAID) [E] [mailto:[REDACTED]@niaid.nih.gov]
 Sent: Friday, September 16, 2011 6:49 PM
-To: Jon Epstein; Munster, Vincent (NIH/NIAID) [F]; ‘Patricia Reed'; Ken Cameron; William B. Karesh, D.V.M
+To: Jon Epstein; Munster, Vincent (NIH/NIAID) [F]; 'Patricia Reed'; Ken Cameron; William B. Karesh, D.V.M
 Subject: RE: Update on World Courier shipping of samples from Congo
-This is strange — all BSL4 shipments that World Courier does for us are on dry ice. The entire IATA transport system is
-based on dry ice shipment. Could the reason be a lack of access to dry ice? In that case, | think you can get dry ice from
-Kinshasa.
+
+This is strange – all BSL4 shipments that World Courier does for us are on dry ice. The entire IATA transport system is based on dry ice shipment. Could the reason be a lack of access to dry ice? In that case, I think you can get dry ice from Kinshasa.

@@ -1,24 +1,37 @@
-                                            UNCLASSIFIED//LES
 
-    Photos
-#          Preview
+UNCLASSIFIED//LES
 
-1.
+Photos
+Preview
 
-2.
+1. [Photo of person]
 
-    Date of Birth                                       Place of Birth
-     1.   DASZAK, PETER                                  1. Place of Birth:   DUKINFIELD
-                                                                              UNITED KINGDOM GB/GBR
-                                                            City:             DUKINFIELD
-                                                            Country:          United Kingdom (GB/GBR)
-                                                         2. Country:          United Kingdom (GB/GBR)
+2. [Photo of person]
 
-    Citizenship
-          United States (US/USA)
+Date of Birth
 
-    Disposition
-     1. Disposition Category:
-        Disposition:               Action
+Place of Birth
 
-                                            UNCLASSIFIED//LES
+1. DASZAK, PETER [REDACTED]
+
+1. Place of Birth: DUKINFIELD
+UNITED KINGDOM GB/GBR
+City: DUKINFIELD
+Country: United Kingdom (GB/GBR)
+
+2. Country: United Kingdom (GB/GBR)
+
+[REDACTED]
+
+Citizenship
+
+United States (US/USA)
+
+[REDACTED]
+
+Disposition
+
+1. Disposition Category: [REDACTED]
+Disposition: [REDACTED] Action
+
+UNCLASSIFIED//LES

@@ -1,18 +1,23 @@
+
 UNCLASSIFIED//LES
-Operation NNN PETER DASZAK / DOB: [SS
-a
+
+Operation PETER DASZAK / DOB:
+
 01/11/2021 15:17:31 EST
-UPAX_EVENT UNCLASSIFIED//LES
+UPAX_EVENT
+
+UNCLASSIFIED//LES
+
 Activity Information
-Event ID: r |
-Title: Operation =PETER DASZAK
-/ 008:
-g
-4
+
+Event ID:
+Title: Operation PETER DASZAK / DOB:
+
 Person
-1. Last Name: DASZAK | Hi
+
+1. Last Name: DASZAK
 First Name: PETER
 Gender: Male (M)
-Country of United States (US/USA), United
-Residence: States (US/USA)
+Country of Residence: United States (US/USA), United States (US/USA)
+
 UNCLASSIFIED//LES

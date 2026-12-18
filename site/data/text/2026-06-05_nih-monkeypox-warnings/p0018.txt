@@ -1,38 +1,39 @@
-Thank you for submitting your request on 04/25/2024 at 1:25 PM EDT via the RTB
-Technology Accessioning System.
+Thank you for submitting your request on 04/25/2024 at 1:25 PM EDT via the RTB Technology Accessioning System.
+
 Below are details of the request:
+
 Request ID: GRS.24-04-25.0135
 Status: Pending
-Requested By: Claude Yinda Kwe GE Gib. cov | +1 a)
+Requested By: Claude Yinda Kwe [REDACTED]@nih.gov | +1 [REDACTED])
 Institute: National Institute of Allergy and Infectious Diseases
 Section: Genomics Research
 Description: N/A
 Files Uploaded:
-= ROC-Mpox_GRS Sample Manifest Template.xlsx
+
+ROC-Mpox_GRS Sample Manifest Template.xlsx
+
 Project Name: Republic of the Congo (ROC) Mpox sequencing
-Project Summary: We want to obtain the full genome sequences of mpox DNA from ROC
-patients following an unprecedented outbreak in the neighboring Democratic Republic of the
-Congo (DRC) which seems to spillover into ROC.
+Project Summary: We want to obtain the full genome sequences of mpox DNA from ROC patients following an unprecedented outbreak in the neighboring Democratic Republic of the Congo (DRC) which seems to spillover into ROC.
 Data Analysis: - Consensus sequences
 - Sequencing depth maps
+-
 Organism: Other
 Other Organism: mpox virus
 Experiment Type: Viral Genome
-If experiment includes Feature Barcodes or Hash Tags, send sequences to
-BE @niaid.nih.gov: No
+If experiment includes Feature Barcodes or Hash Tags, send sequences to [REDACTED]@niaid.nih.gov: No
 Number Of Samples: 35
 Sample Type: DNA
 Delivery ETA: 4/24/2024
-Would you like the original samples or any derivaties returned to you? If not, all
-material will be disposed of after 6 months: Yes
+Would you like the original samples or any derivaties returned to you? If not, all material will be disposed of after 6 months: Yes
 Do these samples contain or were derived from a select agent?: Yes
-Are these samples derived from human patients and do you have IRB approval for
-sequencing?: Yes
+Are these samples derived from human patients and do you have IRB approval for sequencing?: Yes
 Would you like RTB (IDSS) to perform data analysis: Yes
 CAN: 8010044
+
 To view the status of this request at any time, please visit:
-kk ——E_ Sl
-Section Contact RTB Contact Technical Support Contact
-a... a *°.D. Ee ail nih.gov
-HE @nih.gov HE Onih.gov
-Te Fe
+[REDACTED]
+
+Section Contact                RTB Contact                Technical Support Contact
+[REDACTED], Ph.D.             [REDACTED], Ph.D.          [REDACTED]@mail.nih.gov
+[REDACTED]@nih.gov            [REDACTED]@nih.gov
+[REDACTED]                     [REDACTED]

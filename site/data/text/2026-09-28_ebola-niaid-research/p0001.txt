@@ -1,55 +1,30 @@
 Chairman Rand Paul, M.D.
 U.S. SENATE COMMITTEE ON HOMELAND SECURITY AND GOVERNMENTAL AFFAIRS
 
-Records released by Chairman Paul reveal risky research the National Institute of Allergy and Infectious Diseases
-(NIAID) was funding with the Department of Defense. NIAID paid for and helped design a 2015 experiment that
-exposed vaccinated monkeys to aerosolized Ebola. After the study produced concerning lung pathology, Dr. Anthony
-Fauci wrote that the work should have been classified — a question NIAID's own review later found had never been
-raised while the study was being designed and conducted. At a National Security Council meeting, he then learned
-from Defense Department officials that the money had come from his own institute. Within days his staff had paused
-related aerosol experiments, restricted who could discuss the matter, and moved the rest off email.
+Records released by Chairman Paul reveal risky research the National Institute of Allergy and Infectious Diseases (NIAID) was funding with the Department of Defense. NIAID paid for and helped design a 2015 experiment that exposed vaccinated monkeys to aerosolized Ebola. After the study produced concerning lung pathology, Dr. Anthony Fauci wrote that the work should have been classified — a question NIAID's own review letter found had never been raised while the study was being designed and conducted. At a National Security Council meeting, he then learned from Defense Department officials that the money had come from his own institute. Within days his staff had paused related aerosol experiments, restricted who could discuss the matter, and moved the rest off email.
+
 WHAT THE DOCUMENTS SHOW
 
 NIAID PAID FOR RISKY EBOLA EXPERIMENTS RUN AT AN ARMY LAB.
-The study was conducted at the Army's infectious disease institute at Fort Detrick under a NIAID task order, comparing
-four vaccines in groups of four monkeys exposed to aerosolized Ebola — an engineered exposure that drove the virus
-deep into the lung in a way natural infection would not. NIAID helped craft the study design. Its own internal report
-later confirmed the money: a 2013 interagency workplan indicates NIAID funded the aerosol studies, and for the 2015
-study, "NIAID provided funds."
+
+The study was conducted at the Army's infectious disease institute at Fort Detrick under a NIAID task order, comparing four vaccines in groups of four monkeys exposed to aerosolized Ebola — an engineered exposure that drove the virus deep into the lung in a way natural infection would not. NIAID helped craft the study design. Its own internal report later confirmed the money: a 2013 interagency workplan indicates NIAID funded the aerosol studies, and for the 2015 study, "NIAID provided funds."
 
 VACCINATED ANIMALS DEVELOPED SEVERE LUNG PATHOLOGY NOT SEEN IN THE CONTROLS.
-Nearly every animal died, vaccinated or not. Dr. Fauci's contemporaneous notes record that the vaccinated animals had
-"necrosis, inflammation and fibrin in the lungs" that the controls did not — raising the question of whether the vaccine
-itself was making the disease worse. The data went to the Food and Drug Administration (FDA) and on to U.S. embassies
-in Guinea, Liberia, and Sierra Leone, where a larger Ebola vaccine trial was about to begin. Officials there, Dr. Fauci
-wrote, "went bonkers."
+
+Nearly every animal died, vaccinated or not. Dr. Fauci's contemporaneous notes record that the vaccinated animals had "necrosis, inflammation and fibrin in the lungs" that the controls did not — raising the question of whether the vaccine itself was making the disease worse. The data went to the Food and Drug Administration and on to U.S. embassies in Guinea, Liberia, and Sierra Leone, where a larger Ebola vaccine trial was about to begin. Officials there, Dr. Fauci wrote, "went bonkers."
 
 NIAID NEVER RAISED CLASSIFICATION UNTIL FAUCI SAW THE RESULTS.
-"What idiots those guys at USAMRIID are," he wrote on March 7, 2016. The work "should have been a classified
-experiment that never should have been done in the first place." Two days later he faulted "the foolish DOD people" for
-sending the data to the FDA and circulating it to embassies, and wrote that such experiments should have been
-classified because they "could indicate a vulnerability." Yet NIAID's own report states that at no time had the issue been
-raised: discussions were held outside secure facilities, no clearances were requested, and during the study's design with
-Defense Department personnel, classification was never mentioned. The data had already gone to vaccine
-manufacturers, and some of it had been published.
+
+"What idiots those guys at USAMRIID are," he wrote on March 7, 2016. The work "should have been a classified experiment that never should have been done in the first place." Two days later he faulted "the foolish DOD people" for sending the data to the FDA and circulating it to embassies, and wrote that such experiments should have been classified because they "could indicate a vulnerability." Yet NIAID's own report states that at no time had the issue been raised: discussions were held outside secure facilities, no clearances were requested, and during the trial's design with Defense Department personnel, classification was never mentioned. The data had already gone to vaccine manufacturers, and some of it had been published.
 
 HE LEARNED FROM THE PENTAGON THAT HIS OWN INSTITUTE HAD FUNDED IT.
-At a National Security Council meeting held in a secure facility, Defense Department officials were asked who funded
-the study and answered that they had done it together with NIAID. Dr. Fauci wrote that he "almost fell off my chair." The
-next morning he sent his biodefense director five questions — copying his longtime special assistant — asking whether
-any NIAID money at all went into the aerosolized challenge studies and who at NIAID was responsible. He demanded
-"the truth, the whole truth and nothing but the truth," and warned that if someone lied and he found out, "then they
-are gone."
+
+At a National Security Council meeting held in a secure facility, Defense Department officials were asked who funded the study and answered that they had done it together with NIAID. Dr. Fauci wrote that he "almost fell off my chair." The next morning he sent his biodefense director five questions — copying his longtime special assistant — asking whether any NIAID money at all went into the aerosolized challenge studies and who at NIAID was responsible. He demanded "the truth, the whole truth and nothing but the truth," and warned that if someone lied and he found out, "then they are gone."
 
 NIAID OFFICIALS DISCUSSED "DAMAGE CONTROL," PAUSED RELATED WORK, AND RESTRICTED DISCUSSION.
-"We may need to a bit of damage control here," NIAID's biodefense director wrote. That same day, Deputy Director Cliff
-Lane told two NIAID scientists not to move forward on experiments in the area until the dust settled, warned that "one
-might consider this dual use research," and instructed them not to discuss it outside the two of them. Four days later
-one of them wrote, "I will keep the rest off Email." The report to Dr. Fauci was kept informal rather than written for
-sharing outside NIAID, with a note that "messaging these results may require some attention."
+
+"We may need to a bit of damage control here," NIAID's biodefense director wrote. That same day, Deputy Director Cliff Lane told two NIAID scientists not to move forward on experiments in the area until the dust settled, warned that "one might consider this dual use research," and instructed them not to discuss it outside the two of them. Four days later one of them wrote, "I will keep the rest off Email." The report to Dr. Fauci was kept informal rather than written for sharing outside NIAID, with a note that "messaging these results may require some attention."
 
 THE SAME EMAIL REFERENCED A "CoV STUDY" WAITING FOR A "GREEN LIGHT."
-In the message where he said he would keep the rest off email, the scientist warned that if aerosol challenge studies
-were treated as dual use research of concern, "the entire MCM development paradigm is gutted." In the same breath,
-with the Ebola work paused, he wrote that they would "continue to make plans to initiate the CoV study as soon as the
-lights turn green."
+
+In the message where he said he would keep the rest off email, the scientist warned that if aerosol challenge studies were treated as dual use research of concern, "the entire MCM development paradigm is gutted." In the same breath, with the Ebola work paused, he wrote that they would "continue to make plans to initiate the CoV study as soon as the lights turn green."

@@ -1,12 +1,14 @@
-                                    Released by Chairman Rand Paul
 
-       From: "Fauci, Anthony (NIH/NIAID) [E]"
-              </O=NIH/OU=NIHEXCHANGE/CN=NIAID/CN=AFAUCI>
-          To: "Kurilla, Michael (NIH/NIAID) [E]" @niaid.nih.gov>
-     Subject: RE: Ebola report you requested
-        Date: Sat, 19 Mar 2016 16:58:53 -0400
-  Importance: Normal
+From: "Fauci, Anthony (NIH/NIAID) [E]"
+<./O=NIH/OU=NIHEXCHANGE/CN=NIAID/CN=AFAUCI>
 
+To: "Kurilla, Michael (NIH/NIAID) [E]" [REDACTED] @niaid.nih.gov>
+
+Subject: RE: Ebola report you requested
+
+Date: Sat, 19 Mar 2016 16:58:53 -0400
+
+Importance: Normal
 
 Thanks, Mike. I appreciate your putting this together.
 Best,
@@ -19,31 +21,24 @@ Subject: Ebola report you requested
 
 Tony,
 
-Attached is a brief overview of NIAID’s engagement with DOD encompassing filovirus challenge studies along with a
-timeline of when we knew what.
+Attached is a brief overview of NIAID's engagement with DOD encompassing filovirus challenge studies along with a timeline of when we knew what.
 
-I did not organize this into a formal document for sharing outside of NIAID; rather, I wanted to provide you with the details
-for you to digest and decide how you would like to proceed.
+I did not organize this into a formal document for sharing outside of NIAID; rather, I wanted to provide you with the details for you to digest and decide how you would like to proceed.
 
-This originated with concerns that NIAID undertook studies that should have been classified (or perhaps even never
-conducted). My intent was to provide sufficient detail to conclude that classification was never a consideration at any
-time. While there are potential crossover issues for public health outbreaks of Ebola, the dynamics of disease
-transmission are fundamentally different. I’m hopeful that FDA will arrive at the same conclusion. Messaging these results
-may require some attention.
+This originated with concerns that NIAID undertook studies that should have been classified (or perhaps even never conducted). My intent was to provide sufficient detail to conclude that classification was never a consideration at any time. While there are potential crossover issues for public health outbreaks of Ebola, the dynamics of disease transmission are fundamentally different. I'm hopeful that FDA will arrive at the same conclusion. Messaging these results may require some attention.
 
-You should also be aware that DOD has already expressed (as has Cliff Lane) to me a desire to work collaboratively to
-address the scientific issues raised with these limited studies.
+You should also be aware that DOD has already expressed (as has Cliff Lane) to me a desire to work collaboratively to address the scientific issues raised with these limited studies.
 
 Let me know what else you need.
-
 
 Michael G Kurilla, MD-PhD
 Director, Office of BioDefense, Research Resources, and Translational Research
 Associate Director for BioDefense Product Development
 DMID, NIAID, NIH, DHHS
 
-            D 20852
+[REDACTED] 20852
 
+[REDACTED]
 
-                      We spend the first year of a child’s life teaching it to walk and talk and the rest of its life to shut up and sit down.
-                                                                                                                         - Neil deGrasse Tyson
+We spend the first year of a child's life teaching it to walk and talk and the rest of its life to shut up and sit down.
+- Neil deGrasse Tyson
