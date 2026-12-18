@@ -14,9 +14,9 @@ Cases | Total to date: 93,510,662 | Most recent day*: 91,963 | 7-day daily avera
 
 Deaths | Total to date: 1,035,758 | Most recent day*: 265 | 7-day daily average: 387 | Week-on-week change: -12.7%
 
-orted** | Total to date: 942,428,965 | Most recent day*: omitted due to reporting lag | 7-day daily average: 509,699** | Week-on-week change: -5.7%**
+orted | Total to date: 942,428,965 | Most recent day*: omitted due to reporting lag | 7-day daily average: 509,699 | Week-on-week change: -5.7%
 
-itivity** | Total to date: 9.4% | Most recent day*: | 7-day daily average: 15.0% | Week-on-week change: -0.7 pct. pts.
+itivity | Total to date: 9.4% | Most recent day*: | 7-day daily average: 15.0% | Week-on-week change: -0.7 pct. pts.
 
 
 Very nice article about me and retirement in Nature:

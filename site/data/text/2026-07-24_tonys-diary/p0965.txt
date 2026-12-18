@@ -7,14 +7,14 @@ In April 2022, among people ages 50 years and older, unvaccinated people had:
 42X
 Risk of Dying from COVID-19
 
-compared to people vaccinated with a primary series and two or more booster doses.**
+compared to people vaccinated with a primary series and two or more booster doses.
 
 Among people ages 50 years and older, vaccinated people with a primary series and one booster dose had:
 
 4X
 Risk of Dying from COVID-19
 
-compared to people vaccinated with a primary series and two or more booster doses.**
+compared to people vaccinated with a primary series and two or more booster doses.
 
 Source: CDC COVID-19Response, Epidemiology task Force, Surveillance & Analytics team, Vaccine Breakthrough Unit
 
@@ -72,18 +72,18 @@ Deaths
 +9.6%
 
 Cases
-reported**
+reported
 
 910,854,086
 
 omitted due to
 reporting lag
 
-487,123**
+487,123
 
--14.1%**
+-14.1%
 
-Positivity**
+Positivity
 
 9.2%
 

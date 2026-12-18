@@ -6,8 +6,8 @@ Key Metrics
 | Cases | 94,645,190 | 23,231 | 69,828 | -21.2% |
 | Admits | 5,256,249 | 2,576 | 4,396 | -15.8% |
 | Deaths | 1,042,581 | 60 | 342 | -19.2% |
-| Reported** | 950,470,458 | omitted due to reporting lag | 503,538** | -1.6%** |
-| Positivity** | 9.5% | | 13.5% | -0.2 pct. pts. |
+| Reported | 950,470,458 | omitted due to reporting lag | 503,538 | -1.6% |
+| Positivity | 9.5% | | 13.5% | -0.2 pct. pts. |
 
 PRESS: We had our regular White House Press briefing – this time with Jha, Walensky, Becerra and me. Since Jeff left, we are only have these every few weeks.; Canadian Broadcast TV; Government Executive interview
 

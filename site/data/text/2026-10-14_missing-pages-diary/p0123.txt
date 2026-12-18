@@ -6,8 +6,8 @@ Total to date | Most recent day* | 7-day daily average | Week-on-week change
 Cases | 81,492,170 | 100,839 | 64,781 | +21.4%
 b. admits | 4,652,617 | 2,504 | 2,219 | +16.6%
 Deaths | 994,187 | 812 | 334 | -2.5%
-ported** | 866,705,723 | omitted due to reporting lag | 754,129** | +22.3%**
-sitivity** | 9.1% | omitted due to reporting lag | 7.4% | +1.6 pct. pts.
+ported | 866,705,723 | omitted due to reporting lag | 754,129 | +22.3%
+sitivity | 9.1% | omitted due to reporting lag | 7.4% | +1.6 pct. pts.
 
 Had a visit today with Takayuki Kobayashi, Minister of State for Science and Technology Policy of Japan. Bright young guy. We discussed potential collaborations with Japan. Reminded me of the close interactions I used to have with Japanese scientists when I was full-time in my lab many years ago with several Japanese scientists doing fellowships in my lab.
 

@@ -49,18 +49,18 @@ Deaths
 
 -16.7%
 
-reported**
+reported
 
 958,791,578
 
 omitted due to
 reporting lag
 
-447,493**
+447,493
 
--13.6%**
+-13.6%
 
-ositivity**
+ositivity
 
 9.5%
 

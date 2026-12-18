@@ -15,8 +15,8 @@ Total to date | Most recent day* | 7-day daily average | Week-on-week change
 Cases | 85,825,048 | 143,007 | 102,751 | -6.5%
 D hosp. admits | 4,805,403 | 4,568 | 4,286 | +3.2%
 Deaths | 1,007,964 | 526 | 266 | -18.6%
-VTs reported** | 897,401,300 | omitted due to reporting lag | 440,253** | -8.3%**
-ost positivity** | 9.2% | | 13.7% | -0.2 pct. pts.
+VTs reported | 897,401,300 | omitted due to reporting lag | 440,253 | -8.3%
+ost positivity | 9.2% | | 13.7% | -0.2 pct. pts.
 
 PRESS:
 

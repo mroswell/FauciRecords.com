@@ -8,7 +8,7 @@ Key Metrics
 Cases | 97,338,600 | 37,987 | +1.9%
 Hosp. admits | 5,462,578 | 3,301 | +1.0%
 Deaths | 1,068,470 | 463 | +25.4%
-Tests reported* | 974,670,768 | 360,528** | -8.8%**
+Tests reported* | 974,670,768 | 360,528 | -8.8%
 Positivity* | 9.5% | 8.8% | +1.1 pct. pts.
 
 

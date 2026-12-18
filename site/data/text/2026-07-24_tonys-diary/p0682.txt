@@ -21,7 +21,7 @@ belonging to the indicated lineage, based on two weeks of
 data with collection dates ending March 13.
 *Other represents >200 additional lineages, which are
 each circulating at <2% of viruses.
-** Most recent data (shaded) are subject to change as
+ Most recent data (shaded) are subject to change as
 samples from that period are still being processed.
 
 Race between the vaccines (4 million shots administered yesterday!!!) and a new surge:

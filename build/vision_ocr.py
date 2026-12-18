@@ -111,14 +111,28 @@ DOC_PROMPT = (
     "Transcribe this scanned page verbatim into clean plain text. Preserve "
     "paragraph breaks, dates, and quotation marks exactly. Do NOT summarize, "
     "correct spelling, re-order, or add anything — output only the exact text "
-    "on the page. If the page has no readable text, output nothing."
+    "on the page. Output PLAIN TEXT ONLY: do not add any Markdown formatting — "
+    "no **bold**, no *italics*, no # headings, no bullets that aren't on the "
+    "page. If the page has no readable text, output nothing."
 )
+
+
+def _strip_md(t):
+    """Remove Markdown a vision model may add despite instructions, WITHOUT
+    touching literal asterisk runs in the source (e.g. the committee's
+    '*****Very important' emphasis markers)."""
+    runs = []
+    t = re.sub(r"\*{3,}", lambda m: (runs.append(m.group(0)) or "\x00R\x00"), t)
+    t = t.replace("**", "")                      # drop **bold** pairs only
+    for r in runs:
+        t = t.replace("\x00R\x00", r, 1)         # restore protected runs
+    t = re.sub(r"(?m)^\s{0,3}#{1,6}\s+", "", t)  # drop markdown headings
+    return t
 
 
 def run_document(args, client, root):
     """Re-OCR a scanned prose document with a vision model, overwriting the
     committed per-page text (site/data/text/<slug>/pNNNN.txt)."""
-    import re as _re
     tdir = os.path.join(root, "site", "data", "text", args.slug)
     os.makedirs(tdir, exist_ok=True)
     for page in range(args.first, args.last + 1):
@@ -138,6 +152,7 @@ def run_document(args, client, root):
             text = "\n".join(ln for ln in text.splitlines()
                              if "Released by Chairman Rand Paul" not in ln
                              and "Entered into the record" not in ln)
+            text = _strip_md(text)
             with open(os.path.join(tdir, f"p{page:04d}.txt"), "w") as f:
                 f.write(text + "\n")
             print(f"p{page:04d}: {len(text)} chars", flush=True)

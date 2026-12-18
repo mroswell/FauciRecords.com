@@ -1,9 +1,9 @@
 
 Given your recent mentions of the origin of SARS-CoV-2 I thought you might be interested to hear the bizarre backstory of the paper "The proximal origin of SARS-CoV-2" (https://www.nature.com/articles/s41591-020-0820-9).
 
-In summary, four of the authors managed to organize a conference call with Anthony Fauci and others, after quietly raising the alarm (or "spreading the rumor", as Jeremy Farrar apparently put it) that the virus **WAS** in fact human engineered. On the call were two world-class virologists who actually work on coronaviruses, who set them straight in great detail. That seemed to be the end of the affair.
+In summary, four of the authors managed to organize a conference call with Anthony Fauci and others, after quietly raising the alarm (or "spreading the rumor", as Jeremy Farrar apparently put it) that the virus WAS in fact human engineered. On the call were two world-class virologists who actually work on coronaviruses, who set them straight in great detail. That seemed to be the end of the affair.
 
-But, incredibly, Andersen et al. turned around and submitted the Proximal paper to *Nature* with the exact opposite claim, i.e., that the virus was **NOT** human engineered. They used (without acknowledgment, of course) all the arguments provided by the coronavirologists on the initial call in which they had tried to raise the human-engineered alarm.
+But, incredibly, Andersen et al. turned around and submitted the Proximal paper to *Nature* with the exact opposite claim, i.e., that the virus was NOT human engineered. They used (without acknowledgment, of course) all the arguments provided by the coronavirologists on the initial call in which they had tried to raise the human-engineered alarm.
 
 I don't think it would be too hard to verify all this, if you feel like digging a little. If you're wondering if this could all possibly be true: ask yourself how this group of authors, none of whom work on coronaviruses, could have such detailed arguments about why SARS-CoV-2 was not human-engineered. The answer is that they couldn't (and didn't) - they were schooled by the coronavirus experts on the call.
 
@@ -17,7 +17,7 @@ One author on the paper was not on the conference call: Ian Lipkin. It's not cle
 
 I apologize for mailing you without revealing my name (at least for now). I work in the field and have heard this story from two people who were on the initial call with Fauci. I'm not keen to be personally involved, but I find the situation so outrageous, hypocritical, and shameless that I also find I can't keep silent. It doesn't change anything with respect to knowledgeable thinking about the origin of the virus, of course, but it's a pretty ugly situation that I (obviously) think should be exposed.
 
------ **EMAIL REPLY DRAFT** -----
+----- EMAIL REPLY DRAFT -----
 
 Hi Jon,
 

@@ -15,9 +15,9 @@ change
 Cases | 93,124,238 | 114,395 | 95,652 | -9.9%
 osp. admits | 5,161,588 | 5,815 | 5,690 | -6.1%
 Deaths | 1,034,118 | 693 | 394 | -10.7%
-reported** | 939,966,100 | omitted due to
-reporting lag | 518,263** | -8.4%**
-positivity** | 9.4% | | 15.5% | -1.1 pct. pts.
+reported | 939,966,100 | omitted due to
+reporting lag | 518,263 | -8.4%
+positivity | 9.4% | | 15.5% | -1.1 pct. pts.
 
 ----------
 

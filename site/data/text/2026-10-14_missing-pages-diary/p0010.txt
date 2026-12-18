@@ -16,12 +16,12 @@ Delta B.1.617.2 VOC 4.6% 2.9-7.0%
 Other Other* 0.0% 0.0-0.1%
 
 * Enumerated lineages are US VOC and lineages circulating above 1% nationally in at least one week period. "Other" represents the aggregation of lineages which are circulating <1% nationally during all weeks displayed.
-** These data include Nowcast estimates, which are modeled projections that may differ from weighted estimates generated at later dates.
+ These data include Nowcast estimates, which are modeled projections that may differ from weighted estimates generated at later dates.
 # AY.1-AY.127 and their sublineages are aggregated with B.1.617.2. BA.1, BA.2 and BA.3 are aggregated with B.1.1.529.
 
-**Just a reminder that** I still continually do two times per week press conferences, visit the president in person at least once a week, and every week brief the House and Senate (of late), the governors and the principals.
+Just a reminder that I still continually do two times per week press conferences, visit the president in person at least once a week, and every week brief the House and Senate (of late), the governors and the principals.
 
-**Email exchange between Walensky and me:**
+Email exchange between Walensky and me:
 
 Thank you, Tony —
 

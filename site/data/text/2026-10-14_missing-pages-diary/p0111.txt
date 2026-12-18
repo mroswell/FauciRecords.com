@@ -22,12 +22,12 @@ Delta B.1.617.2 VBM 0.0% 0.0-0.0%
 Other Other* 0.2% 0.1-0.6%
 
 * Enumerated lineages are US VOC and lineages circulating above 1% nationally in at least one week period. "Other" represents the aggregation of lineages which are circulating <1% nationally during all weeks displayed.
-** These data include Nowcast estimates, which are modeled projections that may differ from weighted estimates generated at later dates
+ These data include Nowcast estimates, which are modeled projections that may differ from weighted estimates generated at later dates
 # AY.1-AY.133 and their sublineages are aggregated with B.1.617.2. BA.1, BA.3, BA.4, BA.5 and their sublineages (except BA.1.1 and its sublineages) are aggregated with B.1.1.529. For regional data, BA.1.1 and its sublineages are also aggregated with B.1.1.529, as they currently cannot be reliably called in each region. Except BA.2.12.1, BA.2 sublineages are aggregated with BA.2.
 
-**PRESS: WINS 101 Radio – New York City; NPR Interview with Judy Woodruff for the "Crosscut Festival"**
+PRESS: WINS 101 Radio – New York City; NPR Interview with Judy Woodruff for the "Crosscut Festival"
 
-**April 27, 2022 Global – 508,827,830/6,227,291; USA – 80,938,963/989,408**
-**Very big Kerfuffle today regarding misinterpretation of a statement that I made to Judy Woodruff in an NPR interview.** I had said that we were out of the pandemic phase of the outbreak. However a longer version of the int indicated that I said there are multiple phases of the pandemic and we are no longer in the acute fulminant phase and that we are transitioning into a more of a control phase. I also went on to talk about why we won't multiple media as indicating that I said the pandemic was over in the United states. And so I spent most of the day trying to rectify the situation and do damage control about a misinterpreted headline that came out in the New York Times in the Washington Post. I think we did a pretty good job of cleaning up the mess. However, it is another example of how every single word I say is watched with great intensity by everybody in the United States and throughout the world. Again, lesson learned!
+April 27, 2022 Global – 508,827,830/6,227,291; USA – 80,938,963/989,408
+Very big Kerfuffle today regarding misinterpretation of a statement that I made to Judy Woodruff in an NPR interview. I had said that we were out of the pandemic phase of the outbreak. However a longer version of the int indicated that I said there are multiple phases of the pandemic and we are no longer in the acute fulminant phase and that we are transitioning into a more of a control phase. I also went on to talk about why we won't multiple media as indicating that I said the pandemic was over in the United states. And so I spent most of the day trying to rectify the situation and do damage control about a misinterpreted headline that came out in the New York Times in the Washington Post. I think we did a pretty good job of cleaning up the mess. However, it is another example of how every single word I say is watched with great intensity by everybody in the United States and throughout the world. Again, lesson learned!
 
-**Met with Member of EU Parliament Dr. Cristian-Silviu Busoi (Romania)** to discuss collaborations between EU and NIAID/USA on COVID and emerging infections
+Met with Member of EU Parliament Dr. Cristian-Silviu Busoi (Romania) to discuss collaborations between EU and NIAID/USA on COVID and emerging infections

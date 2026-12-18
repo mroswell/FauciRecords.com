@@ -8,8 +8,8 @@
 | Cases | 92,426,945 | 130,945 | 103,614 | -13.8% |
 | Hosp. admits | 5,121,355 | 6,266 | 6,003 | -2.6% |
 | Deaths | 1,030,777 | 666 | 400 | -6.7% |
-| Tests reported** | 935,100,009 | omitted due to reporting lag | 547,772** | +3.0%** |
-| Test positivity** | 9.4% | | 16.8% | -0.8 pct. pts. |
+| Tests reported | 935,100,009 | omitted due to reporting lag | 547,772 | +3.0% |
+| Test positivity | 9.4% | | 16.8% | -0.8 pct. pts. |
 
 
 August 13, 2022

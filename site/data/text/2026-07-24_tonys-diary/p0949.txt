@@ -24,8 +24,8 @@ change
 Cases | 84,913,618 | 149,185 | 104,512 | +0.7%
 osp. admits | 4,770,374 | 3,638 | 4,057 | +6.3%
 Deaths | 1,004,732 | 406 | 291 | +5.8%
-reported** | 893,514,453 | omitted due to
-reporting lag | 484,117** | -33.4%**
-positivity** | 9.1% | | 13.5% | +0.8 pct. pts.
+reported | 893,514,453 | omitted due to
+reporting lag | 484,117 | -33.4%
+positivity | 9.1% | | 13.5% | +0.8 pct. pts.
 
 PRESS: Bloomberg TV Quick Take – "Emma Barnett Meets"; Interview with Robert Gaynes for his book second edition of "Germ Theory"
